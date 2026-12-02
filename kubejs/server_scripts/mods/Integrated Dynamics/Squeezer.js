@@ -30,9 +30,7 @@ ServerEvents.recipes(allthemods => {
     squeezer('#c:ores/uraninite_dense', {item: 'powah:uraninite_raw', count: 6, bonus: 0})
     void 0; /* [cleanup] mod not installed: allthemods.remove({output:'minecraft:lapis_lazuli', type:'integrateddynamics:mechanical_sq */
     squeezer('#c:ores/lapis', {item: 'minecraft:lapis_lazuli', count: 12, bonus: 0})
-    global.xycraftColours.forEach(colour => {
-        squeezer(`#c:ores/xychorium_${colour}`, {item: `xycraft_world:xychorium_gem_${colour}`, count: 4, bonus: 0})
-      })
+    void 0; /* [cleanup] mod not installed: global.xycraftColours.forEach(colour => { squeezer(`#c:ores/xychorium_${colour}`, {item: ` */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

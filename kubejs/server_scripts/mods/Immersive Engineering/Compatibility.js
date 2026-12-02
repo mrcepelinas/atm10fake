@@ -11,20 +11,20 @@ ServerEvents.recipes(allthemods => {
   ieIngots.forEach(material => {
     //add sheetmetal scrapping back
     if(Item.exists(`immersiveengineering:sheetmetal_${material}`)){
-    arcfurnace(`immersiveengineering:sheetmetal_${material}`, 51200, {item: `alltheores:${material}_ingot`})
-    arcfurnace(`immersiveengineering:slab_sheetmetal_${material}`, 51200, {item: `alltheores:${material}_nugget`, count: 4})}
+    void 0; /* [cleanup] mod not installed: arcfurnace(`immersiveengineering:sheetmetal_${material}`, 51200, {item: `alltheores:${mate */
+    void 0; /* [cleanup] mod not installed: arcfurnace(`immersiveengineering:slab_sheetmetal_${material}`, 51200, {item: `alltheores:$ */}
     //replace nuggets from rod scrapping recipes
-    if(Item.exists(`immersiveengineering:nugget_${material}`)){ allthemods.replaceOutput({output: `immersiveengineering:nugget_${material}`}, `immersiveengineering:nugget_${material}`, `alltheores:${material}_nugget`)}
+    if(Item.exists(`immersiveengineering:nugget_${material}`)){ void 0; /* [cleanup] mod not installed: allthemods.replaceOutput({output: `immersiveengineering:nugget_${material}`}, `immersiveen */}
     //remove duplicate raw block / raw ore recipes
-    allthemods.remove({id: `immersiveengineering:arcfurnace/raw_block_${material}`})
-    allthemods.remove({id: `immersiveengineering:arcfurnace/raw_ore_${material}`})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:arcfurnace/raw_block_${material}`}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:arcfurnace/raw_ore_${material}`}) */
     //replace ingot in ore recipe
-    allthemods.remove({id: `immersiveengineering:arcfurnace/ore_${material}`})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:arcfurnace/ore_${material}`}) */
     arcfurnace(`#c:ores/${material}`, 102400, {item: `alltheores:${material}_ingot`, count: 2, slag: "#c:slag"})
     //remove duplicate crusher recipes
-    allthemods.remove({id: `immersiveengineering:crusher/ore_${material}`})
-    allthemods.remove({id: `immersiveengineering:crusher/raw_ore_${material}`})
-    allthemods.remove({id: `immersiveengineering:crusher/raw_block_${material}`})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:crusher/ore_${material}`}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:crusher/raw_ore_${material}`}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: `immersiveengineering:crusher/raw_block_${material}`}) */
   })
 
   const ieAlloys = ['invar', 'electrum', 'brass', 'constantan', 'bronze']
@@ -33,7 +33,7 @@ ServerEvents.recipes(allthemods => {
   ieAlloys.forEach(alloy => {
     ieMachines.forEach(machine =>{
       //remove duplicate alloy recipes
-      allthemods.remove({id:`immersiveengineering:${machine}${alloy}`})
+      void 0; /* [cleanup] mod not installed: allthemods.remove({id:`immersiveengineering:${machine}${alloy}`}) */
     })
   })
 
@@ -71,31 +71,19 @@ ServerEvents.recipes(allthemods => {
       pamSeeds.push(crop)
     }
   })
-  pamSeeds.forEach(crop => {
-    let mod = 'pamhc2crops:'
-    cloche(crop, mod)
-  })
+  void 0; /* [cleanup] mod not installed: pamSeeds.forEach(crop => { let mod = 'pamhc2crops:' cloche(crop, mod) }) */
 
   //Sushi seeds
   const sushiPlants = [{seed: 'soy_seeds', render: 'soy_crop', result: 'soy_bean'}, {seed: 'wasabi_seeds', render: 'wasabi_crop', result: 'wasabi_root'}, {seed: 'sesame_seeds', render: 'sesame_crop', result: 'sesame_seed'}, {seed: 'rice_seeds', render: 'rice_crop', result: 'rice'}, {seed: 'cucumber_seeds', render: 'cucumber_crop', result: 'cucumber'}, ]
-  sushiPlants.forEach(crop => {
-    let mod = 'sushigocrafting:'
-    cloche(crop, mod)
-  })
+  void 0; /* [cleanup] mod not installed: sushiPlants.forEach(crop => { let mod = 'sushigocrafting:' cloche(crop, mod) }) */
 
   //Silentgear seeds (needs flax too, 3 outputs)
   const silentPlants = [{seed: 'fluffy_seeds', render: 'fluffy_plant', result: 'fluffy_puff'}]
-  silentPlants.forEach(crop => {
-    let mod = 'silentgear:'
-    cloche(crop, mod)
-  })
+  void 0; /* [cleanup] mod not installed: silentPlants.forEach(crop => { let mod = 'silentgear:' cloche(crop, mod) }) */
 
   //Occultism seeds
   const occultSeeds = [{seed: 'datura_seeds', render: 'datura', result: 'datura'}]
-  occultSeeds.forEach(crop => {
-    let mod = 'occultism:'
-    cloche(crop, mod)
-  })
+  void 0; /* [cleanup] mod not installed: occultSeeds.forEach(crop => { let mod = 'occultism:' cloche(crop, mod) }) */
 
   //Supplementaries seeds
   const suppSeeds = [{seed: 'flax_seeds', render: 'flax', result: 'flax'}]
@@ -113,10 +101,7 @@ ServerEvents.recipes(allthemods => {
 
   //Undergarden seeds
   const underSeeds = [{seed: 'gloomgourd_seeds', render: 'gloomgourd_stem', result: 'gloomgourd', chance: 0.01, count: 1}]
-  underSeeds.forEach(crop => {
-    let mod = 'undergarden:'
-    cloche(crop, mod)
-  })
+  void 0; /* [cleanup] mod not installed: underSeeds.forEach(crop => { let mod = 'undergarden:' cloche(crop, mod) }) */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

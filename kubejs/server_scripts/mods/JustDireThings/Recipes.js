@@ -10,13 +10,8 @@ ServerEvents.recipes(allthemods => {
         'justdirethings:celestigem_shovel')
         .template('justdirethings:celestigem_pickaxe');
 
-        allthemods.remove({ id: 'justdirethings:upgrade_orexray' })
-        allthemods.shaped('justdirethings:upgrade_orexray', ['ABA', 'CDC', 'ABA'], {
-            A: '#c:ingots/unobtainium',
-            B: 'minecraft:calibrated_sculk_sensor',
-            C: 'minecraft:sculk_shrieker',
-            D: 'justdirethings:upgrade_blank'
-          })
+        void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove({ id: 'justdirethings:upgrade_orexray' }) */
+        void 0; /* [cleanup] mod not installed: allthemods.shaped('justdirethings:upgrade_orexray', ['ABA', 'CDC', 'ABA'], { A: '#c:ingots */
 
 
 })

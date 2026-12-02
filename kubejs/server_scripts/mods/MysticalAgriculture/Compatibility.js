@@ -104,7 +104,7 @@ function mysticalTags(material, tag, tags){
 
     if (Item.exists(`allthecompressed:${material.resource}_block_1x`)){
       // use the allthecompressed block if it exists
-      recipeTag = `allthecompressed:${material.resource}_block_1x`
+      void 0; /* [cleanup] mod not installed: recipeTag = `allthecompressed:${material.resource}_block_1x` */
     } else if (material.block !== undefined){
       // else use the provided block in useBlocks
       recipeTag = material.block

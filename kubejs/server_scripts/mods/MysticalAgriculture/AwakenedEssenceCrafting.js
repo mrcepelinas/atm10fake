@@ -3,7 +3,49 @@
 
 ServerEvents.recipes(allthemods =>{
     function awakenedEssenceCrafting(essenceCount, input, ingredients, result){
-        void 0; /* [cleanup] mod not installed: allthemods.custom( { "type": "mysticalagriculture:awakening", "essences": [ { "id": "mysti */
+        allthemods.custom(
+            {
+                "type": "mysticalagriculture:awakening",
+                "essences": [
+                    {
+                        "id": "mysticalagriculture:air_essence",
+                        "count": essenceCount
+                    },
+                    {
+                        "id": "mysticalagriculture:earth_essence",
+                        "count": essenceCount
+                    },
+                    {
+                        "id": "mysticalagriculture:water_essence",
+                        "count": essenceCount
+                    },
+                    {
+                        "id": "mysticalagriculture:fire_essence",
+                        "count": essenceCount
+                    }
+                ],
+                "input": {
+                    "item": input
+                },
+                "ingredients": [
+                    {
+                        "item": ingredients.item1
+                    },
+                    {
+                        "item": ingredients.item2
+                    },
+                    {
+                        "item": ingredients.item3
+                    },
+                    {
+                        "item": ingredients.item4
+                    }
+                ],
+                "result": {
+                    "id": result
+                }
+            }
+        ).id('allthemods:mysticalagriculture/awakening/' + result.split(':').pop());
     }
 
     void 0; /* [cleanup] mod not installed: allthemods.remove({output: 'reliquary:fertile_lily_pad'}) */

@@ -155,21 +155,28 @@ ServerEvents.recipes(allthemods => {
     }
   ])
 
-  void 0; /* [cleanup] mod not installed: allthemods.shaped('merrymaking:stuffed_poultry_dinner', ['ABC', 'DEF'], { A: 'merrymaking: */
+  allthemods.shaped('merrymaking:stuffed_poultry_dinner', ['ABC', 'DEF'], {
+    A: 'merrymaking:quartz_platter',
+    B: '#c:vegetables/sweet_potato',
+    C: '#c:grain/corn',
+    D: 'minecraft:carrot',
+    E: 'minecraft:potato',
+    F: 'minecraft:beetroot'
+  }).id('allthemods:merrymaking/poultry_dinner')
 
-  void 0; /* [cleanup] mod not installed: allthemods.shapeless('merrymaking:latke', ['minecraft:potato', '#c:onions/onion', 'minecra */
+  allthemods.shapeless('merrymaking:latke', ['minecraft:potato', '#c:onions/onion', 'minecraft:egg', 'minecraft:wheat']).id('allthemods:merrymaking/latke')
 
-  void 0; /* [cleanup] mod not installed: allthemods.shapeless('merrymaking:sweet_potato_pie', ['#c:milk', 'minecraft:wheat', 'minec */
+  allthemods.shapeless('merrymaking:sweet_potato_pie', ['#c:milk', 'minecraft:wheat', 'minecraft:sugar', 'minecraft:egg', '#c:vegetables/sweet_potato']).id('allthemods:merrymaking/sweet_potato_pie')
 
-  void 0; /* [cleanup] mod not installed: allthemods.shapeless('8x merrymaking:icing', ['minecraft:sugar', '#c:milk', 'minecraft:bow */
+  allthemods.shapeless('8x merrymaking:icing', ['minecraft:sugar', '#c:milk', 'minecraft:bowl']).id('allthemods:merrymaking/icing')
 
   //allthemods.shapeless('8x merrymaking:ground_ginger', ['#c:crops/ginger']).id('allthemods:merrymaking/ground_ginger')
 
-  void 0; /* [cleanup] mod not installed: allthemods.shapeless('merrymaking:cookie_dough', ['#c:milk', 'minecraft:wheat', 'minecraft */
+  allthemods.shapeless('merrymaking:cookie_dough', ['#c:milk', 'minecraft:wheat', 'minecraft:sugar', 'minecraft:egg']).id('allthemods:merrymaking/cookie_dough')
 
   //allthemods.shapeless('merrymaking:gingerbread_dough', ['merrymaking:ground_ginger', '#c:milk', 'minecraft:wheat', 'minecraft:sugar', 'minecraft:egg']).id('allthemods:merrymaking/gingerbread_dough')
 
-  void 0; /* [cleanup] mod not installed: allthemods.shapeless('merrymaking:harvest_tray', ['merrymaking:empty_tray', '#c:vegetables */
+  allthemods.shapeless('merrymaking:harvest_tray', ['merrymaking:empty_tray', '#c:vegetables/sweet_potato', '#c:grain/corn', 'minecraft:carrot', 'minecraft:apple', 'minecraft:potato', 'minecraft:sweet_berries', 'minecraft:beetroot', 'minecraft:wheat']).id('allthemods:merrymaking/harvest_tray')
 
   // Saplings
   void 0; /* [cleanup] mod not installed: allthemods.custom( { "type": "farmingforblockheads:market", "category": "farmingforblockhe */

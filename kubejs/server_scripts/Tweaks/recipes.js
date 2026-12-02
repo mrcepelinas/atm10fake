@@ -93,9 +93,21 @@ ServerEvents.recipes(allthemods => {
         ]
     )
 	// Example Firework Star recipe to help people in JEI (as it's not shown there)
-	void 0; /* [cleanup] mod not installed: allthemods.shapeless( Item.of('minecraft:firework_star[firework_explosion={colors:[I;15790 */
+	allthemods.shapeless(
+        Item.of('minecraft:firework_star[firework_explosion={colors:[I;15790320],shape:"small_ball"}]'),
+        [
+            'minecraft:gunpowder',
+			'minecraft:white_dye'
+        ]
+    ).id("allthemods:example_firework_star")
 	// Saltpeter Block Recipes
-	void 0; /* [cleanup] mod not installed: allthemods.shaped( Item.of(`kubejs:saltpeter_block`), ['CCC','CCC','CCC'], { C: `#c:dusts/ */
+	allthemods.shaped(
+        Item.of(`kubejs:saltpeter_block`),
+        ['CCC','CCC','CCC'],
+        {
+            C: `#c:dusts/saltpeter`
+        }
+    ).id("allthemods:saltpeter_block")
 	void 0; /* [cleanup] mod not installed: allthemods.shapeless( Item.of('railcraft:saltpeter_dust', 9), [ 'kubejs:saltpeter_block' ] */
 })
 

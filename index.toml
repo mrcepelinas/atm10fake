@@ -6888,7 +6888,7 @@ hash = "44bfb991779a3327302e943a0ac918fe0d0484540fd6e3b918087326090e7178"
 
 [[files]]
 file = "kubejs/CLEANUP-CHANGES.md"
-hash = "7ba9b70ee86b94379abca77dbc8001778bfad63b2a1984e793876a6ee663c3ec"
+hash = "fb73d4105050b030d3851347efaa680d128e01a9741b0f070aa0b1266bf99ac6"
 
 [[files]]
 file = "kubejs/README.md"
@@ -12896,7 +12896,7 @@ hash = "093f9abed123562fbc43fb940cde99485eefe6bab8659771797d6cae27bf2ac4"
 
 [[files]]
 file = "kubejs/cleanup-details.json"
-hash = "08c893536bd397b7349c67cb855883d08e7725dba3859def32368ff4739253ce"
+hash = "e375c9a91f88eabe7159d2cecb3c5a189585017d46cb51443beff52486b3057b"
 
 [[files]]
 file = "kubejs/client_scripts/Mekanism-Tooltips.js"
@@ -12904,7 +12904,7 @@ hash = "a84d3abc2c9ee0c72c09145f9ea3e8cd709d87afa9e12872dc11d68bd3e1c716"
 
 [[files]]
 file = "kubejs/client_scripts/RecipeViewer.js"
-hash = "b1953f7eedc3d622849eb3e508a17bb8d6d1af65e1c7cd6f4316e48e101efcb5"
+hash = "723a9178a9082549add2e796b45de4abecfbfc35ec7a289acea434af0f33ea6d"
 
 [[files]]
 file = "kubejs/client_scripts/crashing_items.js"
@@ -12920,7 +12920,7 @@ hash = "b6f4e0ee7449443b1f1240c5a4602c575a36f005ac0e768b78d79235f73dfd3a"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "341311f812d367d2a4c2f597a99764d5ae92d6471ce6a9fdd81b463371236f47"
+hash = "d0d9daecffad2d293f4b48b5b732e07583d16db0be19e5d385eb84c19665e2fd"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -13384,7 +13384,7 @@ hash = "e9e8691539fd8e8fb13524ac82b02a800c70751a5ba4f9081136fb2de3bc5cf7"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/clearing_recipes.js"
-hash = "c2d1f0960c3342468ee2daddea03b399255a954c7bc85cfff5f486edad81dd99"
+hash = "4895d05098f9fc4fd61ea0e8a25e41c614447263404faf53306ac9feafe11060"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/disable_biome_modifier.js"
@@ -13408,11 +13408,11 @@ hash = "c9dbda82908db8d90ba932150d175a478eb2f1d6dd999fda90af637c8bc46848"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/recipes.js"
-hash = "25f9dab114b6ffe07c47b5f8c3a8bde62544e821763240d2d17125e6d35b53ab"
+hash = "92fadf5eb271575e52f568191674bda312774d4c224de85240e62a466b78bcee"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/recipes_fix.js"
-hash = "e4a16a5d1ef62d6e5d21eacdd46a111ad742e9fe55fec2f1df86ca65d9a3632f"
+hash = "4f159ca28da4a644fe2e63e8c1928cde4b3b4f4e0ada8f76c44ef11ca4bc754f"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/registry_fix.js"
@@ -13424,15 +13424,15 @@ hash = "e0821df7905625e11e513b409716ecb7692919f9d59c1225c36d17c9cbfce5a9"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/tags.js"
-hash = "693cdcd8e325fe12b826626f3dd66f2ca5c331592f314a692cd2b6868660577c"
+hash = "54ccf7b59458b20d850b6884ac7c4cb66ef1bbea9f5b029e79f8e1cd8041b092"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/crops.js"
-hash = "6c31faca09cc8bed8d29042a589ea3b8e609c2beb9cc8e238067a3627616234e"
+hash = "9fe32a7461bb9d5e6189efc30a506b4d487e50785b757220bec0397161703c23"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/gears.js"
-hash = "f154e04e646d1a948ccce5a8026360369f64e793c34c8ffb17a76a2eb86b78c8"
+hash = "2e34eca911c2efaa4f5984515cccecce46c9dec07a0f7312143c0baa027d52b7"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/ingots.js"
@@ -13444,7 +13444,7 @@ hash = "3dadbba050d4b5097409f07c3a12352a6a47e646d2657a439811c0d93818dac6"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/tools.js"
-hash = "d2c925e2afd45f49a2e8506e8201fdc9e9ced5a261d7492181663b4a1d3e5981"
+hash = "ac7ae0c35f76e9c8f39f3e48ee3526badd954f3c9de7c2f983cae774e098bed4"
 
 [[files]]
 file = "kubejs/server_scripts/announcements/announcements.js"
@@ -13460,7 +13460,7 @@ hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Actually Additions/Crusher.js"
-hash = "5b3f29f4c341d1b68066b61e9cc768d24b46c59854342f35dfeb1c647978d908"
+hash = "55558af6b024549e4e96558566ab8770b9bc200a93c932aab05d524f9a781027"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Actually Additions/Fluid_Fuels.js"
@@ -13508,7 +13508,7 @@ hash = "057b1e1c3af7664145e59961ef947e5ebc63b73af57f3bfea3aa22c51ce3bfb7"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Applied Energistics/Recipes.js"
-hash = "c7a5482758181f5e8047855014662f4f769f6ace652d4af19d57151b6038e933"
+hash = "59bc654b0d6c5664f475a6534ea979f058ea57fba63ba7f1679c8389240418cc"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Biomes Weve Gone/tags.js"
@@ -13516,7 +13516,7 @@ hash = "0077315a8c7412c7b90f5077004075ddba99114c0ca4f7a53079626986787506"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Building Gadgets/Recipes.js"
-hash = "eb93d82cfb6b1b98d78f1dd1e7477a1fbf3ebd63f409d2776bd109d949be6f65"
+hash = "979011d3eab44dcadc4a5ae8106df8fc5b2407c4c4231415581035d7d4f9ab5d"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Building Gadgets/tags.js"
@@ -13536,7 +13536,7 @@ hash = "417f9152efa8bec7ded0df5e13c58fc3882caa8a98d865c14e5d91c6f64da895"
 
 [[files]]
 file = "kubejs/server_scripts/mods/EnderIO/sagMill.js"
-hash = "3debdbe658b24970a95734883eef0579b75c4685de8a92ade5826d1d6117933b"
+hash = "e73c0b8da26ebbb7a108fec58511dbacdc7682b1e92888ed0c18595ca81c016a"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Entangled/Recipes.js"
@@ -13616,15 +13616,15 @@ hash = "ee104bf1a88839932c8b09d95e94105c033804de95843e99682453227a438db0"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Immersive Engineering/Compatibility.js"
-hash = "2788bfe55bc4c84ccff270f0f6d0ad2d7c56e31968ab81893f2476631b203786"
+hash = "0f240f404ce5bd38be29565e6a3edbfc1a9a467c774533340595b541a00d02e6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Immersive Engineering/Crusher.js"
 hash = "e17783a94abdd674b7c6c821db9e6ad1094d467a5f601a642c0560a6263ceb5a"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js.disabled"
-hash = "aed33b7d91c7c32668fb59b5e683b484befaa89ccc45ddcc47e0e4cad3429279"
+file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js"
+hash = "bc975d5b79d51e4e3fc6dbdaeb5edd1d1b65908e7d1f1ab93f44ca44534a6169"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Indusrial Foregoing/Laser Drill.js.disabled"
@@ -13636,11 +13636,11 @@ hash = "420bcc711e3b481ee2daeaec806194df356779915ab95cdb36adf818a9eca11e"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Integrated Dynamics/Squeezer.js"
-hash = "1ceb7a3304f42ec454326061dcfeda97b7ddb650475054bb723b314de4e92182"
+hash = "39edc7ad72a8e8a6fdcab16f25a6b90536147122f33f78261ff4852368fe0e75"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Irons Spells Spellbooks/Recipes.js"
-hash = "70666f8e8c6e59f0a4690201fc6118810f738167831d1e990e40f1427f6288cf"
+hash = "c4c7eb8348a294d97753746c6542835b326d89c1c80274f25f26f12aa855bad6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Irons Spells Spellbooks/Tags.js"
@@ -13648,10 +13648,10 @@ hash = "a101c73ea55b174170b06d06da6dd449411afa65d3e844224026a9f27a5af39a"
 
 [[files]]
 file = "kubejs/server_scripts/mods/JustDireThings/Recipes.js"
-hash = "44b475f5bb8cb343f01608b3cc9c77754e75a0b8a71b5c6df4b60084ea19c9fb"
+hash = "54c41ffab905d0ab38d6f6d44d2931968f926c55fe715d13405669970ace56f3"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Laser Bridges & Doors/Recipes.js"
+file = "kubejs/server_scripts/mods/Laser Bridges & Doors/Recipes.js.disabled"
 hash = "5b0a4eeef74e1299d9af8d38661f09f7bfb07e27702cdc9d345d928ffe5c0ee3"
 
 [[files]]
@@ -13668,7 +13668,7 @@ hash = "1bd5df67b93c1e4f655d6848438f37cc17dac0cbb120abe31815e92b8be1c897"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Gear.js"
-hash = "25bee062dc09e93ec9ebef62f20b06249726ce8296489ef3144248213de65f45"
+hash = "69b35e62475531693070fb03b83f0bdbf4110859e711b5286f5e97a7a2ed3aa1"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Items.js"
@@ -13676,7 +13676,7 @@ hash = "4b66447bfb351feb42f5b6632c49f523c7f3c50eee5a38c007390cba69ea04ae"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Units.js"
-hash = "954e644b2057e9934c387b3a8eedfc4f0c5ad00c06ba22c0b72c2d590099c33c"
+hash = "6817e2ad186c4c023227eb6da2256f4e2ab71d306329ba30534df544afef62e1"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/rebalance.md"
@@ -13684,11 +13684,11 @@ hash = "e8f2524c66ed9b8bfd0a447de9dc54f34e2d9e39b1bc1b9b61c1043f18ad8615"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Recipes.js"
-hash = "6e5cc6d2089fbcc4e5341d73310423aefe3e005ecd4119b39e21e8c05d5e21b9"
+hash = "99e16ff0ef6842a0ac555ad3809151d28281d6750f16d218c2511791aff271b0"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/ore_processing.js"
-hash = "07840a889de6a53f5ba4e76e0a468072f5308069d1cb5eda68f9849da7d8eb2a"
+hash = "7c44d27dfd79c8cbb56387de15e22ec5df9b6d9ffc825dc959300151c2cb99cd"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Minecolonies/Recipes.js.disabled"
@@ -13727,8 +13727,8 @@ file = "kubejs/server_scripts/mods/Modern Industrialization/Replicator.js.disabl
 hash = "cb28dfa225b7d58499b3479b134f0e1664cc137943ae89bddb13e3872ea04686"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/Vacuum Freezer.js.disabled"
-hash = "9a62017532c2e2dfb5b1ee901f23a594a9d943cc58c0e29fd8453dd108e1347c"
+file = "kubejs/server_scripts/mods/Modern Industrialization/Vacuum Freezer.js"
+hash = "290f50ac153465e1bf1835840eebe0efc393ee1e3147700b38be47cf255ab41c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Modern Industrialization/distillation.js.disabled"
@@ -13740,11 +13740,11 @@ hash = "21b78dd7dec4dfc4d13eba9af7dfe29ec054bf9875e1e8fbc1c949277a316181"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/AwakenedEssenceCrafting.js"
-hash = "635115ec70035f88292643ca55b88a712c8402dda1238db0f1b992657b84e138"
+hash = "df595be26e64d21e3d8ea190253621539d3e4a823c3d34f3e82db3d5e4139cb5"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Compatibility.js"
-hash = "9e3d736cff26563dcb105527824d97b46fd7a62c4247b14a0ec189db7a044669"
+hash = "6c192baff2271c04b9302123ee5781942064ef7e8eb9da2702b489804ac2a4b9"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Crops.js"
@@ -13752,11 +13752,11 @@ hash = "84e6d02e50136d86738c6ac27dec34a83326628fe324572d9ee9b6e670252f39"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/FusionCrafting.js"
-hash = "1a6804f0c1886b46883c73b79f5f9014ad0ac01a5a561a240b43707aaab5647a"
+hash = "51f3d567f9c31a05af0fc42843afb2e31c7b13be03934b834083a8be3fd8d8f6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Recipes.js"
-hash = "ac02c874a4989626ab6acee7455d72b417019ee8d95d7881cd75dc6ede925c39"
+hash = "e6379fb9d259884f19c99dc138f1477a6a32c1c8efce158f753d72680ca47414"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Tags.js"
@@ -13776,7 +13776,7 @@ hash = "6363364c869436fa36a12aa13e70a89cb58077949515cc108d3cb9384799311c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Pams Harvestcraft/salt.js"
-hash = "a3ec0e983512031444ad52f57fc0a3d022ac4e5e8a4e46317e6d279679c14a0f"
+hash = "4c21a29fb4c008f68b901e9f30594618efc954bc08a5ecd8b02b096148409af3"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Pneumaticcraft/recipes.js"
@@ -13796,7 +13796,7 @@ hash = "74acfbea5912c42e986eda06bff1d1ecc6171081f5fce42fc87a9c6da1c8e326"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Productive Bees/Recipes.js"
-hash = "d732d57cf8f98f1f16f9c15f8e1e20c5d907f1c99612cf67e6445d1f0eef04c5"
+hash = "6cadfa19c96bc02213285c70ece178cb01b811404fdca4bdd0f31a61508acb06"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Productive Bees/Tags.js"
@@ -13851,7 +13851,7 @@ file = "kubejs/server_scripts/mods/Utilitarian/Recipes.js"
 hash = "12f19652184230ab698c9c4b8acbf4d29f85af3850d794fc4f059d6333f516b0"
 
 [[files]]
-file = "kubejs/server_scripts/mods/enderman overhaul/recipes.js.disabled"
+file = "kubejs/server_scripts/mods/enderman overhaul/recipes.js"
 hash = "f4184845026443f70f241ee11264c1981ae03bdb833d83ba5f56306f7f34e003"
 
 [[files]]
@@ -13876,7 +13876,7 @@ hash = "264e6bde781390bf070722e57d13efcea71c155426ae7b88658676c41f671a2c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/modularbees/recipes.js"
-hash = "73bab22fba3ca7f5315bb5c9766d6d32398e9886441896a6f49b5a1a06cde64b"
+hash = "84962026fd1a29fd87fac9c4404d09812ab407cc90e6d349a3e014b85804f61d"
 
 [[files]]
 file = "kubejs/server_scripts/mods/rftools/Recipes.js.disabled"

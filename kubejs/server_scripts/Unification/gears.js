@@ -7,7 +7,10 @@ ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'enderio:wood_gear_corner'})
     allthemods.remove({ id: 'pneumaticcraft:compressed_iron_gear'})
 
-    void 0; /* [cleanup] mod not installed: allthemods.shaped('pneumaticcraft:compressed_iron_gear', [' C ', 'CNC', ' C '], { C: 'pneu */
+    allthemods.shaped('pneumaticcraft:compressed_iron_gear', [' C ', 'CNC', ' C '], {
+        C: 'pneumaticcraft:ingot_iron_compressed',
+        N: 'minecraft:iron_nugget'
+    }).id('allthemods:pneumaticcraft/compressed_iron_gear')
 
 })
 

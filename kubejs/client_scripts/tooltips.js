@@ -105,9 +105,7 @@ ItemEvents.modifyTooltips(allthemods => {
 
 	//Hyperbox
     if (Platform.isLoaded("hyperbox")) {
-        allthemods.add('hyperbox:hyperbox', [
-            Text.of("§aThis mod will be removed on version 6.0+")
-        ])
+        void 0; /* [cleanup] mod not installed: allthemods.add('hyperbox:hyperbox', [ Text.of("§aThis mod will be removed on version 6.0+" */
     }
 
    	// Apotheosis Gateway Warning

@@ -38,13 +38,8 @@ ServerEvents.recipes(allthemods => {
 
     //########## MEKA UNITS ##########
     //Energy Unit
-    allthemods.remove('mekanism:module_energy_unit')
-    easyModuleRecipe(
-        'mekanism:module_energy_unit',
-        'mekanism:alloy_reinforced',
-        'mekanism:elite_induction_cell',
-        '#c:plates/allthemodium'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_energy_unit') */
+    void 0; /* [cleanup] mod not installed: easyModuleRecipe( 'mekanism:module_energy_unit', 'mekanism:alloy_reinforced', 'mekanism:el */
     //Laser Dissipation Unit
     allthemods.remove('mekanism:module_laser_dissipation_unit')
     easyModuleRecipe(
@@ -54,13 +49,8 @@ ServerEvents.recipes(allthemods => {
         '#c:plates/osmium'
     )
     //Radiation Shielding Unit
-    allthemods.remove('mekanism:module_radiation_shielding_unit')
-    easyModuleRecipe(
-        'mekanism:module_radiation_shielding_unit',
-        'mekanism:alloy_atomic',
-        '#c:storage_blocks/lead',
-        '#c:plates/unobtainium'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_radiation_shielding_unit') */
+    void 0; /* [cleanup] mod not installed: easyModuleRecipe( 'mekanism:module_radiation_shielding_unit', 'mekanism:alloy_atomic', '#c */
     //Excavation Escalation Unit
     void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_excavation_escalation_unit') */
     void 0; /* [cleanup] mod not installed: easyModuleRecipe( 'mekanism:module_excavation_escalation_unit', 'mekanism:alloy_reinforced */
@@ -183,15 +173,8 @@ ServerEvents.recipes(allthemods => {
     void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_gravitational_modulating_unit') */
     void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_gravitational_modulating_unit', 'mekanism:alloy_atomic' */
     //Elytra Unit
-    allthemods.remove('mekanism:module_elytra_unit')
-    hardModuleRecipe(
-        'mekanism:module_elytra_unit',
-        'mekanism:alloy_atomic',
-        '#c:plates/allthemodium',
-        '#c:ingots/netherite',
-        'mekanism:hdpe_elytra',
-        'mekanism:ultimate_control_circuit',
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_elytra_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_elytra_unit', 'mekanism:alloy_atomic', '#c:plates/allth */
     //Locomotive Boosting Unit
     allthemods.remove('mekanism:module_locomotive_boosting_unit')
     hardModuleRecipe(
@@ -203,15 +186,8 @@ ServerEvents.recipes(allthemods => {
         'mekanism:ultimate_control_circuit',
     )
     //Gyroscopic Stabilization Unit
-    allthemods.remove('mekanism:module_gyroscopic_stabilization_unit')
-    hardModuleRecipe(
-        'mekanism:module_gyroscopic_stabilization_unit',
-        'mekanism:alloy_atomic',
-        '#c:obsidians',
-        '#c:plates/steel',
-        '#c:ingots/allthemodium',
-        'mekanism:pellet_polonium',
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_gyroscopic_stabilization_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_gyroscopic_stabilization_unit', 'mekanism:alloy_atomic' */
     //Hydrostatic Repulsor Unit
     allthemods.replaceInput(
         {output: 'mekanism:module_hydrostatic_repulsor_unit'},
@@ -219,15 +195,8 @@ ServerEvents.recipes(allthemods => {
         'mekanism:hdpe_sheet'
     )
     //Motorized Servo
-    allthemods.remove('mekanism:module_motorized_servo_unit')
-    hardModuleRecipe(
-        'mekanism:module_motorized_servo_unit',
-        'mekanism:alloy_reinforced',
-        '#c:ices/blue',
-        '#c:plates/osmium',
-        '#c:plates/vibranium',
-        'mekanism:pellet_polonium',
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_motorized_servo_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_motorized_servo_unit', 'mekanism:alloy_reinforced', '#c */
     //Hydraulic Propulsion
     allthemods.remove('mekanism:module_hydraulic_propulsion_unit')
     hardModuleRecipe(

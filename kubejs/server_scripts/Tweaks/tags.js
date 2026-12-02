@@ -47,8 +47,14 @@ ServerEvents.tags('item', allthemods => {
   void 0; /* [cleanup] mod not installed: allthemods.add('c:storage_blocks/raw_yellorium', 'bigreactors:raw_yellorium_block') */
 
   // Tiny Coal
-  void 0; /* [cleanup] mod not installed: allthemods.add('atm10:tiny_coals', [ 'utilitarian:tiny_coal', 'actuallyadditions:tiny_coal */
-  void 0; /* [cleanup] mod not installed: allthemods.add('atm10:tiny_charcoals', [ 'utilitarian:tiny_charcoal', 'actuallyadditions:t */
+  allthemods.add('atm10:tiny_coals', [
+    'utilitarian:tiny_coal',
+    
+  ])
+  allthemods.add('atm10:tiny_charcoals', [
+    'utilitarian:tiny_charcoal',
+    
+  ])
 
   // Allthemodium Alloy Dusts
   void 0; /* [cleanup] mod not installed: allthemods.add('c:dusts/unobtainium_allthemodium_alloy', 'allthemodium:unobtainium_allthem */
@@ -60,8 +66,8 @@ ServerEvents.tags('item', allthemods => {
     '#c:dusts/vibranium_allthemodium_alloy',
   ])
 
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_crimson_iron')
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_azure_silver')
+  void 0; /* [cleanup] mod not installed: allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_crimson_iron') */
+  void 0; /* [cleanup] mod not installed: allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_azure_silver') */
 
   // Essence Blocks
   allthemods.add('c:storage_blocks/air_essence', 'kubejs:air_essence_block')
@@ -144,20 +150,36 @@ ServerEvents.tags('entity_type', allthemods => {
 
   allthemods.add('c:capturing_not_supported', 'mekanism:robit');
     
-  void 0; /* [cleanup] mod not installed: allthemods.add('allthemods:jank_blacklist', [ "@iceandfire", 'ars_nouveau:animated_block', */
+  allthemods.add('allthemods:jank_blacklist', [
+    "@iceandfire",
+    'ars_nouveau:animated_block',
+    'artifacts:mimic',
+    'create:package',
+    'mekanism:robit',
+    
+    
+    '#c:bosses',
+    "@occultism",
+    "@productivebees",
+    "forbidden_arcanus:corrupt_lost_soul",
+    "forbidden_arcanus:lost_soul",
+    "forbidden_arcanus:enchanted_lost_soul",
+    "evilcraft:vengeance_spirit",
+    "the_bumblezone:bee_queen"
+  ])
   
   allthemods.add('ars_nouveau:jar_blacklist', "the_bumblezone:bee_queen")
-  void 0; /* [cleanup] mod not installed: allthemods.add('apothic_spawners:blacklisted_from_spawners', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('enderio:soul_vial_blacklist', '#allthemods:jank_blacklist') */
+  allthemods.add('apothic_spawners:blacklisted_from_spawners', '#allthemods:jank_blacklist')
+  allthemods.add('enderio:soul_vial_blacklist', '#allthemods:jank_blacklist')
   void 0; /* [cleanup] mod not installed: allthemods.add('industrialforegoing:mob_duplicator_blacklist', '#allthemods:jank_blacklist */
   void 0; /* [cleanup] mod not installed: allthemods.add('industrialforegoing:mob_crusher_blacklist', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('justdirethings:paradox_deny', '#allthemods:jank_blacklist'); */
+  allthemods.add('justdirethings:paradox_deny', '#allthemods:jank_blacklist');
   void 0; /* [cleanup] mod not installed: allthemods.add('tombstone:unhandled_tamable', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('mob_grinding_utils:no_swab', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('mob_grinding_utils:no_spawn', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('enderio:spawner_blacklist', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('ars_additions:source_spawner_denylist', '#allthemods:jank_blacklist') */
-  void 0; /* [cleanup] mod not installed: allthemods.add('oritech:spawner_blacklist', '#allthemods:jank_blacklist') */
+  allthemods.add('mob_grinding_utils:no_swab', '#allthemods:jank_blacklist')
+  allthemods.add('mob_grinding_utils:no_spawn', '#allthemods:jank_blacklist')
+  allthemods.add('enderio:spawner_blacklist', '#allthemods:jank_blacklist')
+  allthemods.add('ars_additions:source_spawner_denylist', '#allthemods:jank_blacklist')
+  allthemods.add('oritech:spawner_blacklist', '#allthemods:jank_blacklist')
   void 0; /* [cleanup] mod not installed: allthemods.add('occultism:soul_shattered_deny_list', '#allthemods:jank_blacklist') */  
 
 })

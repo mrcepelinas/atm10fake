@@ -56,9 +56,7 @@ ServerEvents.recipes(allthemods => {
     addAACrusher('#c:ores/mithril', 'irons_spellbooks:raw_mithril', 4, 0.5)
 
     //Xycraft World
-    global.xycraftColours.forEach(colour => {
-        addAACrusher(`#c:ores/xychorium_${colour}`, `xycraft_world:xychorium_gem_${colour}`, 4, 0)
-      })
+    void 0; /* [cleanup] mod not installed: global.xycraftColours.forEach(colour => { addAACrusher(`#c:ores/xychorium_${colour}`, `xyc */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

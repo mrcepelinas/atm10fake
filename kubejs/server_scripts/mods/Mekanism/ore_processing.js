@@ -19,11 +19,6 @@ ServerEvents.recipes(allthemods => {
             'copper',
             'iron',
             'gold'
-        ],
-        allthemodium: [
-            'allthemodium',
-            'vibranium',
-            'unobtainium'
         ]
     };
 
@@ -31,10 +26,10 @@ ServerEvents.recipes(allthemods => {
         materials.forEach(material => {
 
             if (mod === 'allthemodium') {
-                washing(`allthemodium:dirty_${material}`, `allthemodium:clean_${material}`, `allthemodium:processing/${material}/slurry/clean`);
-                injecting(`c:crystals/${material}`, `allthemodium:${material}_shard`, `allthemodium:processing/${material}/shard/from_crystal`);
-                crushing(`c:clumps/${material}`, `allthemodium:dirty_${material}_dust`, `allthemodium:processing/${material}/dirty_dust/from_clump`);
-                enriching(`c:dirty_dusts/${material}`, `allthemodium:${material}_dust`, `allthemodium:processing/${material}/dust/from_dirty_dust`);
+                void 0; /* [cleanup] mod not installed: washing(`allthemodium:dirty_${material}`, `allthemodium:clean_${material}`, `allthemodium: */
+                void 0; /* [cleanup] mod not installed: injecting(`c:crystals/${material}`, `allthemodium:${material}_shard`, `allthemodium:proces */
+                void 0; /* [cleanup] mod not installed: crushing(`c:clumps/${material}`, `allthemodium:dirty_${material}_dust`, `allthemodium:proc */
+                void 0; /* [cleanup] mod not installed: enriching(`c:dirty_dusts/${material}`, `allthemodium:${material}_dust`, `allthemodium:proc */
             }
             if (mod === 'alltheores') {
                 allthemods.remove({id: `mekanism:processing/${material}/slurry/dirty/from_raw_block`})

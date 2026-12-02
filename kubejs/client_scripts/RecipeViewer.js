@@ -6,39 +6,39 @@ const runicYEET = [
 ]
 
 RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
-    allthemods.remove('quarryplus:adv_quarry')
-    allthemods.remove('allthetweaks:greg_star')
-    allthemods.remove('allthetweaks:greg_star_block')
+    void 0; /* [cleanup] mod not installed: allthemods.remove('quarryplus:adv_quarry') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('allthetweaks:greg_star') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('allthetweaks:greg_star_block') */
 
     for (let i = 1; i < 10; i++) {
-        allthemods.remove(`allthecompressed:greg_star_block_${i}x`)
+        void 0; /* [cleanup] mod not installed: allthemods.remove(`allthecompressed:greg_star_block_${i}x`) */
     }
 
     //allthemods.remove('relics:researching_table')
-    allthemods.remove("extradisks:infinite_chemical_storage_block")
-    allthemods.remove("extradisks:infinite_chemical_storage_disk")
-    allthemods.remove("extradisks:infinite_chemical_storage_part")
-    allthemods.remove("extradisks:infinite_fluid_storage_block")
-    allthemods.remove("extradisks:infinite_fluid_storage_disk")
-    allthemods.remove("extradisks:infinite_fluid_storage_part")
-    allthemods.remove("extradisks:infinite_item_storage_block")
-    allthemods.remove("extradisks:infinite_item_storage_disk")
-    allthemods.remove("extradisks:infinite_item_storage_part")
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_chemical_storage_block") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_chemical_storage_disk") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_chemical_storage_part") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_fluid_storage_block") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_fluid_storage_disk") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_fluid_storage_part") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_item_storage_block") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_item_storage_disk") */
+    void 0; /* [cleanup] mod not installed: allthemods.remove("extradisks:infinite_item_storage_part") */
 
     let $DyeColor = Java.loadClass("net.minecraft.world.item.DyeColor")
     for (let color of $DyeColor.values()) {
         allthemods.remove(`/refinedstorage:${color}_.*/`)
     }
 
-    allthemods.remove('mekmm:scrap')
-    allthemods.remove('mekmm:scrap_box')
-    allthemods.remove('mekmm:empty_crystal')
-    allthemods.remove('mekmm:uu_matter')
-    allthemods.remove('mekmm:ambient_gas_collector')
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:scrap') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:scrap_box') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:empty_crystal') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:uu_matter') */
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:ambient_gas_collector') */
     allthemods.remove(/mekmm:.*replicat.*/)
     allthemods.remove(/mekmm:.*recycl.*/)
     allthemods.remove(/mekmm:.*planting.*/)
-    allthemods.remove('mekmm:cnc_lathe')
+    void 0; /* [cleanup] mod not installed: allthemods.remove('mekmm:cnc_lathe') */
     allthemods.remove(/mekmm:.*lathing.*/)
     allthemods.remove(/mekmm:.*rolling_mill.*/)
 
@@ -52,7 +52,7 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
 // })
 
 RecipeViewerEvents.removeRecipes(event => {
-    event.remove(["xycraft_machines:extractor/enderio/grains_of_infinity"])
+    void 0; /* [cleanup] mod not installed: event.remove(["xycraft_machines:extractor/enderio/grains_of_infinity"]) */
 })
 
 RecipeViewerEvents.removeEntries('item', allthemods => {
@@ -61,45 +61,45 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
     }
 
     // From JEI blacklist.json
-    allthemods.remove(["immersiveengineering:pickaxe_steel",
-        "immersiveengineering:shovel_steel",
-        "immersiveengineering:axe_steel",
-        "immersiveengineering:hoe_steel",
-        "immersiveengineering:sword_steel",
-        "railcraft:steel_sword",
-        "railcraft:steel_hoe",
-        "railcraft:steel_axe",
-        "railcraft:steel_pickaxe",
-        "railcraft:steel_shovel",
-        "railcraft:steel_boots",
-        "railcraft:steel_chestplate",
-        "railcraft:steel_helmet",
-        "railcraft:steel_leggings",
-        "immersiveengineering:armor_steel_boots",
-        "immersiveengineering:armor_steel_leggings",
-        "immersiveengineering:armor_steel_chestplate",
-        "immersiveengineering:armor_steel_helmet",
+    allthemods.remove([
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         "mekanism:creative_chemical_tank",
         "mekanism:creative_fluid_tank",
         "mekanism:creative_bin",
-        "bigreactors:reinforced_reactorcreativewatergenerator",
-        "bigreactors:basic_turbinecreativesteamgenerator",
-        "bigreactors:reinforced_turbinecreativesteamgenerator",
+        
+        
+        
         "functionalstorage:creative_vending_upgrade",
         "enderio:creative_power",
         "ae2:creative_storage_cell",
         "mysticalagriculture:creative_soulium_dagger",
         "modularrouters:creative_module",
-        "modern_industrialization:creative_tank",
-        "modern_industrialization:creative_storage_unit",
+        
+        
         "pneumaticcraft:creative_upgrade",
-        "quarryplus:creative_generator",
-        "rftoolspower:dimensionalcell_creative",
-        "xycraft_machines:item_selector",
-        "xycraft_machines:fluid_selector",
-        "stevescarts:module_creative_engine",
-        "stevescarts:module_creative_hull",
-        "stevescarts:upgrade_creative_mode",
+        
+        
+        
+        
+        
+        
+        
         "ftbquests:stage_barrier",
         "ftbquests:barrier",
         "forbidden_arcanus:draco_arcanus_boots",
@@ -114,26 +114,25 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "forbidden_arcanus:draco_arcanus_sword",
         "forbidden_arcanus:draco_arcanus_staff",
         "naturesaura:multiblock_maker",
-        "modern_industrialization:creative_barrel",
-        "mininggadgets:upgrade_battery_creative",
-        "immersiveengineering:capacitor_creative",
-        "twilightforest:uncrafting_table",
-        "mifa:efficiency_addon_5",
-        "mifa:efficiency_addon_6",
-        "mifa:efficiency_addon_7",
-        "mifa:efficiency_addon_8",
-        "mifa:processing_addon_5",
-        "mifa:processing_addon_6",
-        "mifa:processing_addon_7",
-        "mifa:processing_addon_8",
-        "mifa:speed_addon_5",
-        "mifa:speed_addon_6",
-        "mifa:speed_addon_7",
-        "mifa:speed_addon_8"]
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        "mifa:speed_addon_7"]
     )
 
     if (Platform.isLoaded("hyperbox")) {
-        allthemods.remove("hyperbox:hyperbox")
+        void 0; /* [cleanup] mod not installed: allthemods.remove("hyperbox:hyperbox") */
     }
 
     allthemods.remove(stack => {

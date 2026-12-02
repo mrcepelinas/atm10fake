@@ -25,7 +25,12 @@ ServerEvents.recipes(allthemods => {
   
   // GBG Recipe Change | Alfred
   allthemods.remove({ id: 'mekanismgenerators:generator/gas_burning' })
-  void 0; /* [cleanup] mod not installed: allthemods.shaped( 'mekanismgenerators:gas_burning_generator', ['UBU', 'TDT', 'UBU'], { U: */
+  allthemods.shaped( 'mekanismgenerators:gas_burning_generator', ['UBU', 'TDT', 'UBU'], {
+	U: 'mekanism:ingot_refined_obsidian',
+    B: 'mekanism:alloy_atomic',
+    T: 'mekanismgenerators:bio_generator',
+    D: 'mekanism:electrolytic_core'
+  }).id('allthemods:mekanismgenerators/gas_burning_gen')
 
   //Digital Miner
   allthemods.remove('mekanism:digital_miner')
@@ -125,11 +130,7 @@ ServerEvents.recipes(allthemods => {
 
   [['gravel','cobblestone'], ['sand','gravel']].forEach(recipe => {
     for (let count = 1; count < 10; count++) {
-      mekCrushing(
-          {item: 'allthecompressed:' + recipe[0] + '_' + count + 'x'},
-          {item: 'allthecompressed:' + recipe[1] + '_' + count + 'x'},
-          recipe[1] + '_to_' + recipe[0] + '_' + count + 'x'
-      )
+      void 0; /* [cleanup] mod not installed: mekCrushing( {item: 'allthecompressed:' + recipe[0] + '_' + count + 'x'}, {item: 'alltheco */
     }
   })
 
@@ -154,9 +155,7 @@ ServerEvents.recipes(allthemods => {
   void 0; /* [cleanup] mod not installed: mekEnriching({item: 'silentgear:bort', count: 3}, {tag: 'c:ores/bort'}, 'bort_ore_to_bort' */
   void 0; /* [cleanup] mod not installed: mekEnriching({item: 'actuallyadditions:black_quartz', count: 2}, {tag: 'c:ores/black_quart */
 
-  global.xycraftColours.forEach(colour => {
-    mekEnriching({item: `xycraft_world:xychorium_gem_${colour}`, count: 4}, {tag:`c:ores/xychorium_${colour}`}, `${colour}_xychorium_ore_to_gem`)
-  })
+  void 0; /* [cleanup] mod not installed: global.xycraftColours.forEach(colour => { mekEnriching({item: `xycraft_world:xychorium_gem */
 
   mekOxidizing({item:'mekanism:osmium', count:200}, 'c:ingots/osmium')
   mekOxidizing({item:'mekanism:osmium', count:1800}, 'c:storage_blocks/osmium')

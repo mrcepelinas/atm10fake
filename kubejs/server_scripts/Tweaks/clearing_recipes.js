@@ -29,11 +29,7 @@ ServerEvents.recipes(allthemods => {
 		"wyvern_io_crystal",
 		"wyvern_wireless_crystal"
 	]
-	draconicclearing.forEach((name) => {
-		let material = Item.of(`draconicevolution:${name}`)
-		
-		allthemods.shapeless(material, [material]).id(`allthemods:clear_draconicevolution/${name}`)
-	})
+	void 0; /* [cleanup] mod not installed: draconicclearing.forEach((name) => { let material = Item.of(`draconicevolution:${name}`) a */
 	
 	// Powah Energizing Rod Clearing
 	const powahclearing = [

@@ -3,9 +3,21 @@
 
 ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'aeinfinitybooster:infinity_card' })
-    void 0; /* [cleanup] mod not installed: allthemods.shaped('aeinfinitybooster:infinity_card', ['EBE', 'BUB', 'NNN'], { U: 'alltheor */
+    allthemods.shaped('aeinfinitybooster:infinity_card', ['EBE', 'BUB', 'NNN'], {
+        U: 'alltheores:lumium_gear',
+        B: 'ae2:wireless_booster',
+        E: 'alltheores:enderium_gear',
+        N: 'minecraft:netherite_ingot'
+    }).id('allthemods:aeinfinitybooster/infinity_card')
 
-    void 0; /* [cleanup] mod not installed: allthemods.shaped('kubejs:universal_press', ['FPF', 'CSL', 'FEF'], { F: '#c:ingots/sky_ste */
+    allthemods.shaped('kubejs:universal_press', ['FPF', 'CSL', 'FEF'], {
+        F: '#c:ingots/sky_steel',
+        P: 'ae2:silicon_press',
+        C: 'ae2:calculation_processor_press',
+        S: 'minecraft:slime_ball',
+        L: 'ae2:logic_processor_press',
+        E: 'ae2:engineering_processor_press'
+    }).id('allthemods:universal_press')
 
 
     function universalPress(input, output, id) {
@@ -111,8 +123,8 @@ ServerEvents.recipes(allthemods => {
         allthemods.shapeless(`ae2:${color}_smart_dense_cable`, [`4x ae2:${color}_smart_cable`]).id(`allthemods:ae2/${color}_smart_to_dense`);
     });
 
-    void 0; /* [cleanup] mod not installed: allthemods.shapeless(` 4x ae2:fluix_covered_cable`,[`ae2:fluix_covered_dense_cable`]).id(` */
-    void 0; /* [cleanup] mod not installed: allthemods.shapeless(` 4x ae2:fluix_smart_cable`,[`ae2:fluix_smart_dense_cable`]).id(`allt */
+    allthemods.shapeless(` 4x ae2:fluix_covered_cable`,[`ae2:fluix_covered_dense_cable`]).id(`allthemods:ae2/dense_to_normal`)
+    allthemods.shapeless(` 4x ae2:fluix_smart_cable`,[`ae2:fluix_smart_dense_cable`]).id(`allthemods:ae2/smart_dense_to_smart_normal`)
 
     // duplicating universal press with the circuit slicer for when you used up all your presses
     createCrystalAssemblerRecipe(

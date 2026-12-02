@@ -211,9 +211,7 @@ KubeJSTweaks.beforeRecipes(event => {
     void 0; /* [cleanup] mod not installed: event.disable(["create_dragons_plus:crafting/fragile_fluid_tank", "create_dragons_plus:cra */
   }
 
-  event.getEntry("justenoughbreeding:breeding/iceandfire/lightning_dragon").forEach(entry => {
-    void 0; /* [cleanup] mod not installed: entry.replaceValueAtKey("outputs", "item", "iceandfire:dragonegg_amythest", "iceandfire:dr */
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("justenoughbreeding:breeding/iceandfire/lightning_dragon").forEach(entry => */
 
   event.getEntry(["apotheosis:pinnacle_spawner_upgrade_rune", "apotheosis:raven_enchanting_table"]).forEach(entry => entry.ignoreWarning())
 
@@ -250,10 +248,7 @@ KubeJSTweaks.beforeRecipes(event => {
 
   void 0; /* [cleanup] mod not installed: event.getEntry(["immersiveengineering:crafting/plate_calorite_hammering", "immersiveengine */
 
-  event.getEntry("ad_astra:astrodux").forEach(entry => {
-    entry.json()["addProperty(java.lang.String,java.lang.String)"]("type", "minecraft:crafting_shaped")
-    void 0; /* [cleanup] mod not installed: entry.json().add("result", { "type": "component", "id": "patchouli:guide_book", "component */
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("ad_astra:astrodux").forEach(entry => { entry.json()["addProperty(java.lang */
 
   void 0; /* [cleanup] mod not installed: event.getEntry(["immersiveengineering:crusher/ice_shard", "immersiveengineering:crusher/ve */
 
