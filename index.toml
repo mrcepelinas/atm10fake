@@ -7,6 +7,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 [[files]]
 file = "config/Mekanism/client.toml"
 hash = "2d9721b1f65f78aac6cd57a6e75040f2467e7a9c85c5c5c0652110c827576bd5"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -51,6 +52,7 @@ hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
 [[files]]
 file = "config/Mekanism/tools-client.toml"
 hash = "35d13264e852fee60462bbf0aa0ce3de3684906e479d4df3519b6626bc8d2fe7"
+preserve = true
 
 [[files]]
 file = "config/Mekanism/tools-materials-startup.toml"
@@ -71,6 +73,7 @@ hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 [[files]]
 file = "config/advanced_ae-client.toml"
 hash = "2589ed3e028e2e3c3224d8b5167fea9be8620e9f4290c0f56c8a8942e236f18c"
+preserve = true
 
 [[files]]
 file = "config/advanced_ae-common.toml"
@@ -79,6 +82,7 @@ hash = "a8a9ecfd4d9e535897e3cdf5c383edcc870dadff1b5ef7f5572b3e287f4e5eca"
 [[files]]
 file = "config/ae2-client.toml"
 hash = "ead18c884b4c47f5b2c4ecbc34d283373f38e238788f15be8db9602f80d154ad"
+preserve = true
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -87,6 +91,7 @@ hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
 [[files]]
 file = "config/ae2wtlib-client.toml"
 hash = "66eb72801ef7bf95faa4c21af620621c8127b4276f4e5d3901926e615abd2ffd"
+preserve = true
 
 [[files]]
 file = "config/ae2wtlib.toml"
@@ -155,6 +160,7 @@ hash = "b3d7e25bcf4c2453fbdfb666386bfb0d7babf288e0222cdb769078e324c4d303"
 [[files]]
 file = "config/ars_elemental-client.toml"
 hash = "8e110b4e79206ba0ab77eae7a0581ad19cdd1eb43aa2e85ce9c3686f82253fb6"
+preserve = true
 
 [[files]]
 file = "config/ars_elemental-common.toml"
@@ -323,6 +329,7 @@ hash = "cc270ccbb8e4500daa85471fc073d6d4ef7879f2b109b74fc9a4949af1b28e0d"
 [[files]]
 file = "config/ars_nouveau-client.toml"
 hash = "442e7d4aa8f85dc37e8bfa29a71126b1757056a82cb825e606fae4470a814a56"
+preserve = true
 
 [[files]]
 file = "config/ars_nouveau-common.toml"
@@ -707,6 +714,7 @@ hash = "cd85630b4f7e3387557b3288d1e102deb8a7dd030e36a22696835ee9f4bd293b"
 [[files]]
 file = "config/astralsorcery-client.toml"
 hash = "61970bc8be4bb50d908898f4642de491f0bb84b90ddc3726bdd744da50335d24"
+preserve = true
 
 [[files]]
 file = "config/astralsorcery-startup.toml"
@@ -735,10 +743,12 @@ hash = "10d7804dae44d1e3e342a9db051dcb46e85dcfb1a628d2709fd501dfff65479b"
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
 hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
+preserve = true
 
 [[files]]
 file = "config/betteradvancements-client.toml"
 hash = "38e88509078026a5a660e00947e5a6db74a3c374c8c7978ef64c360167f84db9"
+preserve = true
 
 [[files]]
 file = "config/betterstrongholds-neoforge-1_21.toml"
@@ -795,6 +805,7 @@ hash = "596a9276f68bd49ad010420cbcad2c84d093553478fd1f91c3d66579f2416776"
 [[files]]
 file = "config/cataclysm-client.toml"
 hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
+preserve = true
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -807,6 +818,7 @@ hash = "a1e10ddc8e53b5979307cecc089e0673c87c1af40ad2de0831de6ef2a90e899c"
 [[files]]
 file = "config/cbc_enhanced_shells-client.toml"
 hash = "c840569a139b4014ef51e7ef13d20c6d034f60d449d90b3ae3e9ffc894b79b2a"
+preserve = true
 
 [[files]]
 file = "config/cbc_enhanced_shells-common.toml"
@@ -819,6 +831,7 @@ hash = "3535071fa5cce6de6d899a9de90c5532241b51091efe99c4f48a32e6d2a92689"
 [[files]]
 file = "config/copycats-client.toml"
 hash = "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598"
+preserve = true
 
 [[files]]
 file = "config/copycats-common.toml"
@@ -831,6 +844,7 @@ hash = "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646"
 [[files]]
 file = "config/create-client.toml"
 hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+preserve = true
 
 [[files]]
 file = "config/create-common.toml"
@@ -843,6 +857,7 @@ hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 [[files]]
 file = "config/createbigcannons-client.toml"
 hash = "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6"
+preserve = true
 
 [[files]]
 file = "config/createbigcannons-server.toml"
@@ -851,6 +866,7 @@ hash = "f9b43150ae555d8c43f6a65f41a0c3b31dc344eb01c7f6b2608fd0a016294b0c"
 [[files]]
 file = "config/cucumber-client.toml"
 hash = "f2fdac37f99ad4c9b886a9c29940fbea5c94bc46fe6ea9b0648a055daef735ba"
+preserve = true
 
 [[files]]
 file = "config/cucumber-common.toml"
@@ -867,6 +883,7 @@ hash = "aa0b18642df9fb56c45e03c948b614f158b792c15b85cf0094af1dcca516ec3a"
 [[files]]
 file = "config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+preserve = true
 
 [[files]]
 file = "config/curios-common.toml"
@@ -887,6 +904,7 @@ hash = "216cba34f4b7bb6f75ac414c98bea3ec02765adaa369f3d681c3b01ee62faaf5"
 [[files]]
 file = "config/easy_villagers-client.toml"
 hash = "8708d36676467146df200eb77edec4b322d744ae0a2269ed999af2f024ead9c6"
+preserve = true
 
 [[files]]
 file = "config/easy_villagers-server.toml"
@@ -899,6 +917,7 @@ hash = "9fa24b9307a960428865fddf89bf18ad0659141055e918cd113a3e510a2d2b7f"
 [[files]]
 file = "config/enderio/base-client.toml"
 hash = "c5570041f22b6187097fc94d815b924ac6c509f2912448a2c9f7318db8becec3"
+preserve = true
 
 [[files]]
 file = "config/enderio/base-common.toml"
@@ -911,6 +930,7 @@ hash = "203f6a2b24ba8692090b3ffd49cc2189e6771471e296410e129801c90acc367a"
 [[files]]
 file = "config/enderio/machines-client.toml"
 hash = "6b303454109537986add2d40f2bccaf7cde5664292add33c81d7b08ed8c92e67"
+preserve = true
 
 [[files]]
 file = "config/enderio/machines-common.toml"
@@ -931,6 +951,7 @@ hash = "d9bdb8e3cc95095a3bb22d0257c2b374ebf8a0b92bbeacfd1bbb62d40b7ef087"
 [[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+preserve = true
 
 [[files]]
 file = "config/farmersdelight-common.toml"
@@ -951,6 +972,7 @@ hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
 [[files]]
 file = "config/fluxnetworks-client.toml"
 hash = "96ffd6fb2279808962876c9601ccbaf51ca6ea8b77451fa3ee1d2f0f5a0df7cb"
+preserve = true
 
 [[files]]
 file = "config/fluxnetworks-common.toml"
@@ -963,6 +985,7 @@ hash = "598f3bdb74d030f2f5b50c38ae9436610302f3b3e08165b1fcdbec3397ca763a"
 [[files]]
 file = "config/flywheel-client.toml"
 hash = "4f60afafe27bd7e7098605e5468e89a651b89ffeda1698a06f81bd7161cef767"
+preserve = true
 
 [[files]]
 file = "config/fml.toml"
@@ -975,6 +998,7 @@ hash = "7d3dbac2eff234d2b3dfa7a969287f3d7fdfc6450d9287299f09f6961480cb1f"
 [[files]]
 file = "config/ftbchunks-client.snbt"
 hash = "a09f677edc02c7253998f43a181674f9df4bdcf41d5c4401ef87a2f1e4352d7c"
+preserve = true
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -987,6 +1011,7 @@ hash = "586b35a2681e6326a6ecde72509d6c1554f5b18b41defb768d6d1570b7c71f8e"
 [[files]]
 file = "config/ftblibrary-client.snbt"
 hash = "7b2c87d80d74b8044b63e6c339619f00670c1d007d1959a31ec6ddf0e3601203"
+preserve = true
 
 [[files]]
 file = "config/ftbqopt.snbt"
@@ -995,6 +1020,7 @@ hash = "e9b2aac274fca344993154713919afc40de44be68c2978e84efa6a74aa915a29"
 [[files]]
 file = "config/ftbquests-client.snbt"
 hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
+preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/README.md"
@@ -6051,6 +6077,7 @@ hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 [[files]]
 file = "config/ftbultimine-client.snbt"
 hash = "67dadd3f0812bc01a0b0ca6fb204961512ce1332e97fe42dba2cb57813a496ef"
+preserve = true
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -6063,6 +6090,7 @@ hash = "5bd7b51a19e26a0da910d2cd3908cda0f56cc42396db00fc6d9f242ee9aeca6e"
 [[files]]
 file = "config/functionalstorage/functionalstorage-client.toml"
 hash = "7255125d2daca7b2f538451b5117511b30efd720c876366fe2b6a31942593404"
+preserve = true
 
 [[files]]
 file = "config/functionalstorage/functionalstorage-common.toml"
@@ -6175,6 +6203,7 @@ hash = "c1322190d23589bd63d45577b340904f45f73a246690b514d468e68f4b24d350"
 [[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "6beb668c942a607fd602e65ebec4281939eb0122c4fff02f01336bb47d257963"
+preserve = true
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
@@ -6219,50 +6248,62 @@ hash = "702acd04d99445bce659d04fcc488e1a98c8a803983c31ae262b0f3a47fdc8d3"
 [[files]]
 file = "config/jei/blacklist.json"
 hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+preserve = true
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
 hash = "aa4ef758061013cfdac67aafb156d267f31b05ab9f6beeb048075ac8d41c379f"
+preserve = true
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
 hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
 
 [[files]]
 file = "config/jei/client/default/jei-debug.ini"
 hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
 
 [[files]]
 file = "config/jei/client/default/jei-mod-id-format.ini"
 hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
 hash = "f3bf22677109359f23a37e6d32cac47e7e433ea5a38560a123b4dff60c33f05c"
+preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
 hash = "c6b522a647b7f608107ef6e3472765715373a1cc3682f11aa8ed8c599ff38821"
+preserve = true
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
 hash = "e0715e1b9408fe9ae2689f48d1faadc586588eddd58957101e66bfc1ca1dd6d3"
+preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
 hash = "43fb129eaefe487db11e7e826c9bd974e603778712eba667b6e1513612f915e4"
+preserve = true
 
 [[files]]
 file = "config/jei/world/local/New World/lookupHistory.json"
 hash = "265c410c33ba016effd244218db82bc0eb8bd554f674a4d6155479aa88a2739c"
+preserve = true
 
 [[files]]
 file = "config/jei/world/server/SMP (cepix_online 53128)/bookmarks.json"
 hash = "25cc8acd8208e8074a6fb51fd355bc92f8546d3e74b3cf1c8178b64f96cf749f"
+preserve = true
 
 [[files]]
 file = "config/jei/world/server/SMP (cepix_online 53128)/lookupHistory.json"
 hash = "a722f938ef3799f544e4c9eea606fc5cd1f370840bf55e6069390327b3df2b5b"
+preserve = true
 
 [[files]]
 file = "config/jeistuff-common.toml"
@@ -6271,6 +6312,7 @@ hash = "8771a86398b2dbddfd271bf39f78168064ecc8207220af9b5aba5c7c89004728"
 [[files]]
 file = "config/justdirethings-client.toml"
 hash = "ba828ddc6c57d971b9fa2591e9676229663be1ce6726173cce45bc442e96e7f6"
+preserve = true
 
 [[files]]
 file = "config/justdirethings-server.toml"
@@ -6379,18 +6421,22 @@ hash = "4d1bfbfa6b2482e5d84d6af0dde6581359c6808e64e542809ddf21be33d98427"
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
 hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+preserve = true
 
 [[files]]
 file = "config/mezz_config_gui/client/default/mezz_config_gui.ini"
 hash = "df11a7df0d188590fbcdacfe5505232c9bbc3a838290db20ae71f5682a22b817"
+preserve = true
 
 [[files]]
 file = "config/mezz_config_gui/client/mod-navigation.ini"
 hash = "045417a1378ee28eb13ad64a007ab1fed23abf8e607aea91b757a477929c801c"
+preserve = true
 
 [[files]]
 file = "config/mffs-client.toml"
 hash = "dbd88e004ac4f834a41d29a546f490c22815b40e6af1ce568ddb84fbef819df6"
+preserve = true
 
 [[files]]
 file = "config/mffs-common.toml"
@@ -6403,6 +6449,7 @@ hash = "a189a7fea65b50f1a7d63e74561d2440f920a0ade48ae2d4b35ffb13c4e477fd"
 [[files]]
 file = "config/modelfix-client.toml"
 hash = "ae36e7199d4138e363e1565fbb8059984ca0b4f037a3cda7cfc4c15443862db0"
+preserve = true
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -6415,6 +6462,7 @@ hash = "cda1de84880f439d9c8a025861a483d51972e76b8a5a6a253dd0196aec821ac5"
 [[files]]
 file = "config/modonomicon-client.toml"
 hash = "f7301ac5c174fd4958b6a7bbca7d6211da2f4ac83f85ef87e55461a2110f9044"
+preserve = true
 
 [[files]]
 file = "config/modularbees-common.toml"
@@ -6423,6 +6471,7 @@ hash = "b4d7805fb294358177c7fbb473bd44747a7ee385021f27d745b8f8923134466a"
 [[files]]
 file = "config/modularrouters-client.toml"
 hash = "b16f6bdc96252b1a8d2b2a9bf7672d2fc98663db5bb478f0f6d61d660c60eaf4"
+preserve = true
 
 [[files]]
 file = "config/modularrouters-common.toml"
@@ -6431,6 +6480,7 @@ hash = "980a4c63a0a10855cdf973a10a23c5b83a58bcb3c45cb2ed32390e86378cd532"
 [[files]]
 file = "config/moonlight-client.toml"
 hash = "dce19661acd04241ac6d04fd2baa02c5a59cf1672c52ec07cfeeccd9a4e7ea62"
+preserve = true
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -6451,6 +6501,7 @@ hash = "678a52efe8c99f6209a8656c8d73867c1c570d773d3e6f5f182b8f749b3eae59"
 [[files]]
 file = "config/neoforge-client.toml"
 hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+preserve = true
 
 [[files]]
 file = "config/neoforge-common.toml"
@@ -6463,6 +6514,7 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 [[files]]
 file = "config/neovitae-client.toml"
 hash = "b86bee41546032426ab5ed4bdc5b0dd23db2f5cf0429a87e650bf75a3c567926"
+preserve = true
 
 [[files]]
 file = "config/neovitae-server.toml"
@@ -6475,6 +6527,7 @@ hash = "73ea42cef9dfc2ebb8c82535e8ea5af0820aceb2922635820b8a309e283cfc54"
 [[files]]
 file = "config/occultism-client.toml"
 hash = "839dc8afb493c06c769ba0a17cf1ea985f767b285ac748575c31500e49d40ac9"
+preserve = true
 
 [[files]]
 file = "config/occultism-server.toml"
@@ -6491,6 +6544,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 [[files]]
 file = "config/oritech-client.toml"
 hash = "5301b6f30f1cb2e69ca11253e66ee3d3ff4bc4fb31642a7d352930ada0b21be0"
+preserve = true
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -6503,6 +6557,7 @@ hash = "a25f0b157d21fa84ffbb75949f427fd95d26fe2e4cc3f4d225a0dec15b9f326a"
 [[files]]
 file = "config/patchouli-client.toml"
 hash = "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d"
+preserve = true
 
 [[files]]
 file = "config/placebo.cfg"
@@ -6511,6 +6566,7 @@ hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
 [[files]]
 file = "config/pneumaticcraft-client.toml"
 hash = "d359f839fe527c3055748cd98c9ddfa6568a6a66edc49663e7069dbe21d2495b"
+preserve = true
 
 [[files]]
 file = "config/pneumaticcraft-common.toml"
@@ -6539,6 +6595,7 @@ hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
 [[files]]
 file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+preserve = true
 
 [[files]]
 file = "config/powah.json5"
@@ -6547,6 +6604,7 @@ hash = "aeaedba1a7b7732e561467f71b136e5cade50ae561ae217361271fe5efbf87b2"
 [[files]]
 file = "config/productivebees-client.toml"
 hash = "fbadcf6d93d3b150d0375d2ffef9fcc833f164b86e7db7578029a87b6ae0501c"
+preserve = true
 
 [[files]]
 file = "config/productivebees-server.toml"
@@ -6559,6 +6617,7 @@ hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
 [[files]]
 file = "config/refurbished_furniture.client.toml"
 hash = "531d089119a8002ff2fc3e4ff2dca867744227c2b8d5444be733d676e7af72e8"
+preserve = true
 
 [[files]]
 file = "config/refurbished_furniture.server.toml"
@@ -6567,6 +6626,7 @@ hash = "82a6d7d2d42b403824473c66fe9c9cd8caec328f27ffed77f4c8c9d43c5f2af9"
 [[files]]
 file = "config/regions_unexplored/client.json"
 hash = "219a24a03c06a9171e1b04e1bd361a9332905dd79d0b94a4c805b4358a41ee1d"
+preserve = true
 
 [[files]]
 file = "config/regions_unexplored/common.json"
@@ -6583,6 +6643,7 @@ hash = "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013"
 [[files]]
 file = "config/rootsclassic-client.toml"
 hash = "657b72b9d50c57665b003fe54a64633514c272bd2af14838dadedce7b7061453"
+preserve = true
 
 [[files]]
 file = "config/rootsclassic-common.toml"
@@ -6591,6 +6652,7 @@ hash = "9d0c53bd2b6c28bd7b2eb5df887951dda3afbc49e55d74c2c4c1185c1efe34b5"
 [[files]]
 file = "config/sable-client.toml"
 hash = "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4"
+preserve = true
 
 [[files]]
 file = "config/sable-common.toml"
@@ -6611,6 +6673,7 @@ hash = "8d3b81bd9c12cefce965196bc430d22e9b90733f1bca7acec3734f3d52eb49c1"
 [[files]]
 file = "config/simulated-client.toml"
 hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
+preserve = true
 
 [[files]]
 file = "config/simulated-server.toml"
@@ -6647,6 +6710,7 @@ hash = "fa0948d11cde985637e86f4d6f1bd8a95bc0119d3b6f63bb2022c24744beeb90"
 [[files]]
 file = "config/sophisticatedcore-client.toml"
 hash = "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f"
+preserve = true
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
@@ -6655,6 +6719,7 @@ hash = "5451f765ad4d4eb0da104564e0bc16ad91a5b349ea00d8c1d86dc1f4f2b3a5f8"
 [[files]]
 file = "config/sophisticatedstorage-client.toml"
 hash = "45923fce3aebf26b0932687f1f06048fca5f716a865e98edf6066f5f2e99ec30"
+preserve = true
 
 [[files]]
 file = "config/sophisticatedstorage-common.toml"
@@ -6667,6 +6732,7 @@ hash = "f88632fefa36ce5eb3c411a5167a1c0c90749bba9fc1714c8956b46aad86bb78"
 [[files]]
 file = "config/sort_it_out/client_preferences.json5"
 hash = "b4a77555e3fd18ae3ca3400198ba7dfcea41c82d975d603e24ecfbcd0e38a903"
+preserve = true
 
 [[files]]
 file = "config/spark/config.json"
@@ -6675,6 +6741,7 @@ hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
 [[files]]
 file = "config/spark/tmp-client/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+preserve = true
 
 [[files]]
 file = "config/spark/tmp/about.txt"
@@ -6683,6 +6750,7 @@ hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
 [[files]]
 file = "config/supplementaries-client.toml"
 hash = "05e5e95a563d78317ca78b55038a308db39f1148bf41de2cb3e1c79664ee8492"
+preserve = true
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -6699,6 +6767,7 @@ hash = "8a4a1dc4ae91de0aee98878ecbcb75f04bcebd84f478e65d4c0e5039449a3acc"
 [[files]]
 file = "config/the_bumblezone/client.toml"
 hash = "bf0a1bb195fc833faaa368e817da0d8a9dd20aa499201169ab32ac3e7d415769"
+preserve = true
 
 [[files]]
 file = "config/the_bumblezone/dimension.toml"
@@ -6727,6 +6796,7 @@ hash = "419a23e2c00bb42a68c4285244a50d92bd63d1d16a6e08cc61ef4531fd958579"
 [[files]]
 file = "config/tombstone-client.toml"
 hash = "a5d75697b44476b81a5abdfa2686a9300d6e619a2573a84541de1639874a4487"
+preserve = true
 
 [[files]]
 file = "config/tombstone-common.toml"
@@ -13916,11 +13986,6 @@ hash = "8a857077b98b950607b66b0c4fec557f214190dd6657d5fc49cc3b8540126b5b"
 metafile = true
 
 [[files]]
-file = "mods/ars-ocultas.pw.toml"
-hash = "79b83cf9e61a927c48df33564bcf46f6e4ca861aa79249d2d6d87a99df09a96d"
-metafile = true
-
-[[files]]
 file = "mods/artifacts.pw.toml"
 hash = "93c413ff9f724a5e296b5fd628e652af46bef38bcc2d9f720546797c96700f52"
 metafile = true
@@ -14023,11 +14088,6 @@ metafile = true
 [[files]]
 file = "mods/corgilib.pw.toml"
 hash = "2b8c5286980b8d864085d02a6b2153cefa401a965833139ffac8e7661a322f7c"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics.pw.toml"
-hash = "3b8895369640b2a52d3e05f7186185ba6798e44d513f11c5427a0fe9c16769e9"
 metafile = true
 
 [[files]]
@@ -14441,11 +14501,6 @@ hash = "ff407a1e06ce5a70fd10e60a9c822a69d2722d8d1b5751918ff65145a976036e"
 metafile = true
 
 [[files]]
-file = "mods/occultism.pw.toml"
-hash = "b8c0d5c9a69b45135efd1e4a329e455d884c3378c4ebe3e0ad5794b5ddcc1414"
-metafile = true
-
-[[files]]
 file = "mods/oh-the-biomes-weve-gone.pw.toml"
 hash = "fdaa22d49ee4987c2d0c012e24c7b44d50a653519767d18371e8d778c188f184"
 metafile = true
@@ -14546,11 +14601,6 @@ hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
 metafile = true
 
 [[files]]
-file = "mods/sable.pw.toml"
-hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
-metafile = true
-
-[[files]]
 file = "mods/scalable-cats-force.pw.toml"
 hash = "9d7d8336694339b4b2146fc183456744f646d1a050ae17f9b9f0b510f33debb5"
 metafile = true
@@ -14648,11 +14698,6 @@ metafile = true
 [[files]]
 file = "mods/valhelsia-core.pw.toml"
 hash = "f05197caaa06d6cf3807ae2d81928c4f5eff1336597b863207c6320ab7f2e4b0"
-metafile = true
-
-[[files]]
-file = "mods/waystones-sable.pw.toml"
-hash = "c452c85bb210ec721793610924e61bd11d7c67b46815ac49106fd851dc1e877c"
 metafile = true
 
 [[files]]
