@@ -1,0 +1,14 @@
+{
+	id: "6329856B9A5563C4"
+	loot_size: 1
+	order_index: 59
+	rewards: [{
+		count: 2
+		id: "0309C39178E52F82"
+		item: {
+			count: 1
+			id: "minecraft:nether_star"
+		}
+		weight: 0.5f
+	}]
+}

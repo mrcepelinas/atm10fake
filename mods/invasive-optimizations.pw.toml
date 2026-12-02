@@ -1,0 +1,13 @@
+name = "Invasive Optimizations"
+filename = "invasiveopts-1.0.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pynl8zUh/versions/kA1h4cai/invasiveopts-1.0.24.jar"
+hash-format = "sha512"
+hash = "51f7605f266494e7148490c13fa251070930c167ed23b9151f27e6b97eedec3205b8145fa1478c97fd8c785fc736645a439a046e892d8e337c0c3df620ee4c30"
+
+[update]
+[update.modrinth]
+mod-id = "pynl8zUh"
+version = "kA1h4cai"

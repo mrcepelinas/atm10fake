@@ -1,0 +1,20 @@
+{
+	"chapters/building_tips.snbt": {
+		quest.22D2CFDDB06C720C.quest_desc: {
+			new: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks a pickaxe/axe/shovel of its tier can!"]
+			old: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks that same pickaxe/axe/shovel tier can!"]
+		}
+	}
+	"chapters/mekanism.snbt": {
+		quest.6DC1E08D019FD543.quest_desc: {
+			new: [
+				"Нашим &7кристалам&r потрібно ще більше &lобробки&r! \\n\\nПовторіть попередні кроки зі створення &6&lТермічної випарної установки&r, щоб отримати &eропу&r. \\n\\nВикористайте &9&lЕлектролітичний сепаратор&r, щоб відокремити &eхлор &fвід &eропи&r. \\n\\nПотім отримайте &bводень&r, подавши &9воду &fв &9&lЕлектролітичний сепаратор&r. \\n\\nЗ'єднайте &eхлор &fта &bводень &fу &a&lХімічному наповнювачі&r, щоб отримати &3хлороводень&r! \\n\\nЗа допомогою &c&lХімічного ін'єктора&r ми можемо &cввести &f&7кристали&f &3хлороводнем&r, щоб отримати 2 &7осколки руди&r з кожного &7кристалу руди&r."
+				"{image:atm:textures/questpics/mek/mek_tier4_3.png width:250 height:100 align:center}"
+			]
+			old: [
+				"Нашим &7кристалам&r потрібно ще більше &lобробки&r! \\n\\nПовторіть попередні кроки зі створення &6&lТермічної випарної установки&r, щоб отримати &eропу&r. \\n\\nВикористайте &9&lЕлектролітичний сепаратор&r, щоб відокремити &eхлор &fвід &eропи&r. \\n\\nПотім отримайте &bкисень&r, подавши &9воду &fв &9&lЕлектролітичний сепаратор&r. \\n\\nЗ'єднайте &eхлор &fта &bкисень &fу &a&lХімічному наповнювачі&r, щоб отримати &3хлороводень&r! \\n\\nЗа допомогою &c&lХімічного ін'єктора&r ми можемо &cввести &f&7кристали&f &3хлороводнем&r, щоб отримати 2 &7осколки руди&r з кожного &7кристалу руди&r."
+				"{image:atm:textures/questpics/mek/mek_tier4_3.png width:250 height:100 align:center}"
+			]
+		}
+	}
+}

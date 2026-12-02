@@ -1,0 +1,13 @@
+name = "EvilCraft"
+filename = "evilcraft-1.21.1-neoforge-1.2.96.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3ANq2btA/versions/vw8vbIxF/evilcraft-1.21.1-neoforge-1.2.96.jar"
+hash-format = "sha512"
+hash = "6ccdbbb4ae351e5b68304663d70203dd287b484ac427c5ee11e1c997a67334bd22c6d81d34155af33f58b5600e423b03e569302fe3e8eed8ce0a40709b761bd2"
+
+[update]
+[update.modrinth]
+mod-id = "3ANq2btA"
+version = "vw8vbIxF"

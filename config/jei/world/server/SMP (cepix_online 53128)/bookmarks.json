@@ -1,0 +1,7 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"apotheosis:tiered/ascent\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"apotheosis:tiered/pinnacle\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:blaze_cake"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create:mechanical_crafting/crushing_wheel","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"}
+]

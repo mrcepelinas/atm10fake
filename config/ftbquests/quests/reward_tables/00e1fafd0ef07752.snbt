@@ -1,0 +1,32 @@
+{
+	id: "00E1FAFD0EF07752"
+	loot_size: 1
+	order_index: 51
+	rewards: [
+		{
+			count: 16
+			id: "679FBBB8A1AA1C64"
+			item: {
+				count: 1
+				id: "alltheores:bronze_ingot"
+			}
+		}
+		{
+			count: 32
+			id: "688E20D8ECBDAC8E"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+		}
+		{
+			count: 8
+			id: "7167E7F866124A9D"
+			item: {
+				count: 1
+				id: "alltheores:steel_ingot"
+			}
+			weight: 0.7f
+		}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	chapter_group.snbt: {
+		chapter_group.6614EE2378B8AFB9.title: {
+			new: "Ressources"
+			old: "Resources"
+		}
+		chapter_group.22FB35B0FEF1343D.title: {
+			new: "Outils et Armes"
+			old: "Outils et Armures"
+		}
+		chapter_group.2084F3F6FB861C5B.title: {
+			new: "Quête Principale"
+			old: "Ligne principale des quêtes"
+		}
+	}
+	chapter.snbt: {
+		chapter.3202C575456F57D2.title: {
+			new: "Botanique"
+			old: "Botania"
+		}
+		chapter.5D045EF1AB73DF70.title: {
+			new: "Puissance Basique"
+			old: "Toute la Puissance"
+		}
+		chapter.193F91842D2ED7D9.title: {
+			new: "Préambule industriel"
+			old: "Industrial Foregoing"
+		}
+		chapter.07210DDF872160BA.title: {
+			new: "Énergétique appliquée 2"
+			old: "Applied Energistics 2"
+		}
+		chapter.0A093D8C4429B627.title: {
+			new: "Mekanism: &dAvancé&r"
+			old: "Mekanism: &dAdvanced&r"
+		}
+		chapter.1D42B373285DEF81.title: {
+			new: "Équipements Silencieux"
+			old: "Silent Gear"
+		}
+		chapter.26E6ED94168A05C4.title: {
+			new: "Production des Abeilles"
+			old: "Productive Bees"
+		}
+		chapter.282448C70744895F.title: {
+			new: "Forbidden et Arcanus"
+			old: "Forbidden and Arcanus"
+		}
+		chapter.658721DF03EC997D.title: {
+			new: "Séries Thermiques"
+			old: "Thermal Series"
+		}
+		chapter.15AAF17B6665223D.title: {
+			new: "Stockage raffiné"
+			old: "Refined Storage"
+		}
+		chapter.100C477F4E63F20A.title: {
+			new: "Créer"
+			old: "Create"
+		}
+		chapter.5C764279146E5E66.title: {
+			new: "Agriculture Mystique"
+			old: "Mystical Agriculture"
+		}
+		chapter.1883B79BDB2AAE5D.title: {
+			new: "Ciels Bleus"
+			old: "Blue Skies"
+		}
+		chapter.0E81CBCD6B1D1895.title: {
+			new: "Générateurs apothiques"
+			old: "Apothic Spawners"
+		}
+		chapter.6693050B0EE71CEB.title: {
+			new: "Équipement Apotheosis"
+			old: "Apotheosis Gear"
+		}
+		chapter.3C78926E5D301BA0.title: {
+			new: "Réacteurs Extrêmes"
+			old: "Extreme Reactors"
+		}
+		chapter.5103E2D95685ADFF.title: {
+			new: "&aChapitre 3&r: &6L'Étoile ATM"
+			old: "&aChapitre 2&r: &6L'Étoile ATM"
+		}
+	}
+	"chapters/apotheosis_2.snbt": {
+		quest.0E02CE4469FCA4C9.title: {
+			new: "Activation par redstone"
+			old: "Redstone Active"
+		}
+		quest.0E02CE4469FCA4C9.quest_desc: {
+			new: ["Le comparateur de Redstone donne à votre générateur un interrupteur marche/arrêt. Sans alimentation Redstone, il ne produira pas de spawn."]
+			old: ["L'Activation Redstone donne à votre générateur un interrupteur marche/arrêt. Sans alimentation Redstone, il ne produira pas de spawn."]
+		}
+		quest.42D7C8CD8E6F5CD7.quest_desc: {
+			new: ["En appliquant une Pomme d'Or sur un Spawner, vous extrayez les âmes des monstres qui seront générées, ne laissant qu'une coquille vide de leur forme originale. Les monstres perdront toute IA, ils feront donc essentiellement ce qu'un support d'armure fait. Ils ne peuvent pas vous frapper, ne peuvent pas se téléporter, ne peuvent pas se déplacer d'eux-mêmes. Ils restent là, prêts à être tués, quelle excitation!"]
+			old: ["En appliquant une Pomme d'Or sur un générateur, vous extrayez les âmes des monstres qui seront générées, ne laissant qu'une coquille vide de leur forme originale. Les monstres perdront toute IA, ils feront donc essentiellement ce qu'un support d'armure fait. Ils ne peuvent pas vous frapper, ne peuvent pas se téléporter, ne peuvent pas se déplacer d'eux-mêmes. Ils restent là, prêts à être tués, quelle excitation!"]
+		}
+		quest.40096ED0B04C3EC5.quest_desc: {
+			new: ["Le must-have pour tous les Spawner. Lorsqu'il mentionne qu'il ignore toutes les conditions, cela signifie qu'il néglige toutes les conditions (bien que pas vraiment toutes). Ignore les niveaux de lumière, les blocs nécessaires à la génération et les joueurs à proximité. Les conditions d'espace sont toujours nécessaires, comme les slimes ayant besoin d'une zone de 3x3 pour apparaître."]
+			old: ["Le must-have pour tous les Générateurs. Lorsqu'il mentionne qu'il ignore toutes les conditions, cela signifie qu'il néglige toutes les conditions (bien que pas vraiment toutes). Ignore les niveaux de lumière, les blocs nécessaires à la génération et les joueurs à proximité. Les conditions d'espace sont toujours nécessaires, comme les slimes ayant besoin d'une zone de 3x3 pour apparaître."]
+		}
+		quest.30EB438C66324213.quest_desc: {
+			new: ["L'etoile du Nether fera ce que font les éclats de Prismarine, mais en mieux. Les joueurs n'ont plus besoin d'être près du Spawner. Tant qu'il est chargé en chunk, il générera."]
+			old: ["Le Conduit fera ce que font les éclats de Prismarine, mais en mieux. Les joueurs n'ont plus besoin d'être près du générateur. Tant qu'il est chargé en chunk, il générera."]
+		}
+		quest.6A497B063CF32A5C.quest_desc: {
+			new: ["Le Coeur de Piglich est largué par... eh bien, le Piglich. Il peut être utilisé pour augmenter la quantité de monstres qui PEUVENT apparaître d'un générateur. Les monstres générés sont aléatoires avec une quantité maximale déterminée par les Cœurs de Piglich. Il monte ou descend d'un pour chaque cœur, jusqu'à un maximum de 8."]
+			old: ["Le Cœur de Piglich est largué par... eh bien, le Piglich. Il peut être utilisé pour augmenter la quantité de monstres qui PEUVENT apparaître d'un générateur. Les monstres générés sont aléatoires avec une quantité maximale déterminée par les Cœurs de Piglich. Il monte ou descend d'un pour chaque cœur, jusqu'à un maximum de 8."]
+		}
+		quest.310969B8FE0A94DE.title: {
+			new: "Apothique Spawners"
+			old: "Apothic Spawners"
+		}
+	}
+	"chapters/bounty_board.snbt": {
+		quest.41C0948CD9D50322.quest_desc: {
+			new: ["Ici, vous trouverez toutes les récompenses que vous pouvez obtenir en tuant des ennemis."]
+			old: [
+				"Ici, vous trouverez toutes les récompenses que vous pouvez obtenir en tuant des ennemis."
+				""
+				"Cette page est en cours d'élaboration!"
+			]
+		}
+	}
+}
