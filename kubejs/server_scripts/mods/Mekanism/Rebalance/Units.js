@@ -62,13 +62,8 @@ ServerEvents.recipes(allthemods => {
         '#c:plates/unobtainium'
     )
     //Excavation Escalation Unit
-    allthemods.remove('mekanism:module_excavation_escalation_unit')
-    easyModuleRecipe(
-        'mekanism:module_excavation_escalation_unit',
-        'mekanism:alloy_reinforced',
-        'allthemodium:allthemodium_pickaxe',
-        'mekanism:ultimate_control_circuit'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_excavation_escalation_unit') */
+    void 0; /* [cleanup] mod not installed: easyModuleRecipe( 'mekanism:module_excavation_escalation_unit', 'mekanism:alloy_reinforced */
     //Attack Amplification Unit
     allthemods.remove('mekanism:module_attack_amplification_unit')
     easyModuleRecipe(
@@ -94,25 +89,11 @@ ServerEvents.recipes(allthemods => {
         'mekanism:elite_control_circuit'
     )
     //Silk Touch Unit
-    allthemods.remove('mekanism:module_silk_touch_unit')
-    hardModuleRecipe(
-        'mekanism:module_silk_touch_unit',
-        'mekanism:alloy_atomic',
-        'allthemodium:allthemodium_pickaxe',
-        'mekanism:elite_control_circuit',
-        'mekanism:block_refined_glowstone',
-        'mekanism:enriched_gold'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_silk_touch_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_silk_touch_unit', 'mekanism:alloy_atomic', 'allthemodiu */
     //Ore Refinement Unit
-    allthemods.remove('mekanism:module_fortune_unit')
-    hardModuleRecipe(
-        'mekanism:module_fortune_unit',
-        'mekanism:alloy_atomic',
-        'allthemodium:vibranium_pickaxe',
-        'mekanism:ultimate_control_circuit',
-        'mekanism:block_refined_obsidian',
-        'mekanism:enriched_diamond'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_fortune_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_fortune_unit', 'mekanism:alloy_atomic', 'allthemodium:v */
     //Blasting Unit
     allthemods.remove('mekanism:module_blasting_unit')
     hardModuleRecipe(
@@ -199,15 +180,8 @@ ServerEvents.recipes(allthemods => {
         'mekanism:pellet_polonium'
     )
     //Gravitational Modulating Unit
-    allthemods.remove('mekanism:module_gravitational_modulating_unit')
-    hardModuleRecipe(
-        'mekanism:module_gravitational_modulating_unit',
-        'mekanism:alloy_atomic',
-        'mekanism:module_jetpack_unit',
-        'mekanism:ultimate_induction_provider',
-        'minecraft:nether_star',
-        'allthemodium:unobtainium_block'
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_gravitational_modulating_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_gravitational_modulating_unit', 'mekanism:alloy_atomic' */
     //Elytra Unit
     allthemods.remove('mekanism:module_elytra_unit')
     hardModuleRecipe(
@@ -265,15 +239,8 @@ ServerEvents.recipes(allthemods => {
         'mekanism:pellet_polonium',
     )
     //Magnetic Attraction
-    allthemods.remove('mekanism:module_magnetic_attraction_unit')
-    hardModuleRecipe(
-        'mekanism:module_magnetic_attraction_unit',
-        'mekanism:alloy_reinforced',
-        'mekanism:elite_control_circuit',
-        '#c:storage_blocks/redstone',
-        'simplemagnets:basicmagnet',
-        '#c:storage_blocks/allthemodium',
-    )
+    void 0; /* [cleanup] kept original recipe (replacement needs a missing mod): allthemods.remove('mekanism:module_magnetic_attraction_unit') */
+    void 0; /* [cleanup] mod not installed: hardModuleRecipe( 'mekanism:module_magnetic_attraction_unit', 'mekanism:alloy_reinforced', */
     //Frost Walker
     allthemods.remove('mekanism:module_frost_walker_unit')
     hardModuleRecipe(

@@ -125,20 +125,20 @@ ServerEvents.recipes(allthemods => {
             }
         ).id(id)
     }
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from_raw_block`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from_raw_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/clean`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/crystal/from_slurry`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_raw_block`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_raw_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_shard`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/dirty_dust/from_clump`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_raw_block`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_raw_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_ore`})
-  allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_crystal`})
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/dirty/from */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/slurry/clean`}) */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/crystal/from_slur */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_raw_bl */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_raw_or */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_ore`}) */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/clump/from_shard` */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/dirty_dust/from_c */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_raw_bl */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_raw_or */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_ore`}) */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({ id: `xycraft_machines:compat/mek/processing/aluminum/shard/from_crysta */
 
 })
 

@@ -3,53 +3,11 @@
 
 ServerEvents.recipes(allthemods =>{
     function awakenedEssenceCrafting(essenceCount, input, ingredients, result){
-        allthemods.custom(
-            {
-                "type": "mysticalagriculture:awakening",
-                "essences": [
-                    {
-                        "id": "mysticalagriculture:air_essence",
-                        "count": essenceCount
-                    },
-                    {
-                        "id": "mysticalagriculture:earth_essence",
-                        "count": essenceCount
-                    },
-                    {
-                        "id": "mysticalagriculture:water_essence",
-                        "count": essenceCount
-                    },
-                    {
-                        "id": "mysticalagriculture:fire_essence",
-                        "count": essenceCount
-                    }
-                ],
-                "input": {
-                    "item": input
-                },
-                "ingredients": [
-                    {
-                        "item": ingredients.item1
-                    },
-                    {
-                        "item": ingredients.item2
-                    },
-                    {
-                        "item": ingredients.item3
-                    },
-                    {
-                        "item": ingredients.item4
-                    }
-                ],
-                "result": {
-                    "id": result
-                }
-            }
-        ).id('allthemods:mysticalagriculture/awakening/' + result.split(':').pop());
+        void 0; /* [cleanup] mod not installed: allthemods.custom( { "type": "mysticalagriculture:awakening", "essences": [ { "id": "mysti */
     }
 
-    allthemods.remove({output: 'reliquary:fertile_lily_pad'})
-    awakenedEssenceCrafting(40, 'minecraft:lily_pad', {item1: 'allthemodium:vibranium_plate', item2: 'reliquary:fertile_essence', item3: 'reliquary:fertile_essence', item4: 'reliquary:fertile_essence'}, 'reliquary:fertile_lily_pad')
+    void 0; /* [cleanup] mod not installed: allthemods.remove({output: 'reliquary:fertile_lily_pad'}) */
+    void 0; /* [cleanup] mod not installed: awakenedEssenceCrafting(40, 'minecraft:lily_pad', {item1: 'allthemodium:vibranium_plate',  */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

@@ -58,24 +58,7 @@ ServerEvents.recipes(allthemods => {
   if (Platform.isLoaded('immersiveengineering')) {
     JsonExport.enabled.forEach(cropName => {
       let Crop = CropRegistryInstance.getCropByName(cropName)
-      allthemods.custom({
-        type: 'immersiveengineering:cloche',
-        results: [
-          {
-            basePredicate: {
-                item: Crop.getEssenceItem().getId()
-            },
-            count: 2
-          }
-        ],
-        input: Ingredient.of(Crop.getSeedsItem()).toJson(),
-        soil: Ingredient.of(Crop.getCruxBlock() ?? `#kubejs:farmland/${Crop.getTier().getFarmland().getIdLocation().getPath().replace('_farmland', '')}`).toJson(),
-        time: 250 + (750 * Crop.getTier().getValue()),
-        render: {
-          type: 'immersiveengineering:crop',
-          block: Crop.getCropBlock().getId()
-        }
-      }).id(`allthemods:immersiveengineering/cloche/mysticalagriculture/${cropName}`)
+      void 0; /* [cleanup] mod not installed: allthemods.custom({ type: 'immersiveengineering:cloche', results: [ { basePredicate: { ite */
     })
   }
 })

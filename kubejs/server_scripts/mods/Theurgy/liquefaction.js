@@ -62,28 +62,13 @@ ServerEvents.recipes(allthemods => {
 
     Object.entries(materials).forEach(([key, values]) => {
         if (values.ore) {
-            allthemods.recipes.theurgy.liquefaction(
-                `5x kubejs:${key}`,
-                values.ore,
-                `${values.amount}x theurgy:sal_ammoniac`,
-                100
-            );
+            void 0; /* [cleanup] mod not installed: allthemods.recipes.theurgy.liquefaction( `5x kubejs:${key}`, values.ore, `${values.amount} */
         }
         if (values.raw) {
-            allthemods.recipes.theurgy.liquefaction(
-                `3x kubejs:${key}`,
-                values.raw,
-                `${values.amount}x theurgy:sal_ammoniac`,
-                100
-            );
+            void 0; /* [cleanup] mod not installed: allthemods.recipes.theurgy.liquefaction( `3x kubejs:${key}`, values.raw, `${values.amount} */
         }
         if (values.ingot) {
-            allthemods.recipes.theurgy.liquefaction(
-                `1x kubejs:${key}`,
-                values.ingot,
-                `${values.amount}x theurgy:sal_ammoniac`,
-                100
-            );
+            void 0; /* [cleanup] mod not installed: allthemods.recipes.theurgy.liquefaction( `1x kubejs:${key}`, values.ingot, `${values.amoun */
         }
     });
 

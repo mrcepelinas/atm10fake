@@ -3,21 +3,9 @@
 
 ServerEvents.recipes(allthemods => {
     allthemods.remove({ id: 'aeinfinitybooster:infinity_card' })
-    allthemods.shaped('aeinfinitybooster:infinity_card', ['EBE', 'BUB', 'NNN'], {
-        U: 'alltheores:lumium_gear',
-        B: 'ae2:wireless_booster',
-        E: 'alltheores:enderium_gear',
-        N: 'minecraft:netherite_ingot'
-    }).id('allthemods:aeinfinitybooster/infinity_card')
+    void 0; /* [cleanup] mod not installed: allthemods.shaped('aeinfinitybooster:infinity_card', ['EBE', 'BUB', 'NNN'], { U: 'alltheor */
 
-    allthemods.shaped('kubejs:universal_press', ['FPF', 'CSL', 'FEF'], {
-        F: '#c:ingots/sky_steel',
-        P: 'ae2:silicon_press',
-        C: 'ae2:calculation_processor_press',
-        S: 'minecraft:slime_ball',
-        L: 'ae2:logic_processor_press',
-        E: 'ae2:engineering_processor_press'
-    }).id('allthemods:universal_press')
+    void 0; /* [cleanup] mod not installed: allthemods.shaped('kubejs:universal_press', ['FPF', 'CSL', 'FEF'], { F: '#c:ingots/sky_ste */
 
 
     function universalPress(input, output, id) {
@@ -107,7 +95,7 @@ ServerEvents.recipes(allthemods => {
     universalPress('minecraft:diamond', 'ae2:printed_engineering_processor', 'printed_engineering_processor')
     universalPress('minecraft:gold_ingot', 'ae2:printed_logic_processor', 'printed_logic_processor')
     universalPress('megacells:sky_steel_ingot', 'megacells:printed_accumulation_processor', 'printed_accumulation_processor')
-    universalPress('appflux:charged_redstone', 'appflux:printed_energy_processor', 'printed_energy_processor')
+    void 0; /* [cleanup] mod not installed: universalPress('appflux:charged_redstone', 'appflux:printed_energy_processor', 'printed_en */
     universalPress('extendedae:entro_crystal', 'extendedae:concurrent_processor_print', 'concurrent_processor_print')
     universalPress('minecraft:iron_block', 'kubejs:universal_press', 'universal_press_duplicate')
     universalPress('advanced_ae:quantum_alloy', 'advanced_ae:printed_quantum_processor', 'printed_quantum_processor')
@@ -123,8 +111,8 @@ ServerEvents.recipes(allthemods => {
         allthemods.shapeless(`ae2:${color}_smart_dense_cable`, [`4x ae2:${color}_smart_cable`]).id(`allthemods:ae2/${color}_smart_to_dense`);
     });
 
-    allthemods.shapeless(` 4x ae2:fluix_covered_cable`,[`ae2:fluix_covered_dense_cable`]).id(`allthemods:ae2/dense_to_normal`)
-    allthemods.shapeless(` 4x ae2:fluix_smart_cable`,[`ae2:fluix_smart_dense_cable`]).id(`allthemods:ae2/smart_dense_to_smart_normal`)
+    void 0; /* [cleanup] mod not installed: allthemods.shapeless(` 4x ae2:fluix_covered_cable`,[`ae2:fluix_covered_dense_cable`]).id(` */
+    void 0; /* [cleanup] mod not installed: allthemods.shapeless(` 4x ae2:fluix_smart_cable`,[`ae2:fluix_smart_dense_cable`]).id(`allt */
 
     // duplicating universal press with the circuit slicer for when you used up all your presses
     createCrystalAssemblerRecipe(

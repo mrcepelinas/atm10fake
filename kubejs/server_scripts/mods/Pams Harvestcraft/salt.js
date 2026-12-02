@@ -53,11 +53,7 @@ ServerEvents.recipes(allthemods => {
     "pamhc2foodcore:rabbitjerkyitem",
     "pamhc2foodextended:tortillachipsitem",
     "pamhc2foodcore:porkjerkyitem"].forEach(recipeId => {
-      allthemods.replaceInput(
-        { id: recipeId },
-        'pamhc2foodcore:saltitem',
-        '#c:dusts/salt'
-      )
+      void 0; /* [cleanup] mod not installed: allthemods.replaceInput( { id: recipeId }, 'pamhc2foodcore:saltitem', '#c:dusts/salt' ) */
     })
   
   // use to list recipe ids and avoid using resource intenside "input"
@@ -69,11 +65,11 @@ ServerEvents.recipes(allthemods => {
 });
 
 ServerEvents.tags('item', event => {
-  event.add('c:dusts/salt', 'pamhc2foodcore:saltitem')
-  event.add('c:dusts', 'pamhc2foodcore:saltitem')
-  event.add('c:raw_materials', 'pamhc2foodcore:saltitem')
-  event.add('minecolonies:reduceable_ingredient', 'pamhc2foodcore:saltitem')
-  event.add('supplementaries:hourglass_dusts', 'pamhc2foodcore:saltitem')
+  void 0; /* [cleanup] mod not installed: event.add('c:dusts/salt', 'pamhc2foodcore:saltitem') */
+  void 0; /* [cleanup] mod not installed: event.add('c:dusts', 'pamhc2foodcore:saltitem') */
+  void 0; /* [cleanup] mod not installed: event.add('c:raw_materials', 'pamhc2foodcore:saltitem') */
+  void 0; /* [cleanup] mod not installed: event.add('minecolonies:reduceable_ingredient', 'pamhc2foodcore:saltitem') */
+  void 0; /* [cleanup] mod not installed: event.add('supplementaries:hourglass_dusts', 'pamhc2foodcore:saltitem') */
 })
 
 

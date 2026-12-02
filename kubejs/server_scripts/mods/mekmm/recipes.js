@@ -3,23 +3,23 @@
 
 ServerEvents.recipes(allthemods => {
 
-    allthemods.remove({id: 'mekmm:scrap'})
-    allthemods.remove({id: 'mekmm:compressing/scrap_box'})
-    allthemods.remove({id: 'mekmm:empty_crystal'})
-    allthemods.remove({id: 'mekmm:nucleosynthesizing/uu_matter'})
-    allthemods.remove({id: 'mekmm:ambient_gas_collector'})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:scrap'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:compressing/scrap_box'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:empty_crystal'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:nucleosynthesizing/uu_matter'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:ambient_gas_collector'}) */
 
-    allthemods.remove({id: 'mekmm:reaction/empty_crystal'})
-    allthemods.remove({id: 'mekmm:oxidizing/uu_matter'})
-    allthemods.remove({id: 'mekmm:compressing/author_doll'})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:reaction/empty_crystal'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:oxidizing/uu_matter'}) */
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:compressing/author_doll'}) */
 
     allthemods.remove({id: /mekmm:.*replicat.*/})
     allthemods.remove({id: /mekmm:.*recycl.*/})
     allthemods.remove({id: /mekmm:.*planting.*/})
-    allthemods.remove({id: 'mekmm:cnc_lathe'})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({id: 'mekmm:cnc_lathe'}) */
     allthemods.remove({id: /mekmm:.*lathing.*/})
     allthemods.remove({id: /mekmm:.*rolling_mill.*/})
-    allthemods.remove({type: 'mekmm:recycling'})
+    void 0; /* [cleanup] mod not installed: allthemods.remove({type: 'mekmm:recycling'}) */
 
     allthemods.remove({id: /mekmm:compat\/appflux.*/})
     allthemods.remove({id: /mekmm:compat\/advanced_ae.*/})
@@ -54,19 +54,9 @@ ServerEvents.recipes(allthemods => {
         "netherite"
     ]
     gear_metals.forEach(metal => {
-        allthemods.custom({
-            type: "mekmm:stamper",
-            input: { tag: `c:ingots/${metal}`, count: 4 },
-            mold: { item: "immersiveengineering:mold_gear" },
-            output: { id: `alltheores:${metal}_gear`, count: 1 }
-        })
+        void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:ingots/${metal}`, count: 4 },  */
     })
-    allthemods.custom({
-        type: "mekmm:stamper",
-        input: { tag: `c:gems/diamond`, count: 4 },
-        mold: { item: "immersiveengineering:mold_gear" },
-        output: { id: `alltheores:diamond_gear`, count: 1 }
-    })
+    void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:gems/diamond`, count: 4 }, mol */
 
     const plate_metals = [
         "osmium",
@@ -83,19 +73,9 @@ ServerEvents.recipes(allthemods => {
         "netherite"
     ]
     plate_metals.forEach(metal => {
-        allthemods.custom({
-            type: "mekmm:stamper",
-            input: { tag: `c:ingots/${metal}`, count: 1 },
-            mold: { item: "immersiveengineering:mold_plate" },
-            output: { id: `alltheores:${metal}_plate`, count: 1 }
-        })
+        void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:ingots/${metal}`, count: 1 },  */
     })
-    allthemods.custom({
-        type: "mekmm:stamper",
-        input: { tag: `c:gems/diamond`, count: 1 },
-        mold: { item: "immersiveengineering:mold_plate" },
-        output: { id: `alltheores:diamond_plate`, count: 1 }
-    })
+    void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:gems/diamond`, count: 1 }, mol */
 
     const rod_metals = [
         "lead",
@@ -119,19 +99,9 @@ ServerEvents.recipes(allthemods => {
         "gold",
     ]
     rod_metals.forEach(metal => {
-        allthemods.custom({
-            type: "mekmm:stamper",
-            input: { tag: `c:ingots/${metal}`, count: 1 },
-            mold: { item: "immersiveengineering:mold_rod" },
-            output: { id: `alltheores:${metal}_rod`, count: 2 }
-        })
+        void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:ingots/${metal}`, count: 1 },  */
     })
-    allthemods.custom({
-        type: "mekmm:stamper",
-        input: { tag: `c:gems/diamond`, count: 1 },
-        mold: { item: "immersiveengineering:mold_rod" },
-        output: { id: `alltheores:diamond_rod`, count: 2 }
-    })
+    void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "mekmm:stamper", input: { tag: `c:gems/diamond`, count: 1 }, mol */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

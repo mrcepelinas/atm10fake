@@ -4,46 +4,9 @@
 ServerEvents.recipes(allthemods => {
     function addAACrusher(input, output, num, bonus) {
         if(bonus !== 0){
-        allthemods.custom(
-            {
-                type: 'actuallyadditions:crushing',
-                ingredient: Ingredient.of(input).toJson(),
-                result: [
-                    {
-                        result: {
-                            count: num,
-                            id: output
-                        }
-                    },
-                    {
-                        chance: bonus,
-                        result: {
-                            count: 1,
-                            id: output
-                        }
-                    }
-                ]
-            }
-        )}
+        void 0; /* [cleanup] mod not installed: allthemods.custom( { type: 'actuallyadditions:crushing', ingredient: Ingredient.of(input). */}
         else{
-        allthemods.custom(
-            {
-                type: 'actuallyadditions:crushing',
-                ingredient: Ingredient.of(input).toJson(),
-                result: [
-                    {
-                        result: {
-                            count: num,
-                            id: output
-                        }
-                    },
-                    {
-                        chance: bonus,
-                        result: {}
-                    }
-                ]
-            }
-        )}        
+        void 0; /* [cleanup] mod not installed: allthemods.custom( { type: 'actuallyadditions:crushing', ingredient: Ingredient.of(input). */}        
     }
 
     //addAACrusher(input, output, num, bonus)
@@ -62,16 +25,16 @@ ServerEvents.recipes(allthemods => {
     addAACrusher('#c:ender_pearls', 'ae2:ender_dust', 1, 0.5)
 
     //Silent Gear
-    addAACrusher('silentgear:raw_crimson_iron', 'silentgear:crimson_iron_dust', 1, 0.5)
-    addAACrusher('silentgear:raw_azure_silver', 'silentgear:azure_silver_dust', 1, 0.5)
-    addAACrusher('#c:ores/bort', 'silentgear:bort', 3, 0.5)
+    void 0; /* [cleanup] mod not installed: addAACrusher('silentgear:raw_crimson_iron', 'silentgear:crimson_iron_dust', 1, 0.5) */
+    void 0; /* [cleanup] mod not installed: addAACrusher('silentgear:raw_azure_silver', 'silentgear:azure_silver_dust', 1, 0.5) */
+    void 0; /* [cleanup] mod not installed: addAACrusher('#c:ores/bort', 'silentgear:bort', 3, 0.5) */
 
     //Occultism
-    addAACrusher('occultism:raw_iesnium', 'occultism:iesnium_dust', 1, 0.5)
+    void 0; /* [cleanup] mod not installed: addAACrusher('occultism:raw_iesnium', 'occultism:iesnium_dust', 1, 0.5) */
 
     //Modern Industrialization
-    addAACrusher('modern_industrialization:raw_antimony', 'modern_industrialization:antimony_dust', 1, 0.5)
-    addAACrusher('modern_industrialization:raw_tungsten', 'modern_industrialization:tungsten_dust', 1, 0.5)
+    void 0; /* [cleanup] mod not installed: addAACrusher('modern_industrialization:raw_antimony', 'modern_industrialization:antimony_d */
+    void 0; /* [cleanup] mod not installed: addAACrusher('modern_industrialization:raw_tungsten', 'modern_industrialization:tungsten_d */
 
     //ATO
     addAACrusher('#c:ores/sulfur', 'alltheores:sulfur', 4, 0.5)
@@ -82,7 +45,7 @@ ServerEvents.recipes(allthemods => {
     addAACrusher('#c:ores/inferium', 'mysticalagriculture:inferium_essence', 3, 0.5)
 
     //Theurgy
-    addAACrusher('#c:ores/sal_ammoniac', 'theurgy:sal_ammoniac_crystal', 3, 0.5)
+    void 0; /* [cleanup] mod not installed: addAACrusher('#c:ores/sal_ammoniac', 'theurgy:sal_ammoniac_crystal', 3, 0.5) */
 
     //Powah
     addAACrusher('#c:ores/uraninite_poor', 'powah:uraninite_raw', 2, 0)

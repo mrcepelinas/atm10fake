@@ -8,9 +8,9 @@ ServerEvents.recipes(allthemods => {
         allthemods.shaped(result, ['aaa', 'a a', 'aaa'], { a: `mysticalagriculture:${essenceType}_essence` }).id(`kubejs:mysticalagriculture/${essenceType}_essence_crafting`)
     }
 
-    essenceCircle('allthemodium:allthemodium_nugget', 'allthemodium')
-    essenceCircle('allthemodium:vibranium_nugget', 'vibranium')
-    essenceCircle('allthemodium:unobtainium_nugget', 'unobtainium')
+    void 0; /* [cleanup] mod not installed: essenceCircle('allthemodium:allthemodium_nugget', 'allthemodium') */
+    void 0; /* [cleanup] mod not installed: essenceCircle('allthemodium:vibranium_nugget', 'vibranium') */
+    void 0; /* [cleanup] mod not installed: essenceCircle('allthemodium:unobtainium_nugget', 'unobtainium') */
     essenceCircle('12x xycraft_world:kivi', 'kivi')
     essenceCircle('12x forbidden_arcanus:darkstone', 'darkstone')
     essenceCircle('6x silentgear:azure_silver_ingot', 'azure_silver')

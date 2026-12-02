@@ -6887,6 +6887,10 @@ file = "defaultconfigs/ftbqoptimizer.snbt"
 hash = "44bfb991779a3327302e943a0ac918fe0d0484540fd6e3b918087326090e7178"
 
 [[files]]
+file = "kubejs/CLEANUP-CHANGES.md"
+hash = "7ba9b70ee86b94379abca77dbc8001778bfad63b2a1984e793876a6ee663c3ec"
+
+[[files]]
 file = "kubejs/README.md"
 hash = "23b45d6c3c70309c53e50044884f9de0b6538a8e442f4be97c6654db7b6f67a9"
 
@@ -12891,6 +12895,10 @@ file = "kubejs/assets/yungs_better_strongholds/lang/pt_br.json"
 hash = "093f9abed123562fbc43fb940cde99485eefe6bab8659771797d6cae27bf2ac4"
 
 [[files]]
+file = "kubejs/cleanup-details.json"
+hash = "08c893536bd397b7349c67cb855883d08e7725dba3859def32368ff4739253ce"
+
+[[files]]
 file = "kubejs/client_scripts/Mekanism-Tooltips.js"
 hash = "a84d3abc2c9ee0c72c09145f9ea3e8cd709d87afa9e12872dc11d68bd3e1c716"
 
@@ -13008,167 +13016,167 @@ hash = "e826e66bf06d12f8efa0db86237d1fa37a2dc1c9510c6c33c26e8cd2af663a12"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/abandoned_temple_biomes.json"
-hash = "886e22cfb756739b496d595e1489a812b44912f0dfcdb4ec4b71ceb21ca808f4"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/aviary_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/bandit_towers_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/bandit_village_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/bathhouse_biomes.json"
-hash = "2c73e0ed8cf5b40eeab792d0ee36ac9fc48a78ac612b9733dc767c3960ba59b9"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/ceryneian_hind_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/coliseum_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/fishing_hut_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/foundry_biomes.json"
-hash = "2c73e0ed8cf5b40eeab792d0ee36ac9fc48a78ac612b9733dc767c3960ba59b9"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/giant_mushroom_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/greenwood_pub_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_challenger_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_conqueror_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/heavenly_rider_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_campsite_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_corsair_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_fort_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_galley_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/illager_windmill_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/infested_temple_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/jungle_tree_house_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/keep_kayra_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/kisegi_sanctuary_biomes.json"
-hash = "2c73e0ed8cf5b40eeab792d0ee36ac9fc48a78ac612b9733dc767c3960ba59b9"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/lighthouse_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mechanical_nest_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/merchant_campsite_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mining_complex_biomes.json"
-hash = "15c4b7e8c1b16f49d9d6dc0234b383e3a41d243a6fc21abecd43f6c15a033fa8"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mining_system_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/monastery_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_house_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_mines_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/mushroom_village_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/plague_asylum_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/scorched_mines_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/shiraz_palace_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/small_blimp_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/small_prairie_house_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/thornborn_towers_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/typhon_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/undead_pirate_ship_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/tags/worldgen/biome/has_structure/wishing_well_biomes.json"
-hash = "578fb496f6cab5b0628b1cf5a86fb102879dedaa5aa012c7b5bff39642dd7a48"
+hash = "33975eff3c2c6cf9000bce7825e1256f756eb8a353be7e9b7011bb4298f97a65"
 
 [[files]]
 file = "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json"
@@ -13299,10 +13307,6 @@ file = "kubejs/data/occultism/neoforge/biome_modifier/add_ore_silver_deepslate.j
 hash = "3367bf330abe76375c6367e37b144e1990154206688af56bdd8ca17005f5c9f7"
 
 [[files]]
-file = "kubejs/data/occultism/recipe/ritual/misc_miner_ancient_eldritch.json"
-hash = "9775cbcaaffaff0f037ba899396da837d5731a58124eb59ee1a49fce128d7aa3"
-
-[[files]]
 file = "kubejs/data/oritech/neoforge/biome_modifier/ore_nickel.json"
 hash = "3b5f3f7309d33dd335f65e407d1aeb229265ee9355de67cadbf080cd2d81bef6"
 
@@ -13404,11 +13408,11 @@ hash = "c9dbda82908db8d90ba932150d175a478eb2f1d6dd999fda90af637c8bc46848"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/recipes.js"
-hash = "1f5c553278afd0f77d33ef7c276055be6496416f7cdb60232bfb6e68bddf391b"
+hash = "25f9dab114b6ffe07c47b5f8c3a8bde62544e821763240d2d17125e6d35b53ab"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/recipes_fix.js"
-hash = "2ea9ae750293aba9a6b439f0ec2f35d34d932cf1b6a9b183bc3ba2824bb67352"
+hash = "e4a16a5d1ef62d6e5d21eacdd46a111ad742e9fe55fec2f1df86ca65d9a3632f"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/registry_fix.js"
@@ -13420,15 +13424,15 @@ hash = "e0821df7905625e11e513b409716ecb7692919f9d59c1225c36d17c9cbfce5a9"
 
 [[files]]
 file = "kubejs/server_scripts/Tweaks/tags.js"
-hash = "e75bce3ee712c1ba49c84402463676a411cb5f566517e5a01f3537368b6f14b4"
+hash = "693cdcd8e325fe12b826626f3dd66f2ca5c331592f314a692cd2b6868660577c"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/crops.js"
-hash = "8695c7aa681191fdc7776f711c761cc3d2ed746c35e8233884bf4edf0538a47a"
+hash = "6c31faca09cc8bed8d29042a589ea3b8e609c2beb9cc8e238067a3627616234e"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/gears.js"
-hash = "2e34eca911c2efaa4f5984515cccecce46c9dec07a0f7312143c0baa027d52b7"
+hash = "f154e04e646d1a948ccce5a8026360369f64e793c34c8ffb17a76a2eb86b78c8"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/ingots.js"
@@ -13440,7 +13444,7 @@ hash = "3dadbba050d4b5097409f07c3a12352a6a47e646d2657a439811c0d93818dac6"
 
 [[files]]
 file = "kubejs/server_scripts/Unification/tools.js"
-hash = "ac7ae0c35f76e9c8f39f3e48ee3526badd954f3c9de7c2f983cae774e098bed4"
+hash = "d2c925e2afd45f49a2e8506e8201fdc9e9ced5a261d7492181663b4a1d3e5981"
 
 [[files]]
 file = "kubejs/server_scripts/announcements/announcements.js"
@@ -13456,23 +13460,23 @@ hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Actually Additions/Crusher.js"
-hash = "e5ed3c5a572c4f5ad80045286bfa7fb1c31d100d0f0787fef20e9bfbed36c58a"
+hash = "5b3f29f4c341d1b68066b61e9cc768d24b46c59854342f35dfeb1c647978d908"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Actually Additions/Fluid_Fuels.js"
-hash = "dfc04de6d9092cbb8ebbb15f1f9da5a9ef6257e0ec62d6cf7cda98754a5fc131"
+hash = "fc4ff2dc86041767264caa756b1bf5a390742cc64ef764c0bcd0e3a7aced0092"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Actually Additions/Recipes.js"
+file = "kubejs/server_scripts/mods/Actually Additions/Recipes.js.disabled"
 hash = "a59e243c0f02f25d7626897c7e47c552953e228e549da230cac8cab778b31433"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Additional Lights/Recipes.js"
+file = "kubejs/server_scripts/mods/Additional Lights/Recipes.js.disabled"
 hash = "4ab0b13684dade9deb3e4119becc788d9d2fe24db63df3527f1e9d7d7b75e338"
 
 [[files]]
 file = "kubejs/server_scripts/mods/AdditionalEnchantedMiner/Recipes.js"
-hash = "84631a30e2ef7d16b0de9dcb44cf43c43c4caee923b6293a90bddf4089763787"
+hash = "d51a0ea9d674eeb8742f06048483e1e46637169bc4cf34e20e887bdbdd743cab"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Adorned/Tags.js"
@@ -13480,22 +13484,22 @@ hash = "3102e8411c1e1ce14f4bffaf40e6bd574d7a46937f2feb0a72eab22cd9ca79c9"
 
 [[files]]
 file = "kubejs/server_scripts/mods/AdvancedAE/Recipes.js"
-hash = "78b420b42efc906f4900355d54cbef23ccdc5c5922fd57d8ebb47c34b2d2aff3"
+hash = "070db199a7228d1f3ce01fdd65dabb8eafcad8478967d61fbcd1c8bdfdc71edd"
 
 [[files]]
 file = "kubejs/server_scripts/mods/AllTheOres/Recipes.js"
-hash = "d15d6c45311f34ef2d5d9e4a5afa02d3503dc5c69f9667b75fcfa146fc66a877"
+hash = "45ede7c87aa547dfa0a250e20ecc5bfc6f8ed2e326228aed063995908216d552"
 
 [[files]]
 file = "kubejs/server_scripts/mods/AllTheOres/Tags.js"
 hash = "616fe889e8b67ab19321b6db585c79e0fe4215da2e5bc3e027e209cb24d961ff"
 
 [[files]]
-file = "kubejs/server_scripts/mods/AllTheTweaks/Recipes.js"
+file = "kubejs/server_scripts/mods/AllTheTweaks/Recipes.js.disabled"
 hash = "a7350bd1bc4ba3e662896242aaaa7fa27132d2b292ac1837bc62cd10ea58b7b5"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Allthemodium/Recipes.js"
+file = "kubejs/server_scripts/mods/Allthemodium/Recipes.js.disabled"
 hash = "c5b789d1e22f2af0d03aa3b0b18131809b99399540b446d9d59b0ff66cd01ec6"
 
 [[files]]
@@ -13504,11 +13508,11 @@ hash = "057b1e1c3af7664145e59961ef947e5ebc63b73af57f3bfea3aa22c51ce3bfb7"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Applied Energistics/Recipes.js"
-hash = "c0ffd0b4efaa3e235e034db4562f2fb460e7d6c40551ebb8dc1490efa8dadfb9"
+hash = "c7a5482758181f5e8047855014662f4f769f6ace652d4af19d57151b6038e933"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Biomes Weve Gone/tags.js"
-hash = "33185d5e775c77a160e9ceb4db10e514d654700accf4cf993c3a9934fa4ebc47"
+hash = "0077315a8c7412c7b90f5077004075ddba99114c0ca4f7a53079626986787506"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Building Gadgets/Recipes.js"
@@ -13516,7 +13520,7 @@ hash = "eb93d82cfb6b1b98d78f1dd1e7477a1fbf3ebd63f409d2776bd109d949be6f65"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Building Gadgets/tags.js"
-hash = "bfaebcb3aee2c9cdb4dfe0cd2280b2572813af3b4c862a20f64cec5b1e3c6193"
+hash = "2ff1140d11956fdb7b1ad8c968512be2d6de4518bd956c67644ed11eb1d3f560"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Create/recipes.js"
@@ -13524,7 +13528,7 @@ hash = "66d336b4c04371a6788ed121177705a44e5d3a3b159f497f05109a1dc8f4743e"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Draconic Evolution/draconic_evo.js"
-hash = "acaf9474470dcf172e5676a78fbdac66f448418844c514274fb43b369ad0598e"
+hash = "ebb2d5ac5dffa6a2872f9e06a2c2bd22da0355dbd2cdfa638eeaa136b4c07ac4"
 
 [[files]]
 file = "kubejs/server_scripts/mods/EnderIO/Recipes.js"
@@ -13532,18 +13536,18 @@ hash = "417f9152efa8bec7ded0df5e13c58fc3882caa8a98d865c14e5d91c6f64da895"
 
 [[files]]
 file = "kubejs/server_scripts/mods/EnderIO/sagMill.js"
-hash = "6ebc2b3478c1fabf96aa5ab702dbf98f2d546da3468c021ed3a9e4e5f17a7a9c"
+hash = "3debdbe658b24970a95734883eef0579b75c4685de8a92ade5826d1d6117933b"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Entangled/Recipes.js"
-hash = "d12327b0333ea98bf98bb3f4fa8033d1978041ebfb3bf59a5b405daa6a74272c"
+hash = "d45cd56fc6b884600c1eb8de9ca7c7922adb57e138e0acaf0f6cc960d692b3e9"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Eternal Starlight/Datapacks.js"
-hash = "6cb3be1778336790f178668c95f068120adf0a05f6a7aa11c7c641bece9f68d5"
+hash = "9c556733510442a85225e977e9f0a08880546937a09e0c5e7a9aaf6c53150c54"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Eternal Starlight/Recipes.js"
+file = "kubejs/server_scripts/mods/Eternal Starlight/Recipes.js.disabled"
 hash = "00986f8bc9dd1747cba5f598c560283eca4bbdf1ecd5344f797346456bc761bd"
 
 [[files]]
@@ -13552,18 +13556,18 @@ hash = "53567b1695b9a31366a606cb9e3193b9ec29f2f68dfa732b7d5bbaba3eddc98b"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Explorer's Compass/Recipes.js"
-hash = "d9601ddf149ab48a991dd71520d2cba1a4cf077849545a142c073902d3305c26"
+hash = "7e8fcb378ea8c62edb85a3bce81d453eb3c94d3954dcd5aff45dcb1bb54f03d5"
 
 [[files]]
 file = "kubejs/server_scripts/mods/ExtendedAE/InfinityCellRecipes.js"
-hash = "56b3606ac7d5ec71a7176fa68ebcab649e19f860dc63615d30002bfd9dfaae9a"
+hash = "ebb30719c3d8a68e99de642b8095b892d24dbb740cb83650075d6ee1e0ddbcee"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Extra Disks/Recipes.js"
 hash = "e87be4eb88ffe32b30f8c8f504ddf8a79315d55ed18e393aefaf8dc87c468b4c"
 
 [[files]]
-file = "kubejs/server_scripts/mods/ExtremeReactors/Recipes.js"
+file = "kubejs/server_scripts/mods/ExtremeReactors/Recipes.js.disabled"
 hash = "435645e2eebebdee520f5dcd7d4901d8a47d0ca3c274bc7cb7eb5955273c56a5"
 
 [[files]]
@@ -13587,56 +13591,56 @@ file = "kubejs/server_scripts/mods/Functional Storage/compacting_recipe.js"
 hash = "6fcd30972ec179e1f5a4eca757b4f26018095a84ce5e023954e9e7366a615845"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Handcrafted/Recipes.js"
+file = "kubejs/server_scripts/mods/Handcrafted/Recipes.js.disabled"
 hash = "318e003bc9edf3ebf16ef5d8b97f2f2461ea3de9a7f2bfa4614939de36b5c395"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Hostile Neural Networks/Recipes.js"
-hash = "a2ad3000dcf083dde477faaec7767d95d479f476494161b95b45d1bb05f06509"
+hash = "b91c71ca9d3deea15e3fa8c41b37e51627d8e966b409508713cc812a2d1833ac"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Hyperbox/Recipes.js"
+file = "kubejs/server_scripts/mods/Hyperbox/Recipes.js.disabled"
 hash = "9eedcd6f041ba230c78bbad00bde57dad2be254e50d636d747db2e34f5309c6e"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Hyperbox/hyperbox.js"
+file = "kubejs/server_scripts/mods/Hyperbox/hyperbox.js.disabled"
 hash = "59b6c0883239e88ecb126c8d4e57d07dcd9cfd5fa6b5771458dcfdc9c74bb072"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Ice and Fire/Recipes.js"
+file = "kubejs/server_scripts/mods/Ice and Fire/Recipes.js.disabled"
 hash = "2897e2e646b311c9b4b9613307081878d97f55bc021b920ff23fee3d942eda9f"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Ice and Fire/tags.js"
+file = "kubejs/server_scripts/mods/Ice and Fire/tags.js.disabled"
 hash = "ee104bf1a88839932c8b09d95e94105c033804de95843e99682453227a438db0"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Immersive Engineering/Compatibility.js"
-hash = "348a8f9db1c0d5cd0435482159b7622278f003edd84eb3b3892cab6c5df91033"
+hash = "2788bfe55bc4c84ccff270f0f6d0ad2d7c56e31968ab81893f2476631b203786"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Immersive Engineering/Crusher.js"
-hash = "57af337bf70b429308ddf7f790667a1bf4ec838325a3d644a1cbfb6743f7a9fb"
+hash = "e17783a94abdd674b7c6c821db9e6ad1094d467a5f601a642c0560a6263ceb5a"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js"
+file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js.disabled"
 hash = "aed33b7d91c7c32668fb59b5e683b484befaa89ccc45ddcc47e0e4cad3429279"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Indusrial Foregoing/Laser Drill.js"
+file = "kubejs/server_scripts/mods/Indusrial Foregoing/Laser Drill.js.disabled"
 hash = "5821b179d162b49a2db289fb6f194c80f162e90483df17072cdbb32c3890707f"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Integrated Dynamics/Basin.js"
+file = "kubejs/server_scripts/mods/Integrated Dynamics/Basin.js.disabled"
 hash = "420bcc711e3b481ee2daeaec806194df356779915ab95cdb36adf818a9eca11e"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Integrated Dynamics/Squeezer.js"
-hash = "a7eeb89eb61d2c9a0dc79b54fa07668c8dc3287da7238a637b9d9e6d23023f90"
+hash = "1ceb7a3304f42ec454326061dcfeda97b7ddb650475054bb723b314de4e92182"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Irons Spells Spellbooks/Recipes.js"
-hash = "183b0efe86a9fd2d2404c7bca0a83d6c7caf5b9039a88c02378f1288f26020bf"
+hash = "70666f8e8c6e59f0a4690201fc6118810f738167831d1e990e40f1427f6288cf"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Irons Spells Spellbooks/Tags.js"
@@ -13656,7 +13660,7 @@ hash = "726a778dd41deb6ecf258bdcda50c6080a8fac971d6d1d2798a405bf88d29159"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Compatibility.js"
-hash = "980af720da37e1006abe331b1f52ec5e17e5e93714a854ca10206784399997da"
+hash = "11d8cc7ec18b8593972d164e2bb0481f3ec69ac17f0444a2e86e2ed5357422a1"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Evilcraft.js"
@@ -13664,7 +13668,7 @@ hash = "1bd5df67b93c1e4f655d6848438f37cc17dac0cbb120abe31815e92b8be1c897"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Gear.js"
-hash = "56593707c1f05bd0148a713bbaf76e374b64c0a29763fe5bd54bcbcf0c0cbf5a"
+hash = "25bee062dc09e93ec9ebef62f20b06249726ce8296489ef3144248213de65f45"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Items.js"
@@ -13672,7 +13676,7 @@ hash = "4b66447bfb351feb42f5b6632c49f523c7f3c50eee5a38c007390cba69ea04ae"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/Units.js"
-hash = "e3532fd2e510f116e048d3e43ce72f90d80f31bdcad91df7cbf72d096debefef"
+hash = "954e644b2057e9934c387b3a8eedfc4f0c5ad00c06ba22c0b72c2d590099c33c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Rebalance/rebalance.md"
@@ -13680,54 +13684,54 @@ hash = "e8f2524c66ed9b8bfd0a447de9dc54f34e2d9e39b1bc1b9b61c1043f18ad8615"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Recipes.js"
-hash = "c12ef5145f042a18b1a73f88defa0b645209d483f1b1e94a83443b9bb30fed90"
+hash = "6e5cc6d2089fbcc4e5341d73310423aefe3e005ecd4119b39e21e8c05d5e21b9"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/ore_processing.js"
-hash = "3c41fa40d6f2d8e7250e75c4174a113c9d262eec5d21ceac293339374c49a6fb"
+hash = "07840a889de6a53f5ba4e76e0a468072f5308069d1cb5eda68f9849da7d8eb2a"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Minecolonies/Recipes.js"
+file = "kubejs/server_scripts/mods/Minecolonies/Recipes.js.disabled"
 hash = "57dce1d81762fed09cbab3e065c35dff3f1ecc59045bb91937f4695e2eea65aa"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Minecolonies/tags.js"
-hash = "0b5c9b5a915296f8d5b3f5d566afe0b57b741ffdea5adcd964c2e703431a6e8d"
+hash = "7d386b5e95f8a9d3142360b56d0a1618393e8146e97efd0d13d0552d8921ffd1"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Mining Gadgets/Recipes.js"
+file = "kubejs/server_scripts/mods/Mining Gadgets/Recipes.js.disabled"
 hash = "af226c93de67ef47b92c43132beaa74ac06e2932bfe2031fa7a1f662b553998e"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Modern Industrialization/AE_Compat.js"
-hash = "97d1b918ac1be73a33ec4f659bd4ce5d8b70cb06631de8392a35cbfa9f7f84a4"
+hash = "1b8e94437d568ad8689b35de8ffdd93443136eb427c00ad308345d653247428c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Modern Industrialization/Aluminum.js"
-hash = "e641791af1053791b2c149e8579bf46c73cbb703e3627575a5316ce10d0f46c3"
+hash = "34ac9f8749b624b8e0674a127f903773ca851127d4cd95712b272652bdb14443"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/Cobble_Gen.js"
+file = "kubejs/server_scripts/mods/Modern Industrialization/Cobble_Gen.js.disabled"
 hash = "4e5e8bf86781e61ffdf7ee43c5f1f9c2b0cf86302486a778a38c4761f2f79ae8"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/Electric_Blast_Furnace.js"
+file = "kubejs/server_scripts/mods/Modern Industrialization/Electric_Blast_Furnace.js.disabled"
 hash = "9d6fa24729078460427990bded4d8203927fa6c3bbb23d35fdb64c7b563bf7dc"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Modern Industrialization/Quarry.js"
-hash = "9422a9e74b0feb4e1d779e6d1f0f0d3a498f8b51e7e0da063424fb7d5355d43e"
+hash = "2b8e78291a8970d88f7b9fe9a8e9532d0f5fab4c30e5b22ee7cee1ef73956aba"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/Replicator.js"
+file = "kubejs/server_scripts/mods/Modern Industrialization/Replicator.js.disabled"
 hash = "cb28dfa225b7d58499b3479b134f0e1664cc137943ae89bddb13e3872ea04686"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/Vacuum Freezer.js"
+file = "kubejs/server_scripts/mods/Modern Industrialization/Vacuum Freezer.js.disabled"
 hash = "9a62017532c2e2dfb5b1ee901f23a594a9d943cc58c0e29fd8453dd108e1347c"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Modern Industrialization/distillation.js"
+file = "kubejs/server_scripts/mods/Modern Industrialization/distillation.js.disabled"
 hash = "b9f0bb7d17478666ef2bae71e68e5b9d93b0f7fc82d869caed6c05e79f6608f0"
 
 [[files]]
@@ -13736,27 +13740,27 @@ hash = "21b78dd7dec4dfc4d13eba9af7dfe29ec054bf9875e1e8fbc1c949277a316181"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/AwakenedEssenceCrafting.js"
-hash = "05907c2eb4270affa218319543d10364a9853d9a2bb909d591b93d39fceb8f55"
+hash = "635115ec70035f88292643ca55b88a712c8402dda1238db0f1b992657b84e138"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Compatibility.js"
-hash = "626807956f57969f2f37cc8c6b5ab943cb14947fc8b5d4fbfca2a3db95b28309"
+hash = "9e3d736cff26563dcb105527824d97b46fd7a62c4247b14a0ec189db7a044669"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Crops.js"
-hash = "15a96fb18fc93bfb3c237c3f918f241c920c99099a239cac53f443abcb50e0f6"
+hash = "84e6d02e50136d86738c6ac27dec34a83326628fe324572d9ee9b6e670252f39"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/FusionCrafting.js"
-hash = "aca96ca85a72ef54309c01a0d2e7e3153d986d4331c793fb0f4379627b25a21b"
+hash = "1a6804f0c1886b46883c73b79f5f9014ad0ac01a5a561a240b43707aaab5647a"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Recipes.js"
-hash = "bd19c6e9c08490fcfc5435c918f735131f49686bbb327fe0e3d1cd6788c926c9"
+hash = "ac02c874a4989626ab6acee7455d72b417019ee8d95d7881cd75dc6ede925c39"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Tags.js"
-hash = "644083283e32bc5fde52d9c0a8abb131a67e54102d7fc264d9aa7e941bd317a1"
+hash = "5111303f50480df2de8b215162d8762306ab85e5a2021817273062466e474b60"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/cropInfo.json"
@@ -13772,7 +13776,7 @@ hash = "6363364c869436fa36a12aa13e70a89cb58077949515cc108d3cb9384799311c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Pams Harvestcraft/salt.js"
-hash = "56779b5c2070c302135937a6fae74ec2d9a6c1cac04c0daeada1d552d4227ec9"
+hash = "a3ec0e983512031444ad52f57fc0a3d022ac4e5e8a4e46317e6d279679c14a0f"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Pneumaticcraft/recipes.js"
@@ -13784,10 +13788,10 @@ hash = "cde833b1714392a88a0132b80bc27ad12a837e1f558d25d25dafb57dc6fe9ec0"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Powah/Energizing.js"
-hash = "259153e8a8aa2b3c854994f4b55f49db04ab1a949e44e74b753c89e0d4c78bd3"
+hash = "a7d58fcd91772884d37fb92894d8c7a2b1673182f1026cc2b9be4b5409c8fb35"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Powah/tags.js"
+file = "kubejs/server_scripts/mods/Powah/tags.js.disabled"
 hash = "74acfbea5912c42e986eda06bff1d1ecc6171081f5fce42fc87a9c6da1c8e326"
 
 [[files]]
@@ -13796,14 +13800,14 @@ hash = "d732d57cf8f98f1f16f9c15f8e1e20c5d907f1c99612cf67e6445d1f0eef04c5"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Productive Bees/Tags.js"
-hash = "44f076614725dde291f12cb02d9180c35c56cbac582926f9f3cebaeb83407239"
+hash = "44f5c30e4af69d65d2e275a316f86865a0f09ab443e9754018c20e8b9955a455"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Quarryplus/Recipes.js"
+file = "kubejs/server_scripts/mods/Quarryplus/Recipes.js.disabled"
 hash = "eb0b56713e294c10c43a66d952a7b55a0868a9ececa325a1f0fcd3edbf890312"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Railcraft Reborn/tags.js"
+file = "kubejs/server_scripts/mods/Railcraft Reborn/tags.js.disabled"
 hash = "103b866f9ed5089969ee3fd6d2ad9ebc8aa0f9385f5f56d0f6d19420296cc671"
 
 [[files]]
@@ -13812,18 +13816,18 @@ hash = "8b83bf40ac5b7acc007b3456baa9e55023da377f182621936ef205c1e339793e"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Reliquary/Recipes.js"
-hash = "01d927103adc0bc768b7a93b199e767d4a16f97cb8b9c13bc6a1ef93466dd219"
+hash = "2e65b2963c815caa2401ebba3662a59f920f2ece1a67f0d679205fb55c9446b2"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Silent Gear/Recipes.js"
-hash = "d5919dd8e2ed201d16454b32f663086f7eb17835425d8d83b6692db98f18b1c5"
+hash = "6254617f591b51b0af188d7f031d971970c72b338c0377f38eb60417b63ce0d4"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Supplementaries/recipes.js"
 hash = "64bae960613566812fba6dece2f8ee489f6d87b3af2ad2b5fc456b7be96a692f"
 
 [[files]]
-file = "kubejs/server_scripts/mods/SushiGoCrafting/tags.js"
+file = "kubejs/server_scripts/mods/SushiGoCrafting/tags.js.disabled"
 hash = "df6886d7c73cf20164207bfb9686f989fe0f3f486efc74cf322d6974e4a18bef"
 
 [[files]]
@@ -13832,34 +13836,34 @@ hash = "9a9e31a385f43a2e9ad6ac089a7ead89041d48dbd1a907da7e731441e1e22935"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Theurgy/liquefaction.js"
-hash = "eaf07147f3e70ca6bc088c0785a7cabc9157689c6b1712e3dc00992e08d3b8b6"
+hash = "5088b56cbff2488e6eaa89874e30bc7a406dc73a16bba4183ee37eafb6b37347"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Theurgy/tags.js"
+file = "kubejs/server_scripts/mods/Theurgy/tags.js.disabled"
 hash = "9a66d7d03a99905a68ac471231a6254670c7f41daffd92daa8b620871deb361a"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Time In A Bottle/Recipes.js"
-hash = "1366260acf2d6218899b6a7818e345b8db7a310dec71bfd2e09045d16ada2a47"
+hash = "dc5edddf812a8cee0631fb2228efa21cdb63626ec700c06f456a10de34a0621f"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Utilitarian/Recipes.js"
 hash = "12f19652184230ab698c9c4b8acbf4d29f85af3850d794fc4f059d6333f516b0"
 
 [[files]]
-file = "kubejs/server_scripts/mods/enderman overhaul/recipes.js"
+file = "kubejs/server_scripts/mods/enderman overhaul/recipes.js.disabled"
 hash = "f4184845026443f70f241ee11264c1981ae03bdb833d83ba5f56306f7f34e003"
 
 [[files]]
-file = "kubejs/server_scripts/mods/industrialforegoingsouls/recipes.js"
+file = "kubejs/server_scripts/mods/industrialforegoingsouls/recipes.js.disabled"
 hash = "f9eba5679eabcf514ec4add6202afba891008e0aab8354a379a8e0e1376a91dc"
 
 [[files]]
 file = "kubejs/server_scripts/mods/mekmm/recipes.js"
-hash = "e4e8ec121a43a8638d524fe53cad1ddaceefc7371d208816903545b34504ebf8"
+hash = "e67b59d0145000506bf90879d9c946f6e5a4e04214a34d18de78c8acfa92716e"
 
 [[files]]
-file = "kubejs/server_scripts/mods/mifa/recipes.js"
+file = "kubejs/server_scripts/mods/mifa/recipes.js.disabled"
 hash = "c83aa376ae77afa7baf76709ea86019a05fe916a05d554c04350024b8907f44b"
 
 [[files]]
@@ -13872,10 +13876,10 @@ hash = "264e6bde781390bf070722e57d13efcea71c155426ae7b88658676c41f671a2c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/modularbees/recipes.js"
-hash = "893cdaf7db5a07b5017efb2b43a78569d16c486f0d3e13d2d603607bce4d860d"
+hash = "73bab22fba3ca7f5315bb5c9766d6d32398e9886441896a6f49b5a1a06cde64b"
 
 [[files]]
-file = "kubejs/server_scripts/mods/rftools/Recipes.js"
+file = "kubejs/server_scripts/mods/rftools/Recipes.js.disabled"
 hash = "edc91c05fa9aea960d413b91fa27aeb7bdb6ec069ac43da6dc3015a0c70557be"
 
 [[files]]

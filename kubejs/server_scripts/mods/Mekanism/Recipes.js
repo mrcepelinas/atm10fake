@@ -25,28 +25,11 @@ ServerEvents.recipes(allthemods => {
   
   // GBG Recipe Change | Alfred
   allthemods.remove({ id: 'mekanismgenerators:generator/gas_burning' })
-  allthemods.shaped( 'mekanismgenerators:gas_burning_generator', ['UBU', 'TDT', 'UBU'], {
-	U: 'mekanism:ingot_refined_obsidian',
-    B: 'mekanism:alloy_atomic',
-    T: 'mekanismgenerators:bio_generator',
-    D: 'mekanism:electrolytic_core'
-  }).id('allthemods:mekanismgenerators/gas_burning_gen')
+  void 0; /* [cleanup] mod not installed: allthemods.shaped( 'mekanismgenerators:gas_burning_generator', ['UBU', 'TDT', 'UBU'], { U: */
 
   //Digital Miner
   allthemods.remove('mekanism:digital_miner')
-  allthemods.shaped('mekanism:digital_miner', [
-        "ACA",
-        "SRS",
-        "TXT"
-      ], {
-        A: '#c:ingots/vibranium',
-        C: '#c:circuits/basic',
-        R: 'mekanism:robit',
-        S: 'mekanism:logistical_sorter',
-        T: 'mekanism:teleportation_core',
-        X: 'mekanism:steel_casing'
-      }
-  ).id('allthemods:mekanism/digital_miner')
+  void 0; /* [cleanup] mod not installed: allthemods.shaped('mekanism:digital_miner', [ "ACA", "SRS", "TXT" ], { A: '#c:ingots/vibra */
 
   //mekCrushing({item: 'mod:item', count: 0}, {item/tag: 'mod:item/tag', count: 0}, 'id');
   function mekCrushing(output, input, id) {
@@ -151,21 +134,9 @@ ServerEvents.recipes(allthemods => {
   })
 
   //mekCrushing({item: 'mod:item', count: 0}, {item/tag: 'mod:item/tag', count: 0}, 'id');
-  mekCrushing(
-    {item: 'silentgear:blaze_gold_dust'},
-    {item: 'silentgear:blaze_gold_ingot'},
-    'blaze_gold_ingot_to_dust'
-  )
-  mekCrushing(
-    {item: 'silentgear:azure_electrum_dust'},
-    {item: 'silentgear:azure_electrum_ingot'},
-    'azure_electrum_ingot_to_dust'
-  )
-  mekCrushing(
-    {item: 'silentgear:crimson_steel_dust'},
-    {item: 'silentgear:crimson_steel_ingot'},
-    'crimson_steel_ingot_to_dust'
-  )
+  void 0; /* [cleanup] mod not installed: mekCrushing( {item: 'silentgear:blaze_gold_dust'}, {item: 'silentgear:blaze_gold_ingot'},  */
+  void 0; /* [cleanup] mod not installed: mekCrushing( {item: 'silentgear:azure_electrum_dust'}, {item: 'silentgear:azure_electrum_i */
+  void 0; /* [cleanup] mod not installed: mekCrushing( {item: 'silentgear:crimson_steel_dust'}, {item: 'silentgear:crimson_steel_ing */
   mekCrushing(
     {item:'extendedae:entro_dust'},
     {item:'extendedae:entro_crystal'},
@@ -176,12 +147,12 @@ ServerEvents.recipes(allthemods => {
   //mekEnriching(output{item: 'mod:item', count: 0}, input{item/tag: 'mod:item/tag', count: 0}, 'id');
   mekEnriching({item: 'mysticalagriculture:prosperity_shard', count: 3}, {tag:'c:ores/prosperity'}, 'prosperity_ore_to_shard')
   mekEnriching({item: 'mysticalagriculture:inferium_essence', count: 3}, {tag:'c:ores/inferium'}, 'inferium_ore_to_essence')
-  mekEnriching({item: 'theurgy:sal_ammoniac_crystal', count: 3}, {tag:'c:ores/sal_ammoniac'}, 'sal_ammoniac_ore_to_crystal')
+  void 0; /* [cleanup] mod not installed: mekEnriching({item: 'theurgy:sal_ammoniac_crystal', count: 3}, {tag:'c:ores/sal_ammoniac'} */
   mekEnriching({item: 'powah:uraninite_raw', count: 2}, {tag: 'c:ores/uraninite_poor'}, 'uraninite_poor_to_raw')
   mekEnriching({item: 'powah:uraninite_raw', count: 4}, {tag: 'c:ores/uraninite_regular'}, 'uraninite_regular_to_raw')
   mekEnriching({item: 'powah:uraninite_raw', count: 6}, {tag: 'c:ores/uraninite_dense'}, 'uraninite_dense_to_raw')
-  mekEnriching({item: 'silentgear:bort', count: 3}, {tag: 'c:ores/bort'}, 'bort_ore_to_bort')
-  mekEnriching({item: 'actuallyadditions:black_quartz', count: 2}, {tag: 'c:ores/black_quartz'}, 'black_quartz_ore_to_black_quartz')
+  void 0; /* [cleanup] mod not installed: mekEnriching({item: 'silentgear:bort', count: 3}, {tag: 'c:ores/bort'}, 'bort_ore_to_bort' */
+  void 0; /* [cleanup] mod not installed: mekEnriching({item: 'actuallyadditions:black_quartz', count: 2}, {tag: 'c:ores/black_quart */
 
   global.xycraftColours.forEach(colour => {
     mekEnriching({item: `xycraft_world:xychorium_gem_${colour}`, count: 4}, {tag:`c:ores/xychorium_${colour}`}, `${colour}_xychorium_ore_to_gem`)

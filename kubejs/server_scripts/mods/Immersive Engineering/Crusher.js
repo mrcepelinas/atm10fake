@@ -3,19 +3,7 @@
 
 ServerEvents.recipes(allthemods => {
     function crusher(input, energy, output) {
-        allthemods.custom(
-            {
-                "type": "immersiveengineering:crusher",
-                "energy": energy,
-                "input": Ingredient.of(input).toJson(),
-                "result": {
-                    "basePredicate": {
-                        "item": output.item
-                    },
-                    "count": output.count
-                }
-            }
-        )
+        void 0; /* [cleanup] mod not installed: allthemods.custom( { "type": "immersiveengineering:crusher", "energy": energy, "input": In */
     }
 
     crusher('#ae2:all_certus_quartz',2400, {item: 'ae2:certus_quartz_dust', count: 1})

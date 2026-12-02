@@ -2,275 +2,275 @@
 //It's quite possible that many of these tags are redundant somehow
 ServerEvents.tags('item', allthemods => {
 //Bread Dough
-    allthemods.add('c:foods', 'minecolonies:bread_dough')
-    allthemods.add('c:dough', 'minecolonies:bread_dough')
-    allthemods.add('c:dough/dough', 'minecolonies:bread_dough')
-    allthemods.add('c:foods/dough', 'minecolonies:bread_dough')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods', 'minecolonies:bread_dough') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:dough', 'minecolonies:bread_dough') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:dough/dough', 'minecolonies:bread_dough') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/dough', 'minecolonies:bread_dough') */
 //Breads
-    allthemods.add('c:bread', ['minecolonies:milky_bread', 'minecolonies:sugary_bread', 'minecolonies:golden_bread', 'minecolonies:chorus_bread', 'minecolonies:manchet_bread', 'minecolonies:lembas_scone'])
-    allthemods.add('c:bread/bread', ['minecolonies:milky_bread', 'minecolonies:sugary_bread', 'minecolonies:golden_bread', 'minecolonies:chorus_bread', 'minecolonies:manchet_bread', 'minecolonies:lembas_scone'])
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:bread', ['minecolonies:milky_bread', 'minecolonies:sugary_bread', 'minec */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:bread/bread', ['minecolonies:milky_bread', 'minecolonies:sugary_bread',  */
 //Crops
 //Bell Pepper
-    allthemods.add('c:vegetables/bellpepper', 'minecolonies:bell_pepper')
-    allthemods.add('c:crops/bellpepper', 'minecolonies:bell_pepper')
-    allthemods.add('c:peppers/bellpepper', 'minecolonies:bell_pepper')
-    allthemods.add('c:vegetables', 'minecolonies:bell_pepper')
-    allthemods.add('c:crops', 'minecolonies:bell_pepper')
-    allthemods.add('c:peppers', 'minecolonies:bell_pepper')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/bellpepper', 'minecolonies:bell_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/bellpepper', 'minecolonies:bell_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:peppers/bellpepper', 'minecolonies:bell_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:bell_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:bell_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:peppers', 'minecolonies:bell_pepper') */
 //Cabbage
-    allthemods.add('c:vegetables', 'minecolonies:cabbage')
-    allthemods.add('c:crops', 'minecolonies:cabbage')
-    allthemods.add('c:crops/cabbage', 'minecolonies:cabbage')
-    allthemods.add('c:foods/cabbage', 'minecolonies:cabbage')
-    allthemods.add('c:foods/leafy_green', 'minecolonies:cabbage')
-    allthemods.add('c:salad_ingredients', 'minecolonies:cabbage')
-    allthemods.add('c:vegetables/cabbage', 'minecolonies:cabbage')
-    allthemods.add('c:leafyvegetables', 'minecolonies:cabbage')
-    allthemods.add('c:leafyvegetables/cabbage', 'minecolonies:cabbage')
-    allthemods.add('c:salad_ingredients/cabbage', 'minecolonies:cabbage')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/cabbage', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/cabbage', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/leafy_green', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/cabbage', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:leafyvegetables', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:leafyvegetables/cabbage', 'minecolonies:cabbage') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients/cabbage', 'minecolonies:cabbage') */
 //Chickpea
-    allthemods.add('c:flour_plants/chickpea', 'minecolonies:chickpea')
-    allthemods.add('c:flour_plants', 'minecolonies:chickpea')
-    allthemods.add('c:crops', 'minecolonies:chickpea')
-    allthemods.add('c:crops/chickpea', 'minecolonies:chickpea')
-    allthemods.add('c:grain/chickpea', 'minecolonies:chickpea')
-    allthemods.add('c:grain', 'minecolonies:chickpea')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/chickpea', 'minecolonies:chickpea') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:chickpea') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:chickpea') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/chickpea', 'minecolonies:chickpea') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain/chickpea', 'minecolonies:chickpea') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain', 'minecolonies:chickpea') */
 //Durum Wheat, mirroring regular minecraft:wheat
-    allthemods.add('twilightforest:raven_tempt_items', 'minecolonies:durum')
-    allthemods.add('livingthings:giraffe_food', 'minecolonies:durum')
-    allthemods.add('c:grain/wheat', 'minecolonies:durum')
-    allthemods.add('minecraft:horse_food', 'minecolonies:durum')
-    allthemods.add('supplementaries:straw', 'minecolonies:durum')
-    allthemods.add('c:grain', 'minecolonies:durum')
-    allthemods.add('c:crops/wheat', 'minecolonies:durum')
-    allthemods.add('twilightforest:squirrel_tempt_items', 'minecolonies:durum')
-    allthemods.add('minecraft:cow_food', 'minecolonies:durum')
-    allthemods.add('c:flour_plants', 'minecolonies:durum')
-    allthemods.add('minecraft:sheep_food', 'minecolonies:durum')
-    allthemods.add('twilightforest:deer_tempt_items', 'minecolonies:durum')
-    allthemods.add('c:animal_foods', 'minecolonies:durum')
-    allthemods.add('c:flour_plants/wheat', 'minecolonies:durum')
-    allthemods.add('tombstone:seeds', 'minecolonies:durum')
-    allthemods.add('c:crops/grain', 'minecolonies:durum')
-    allthemods.add('livingthings:koala_food', 'minecolonies:durum')
-    allthemods.add('herbsandharvest:produce', 'minecolonies:durum')
-    allthemods.add('c:seeds', 'minecolonies:durum')
-    allthemods.add('livingthings:ostrich_food', 'minecolonies:durum')
-    allthemods.add('livingthings:peacock_food', 'minecolonies:durum')
-    allthemods.add('livingthings:elephant_food', 'minecolonies:durum')
-    allthemods.add('twilightforest:tiny_bird_tempt_items', 'minecolonies:durum')
-    allthemods.add('livingthings:shroomie_food', 'minecolonies:durum')
-    allthemods.add('c:crops', 'minecolonies:durum')
-    allthemods.add('livingthings:raccoon_food', 'minecolonies:durum')
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:raven_tempt_items', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:giraffe_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain/wheat', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:horse_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('supplementaries:straw', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/wheat', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:squirrel_tempt_items', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:cow_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:sheep_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:deer_tempt_items', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:animal_foods', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/wheat', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('tombstone:seeds', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/grain', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:koala_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('herbsandharvest:produce', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:seeds', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:ostrich_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:peacock_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:elephant_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:tiny_bird_tempt_items', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:shroomie_food', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:durum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('livingthings:raccoon_food', 'minecolonies:durum') */
 //Eggplant
-    allthemods.add('c:crops/eggplant', 'minecolonies:eggplant')
-    allthemods.add('c:vegetables/eggplant', 'minecolonies:eggplant')
-    allthemods.add('c:crops', 'minecolonies:eggplant')
-    allthemods.add('c:vegetables', 'minecolonies:eggplant')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/eggplant', 'minecolonies:eggplant') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/eggplant', 'minecolonies:eggplant') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:eggplant') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:eggplant') */
 //Garlic
-    allthemods.add('c:rootvegetables', 'minecolonies:garlic')
-    allthemods.add('c:crops', 'minecolonies:garlic')
-    allthemods.add('c:rootvegetables/garlic', 'minecolonies:garlic')
-    allthemods.add('c:vegetables/garlic', 'minecolonies:garlic')
-    allthemods.add('c:crops/garlic', 'minecolonies:garlic')
-    allthemods.add('c:vegetables', 'minecolonies:garlic')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:rootvegetables', 'minecolonies:garlic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:garlic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:rootvegetables/garlic', 'minecolonies:garlic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/garlic', 'minecolonies:garlic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/garlic', 'minecolonies:garlic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:garlic') */
 //Onion
-    allthemods.add('c:crops', 'minecolonies:onion')
-    allthemods.add('c:foods', 'minecolonies:onion')
-    allthemods.add('c:crops/onion', 'minecolonies:onion')
-    allthemods.add('c:foods/onion', 'minecolonies:onion')
-    allthemods.add('c:foods/vegetable', 'minecolonies:onion')
-    allthemods.add('c:rootvegetables', 'minecolonies:onion')
-    allthemods.add('c:vegetables/onion', 'minecolonies:onion')
-    allthemods.add('c:rootvegetables/onion', 'minecolonies:onion')
-    allthemods.add('c:onions/onion', 'minecolonies:onion')
-    allthemods.add('c:vegetables', 'minecolonies:onion')
-    allthemods.add('c:onions', 'minecolonies:onion')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/onion', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/onion', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/vegetable', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:rootvegetables', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/onion', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:rootvegetables/onion', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:onions/onion', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:onion') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:onions', 'minecolonies:onion') */
 //Soybean
-    allthemods.add('c:crops', 'minecolonies:soybean')
-    allthemods.add('c:crops/soybean', 'minecolonies:soybean')
-    allthemods.add('c:flour_plants/soybean', 'minecolonies:soybean')
-    allthemods.add('c:flour_plants', 'minecolonies:soybean')
-    allthemods.add('c:grain/soybean', 'minecolonies:soybean')
-    allthemods.add('c:grain', 'minecolonies:soybean')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:soybean') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/soybean', 'minecolonies:soybean') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/soybean', 'minecolonies:soybean') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:soybean') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain/soybean', 'minecolonies:soybean') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain', 'minecolonies:soybean') */
 //Tomato
-    allthemods.add('c:foods', 'minecolonies:tomato')
-    allthemods.add('c:crops', 'minecolonies:tomato')
-    allthemods.add('c:animal_foods', 'minecolonies:tomato')
-    allthemods.add('c:crops/tomato', 'minecolonies:tomato')
-    allthemods.add('c:foods/tomato', 'minecolonies:tomato')
-    allthemods.add('minecraft:pig_food', 'minecolonies:tomato')
-    allthemods.add('foods/vegetable', 'minecolonies:tomato')
-    allthemods.add('c:salad_ingredients', 'minecolonies:tomato')
-    allthemods.add('c:vegetables/tomato', 'minecolonies:tomato')
-    allthemods.add('c:vinegar_ingredients', 'minecolonies:tomato')
-    allthemods.add('c:salad_ingredients/tomato', 'minecolonies:tomato')
-    allthemods.add('c:vinegar_ingredients/tomato', 'minecolonies:tomato')
-    allthemods.add('c:vegetables', 'minecolonies:tomato')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:animal_foods', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/tomato', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/tomato', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:pig_food', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('foods/vegetable', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/tomato', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vinegar_ingredients', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients/tomato', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vinegar_ingredients/tomato', 'minecolonies:tomato') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:tomato') */
 //Rice
-    allthemods.add('c:crops', 'minecolonies:rice')
-    allthemods.add('c:crops/rice', 'minecolonies:rice')
-    allthemods.add('twilightforest:tiny_bird_tempt_items', 'minecolonies:rice')
-    allthemods.add('minecraft:chicken_food', 'minecolonies:rice')
-    allthemods.add('cookingforblockheads:ingredients', 'minecolonies:rice')
-    allthemods.add('twilightforest:raven_tempt_items', 'minecolonies:rice')
-    allthemods.add('c:crops/grain', 'minecolonies:rice')
-    allthemods.add('minecraft:parrot_food', 'minecolonies:rice')
-    allthemods.add('twilightforest:squirrel_tempt_items', 'minecolonies:rice')
-    allthemods.add('c:animal_foods', 'minecolonies:rice')
-    allthemods.add('c:seeds', 'minecolonies:rice')
-    allthemods.add('c:paper_plants/rice', 'minecolonies:rice')
-    allthemods.add('c:paper_plants', 'minecolonies:rice')
-    allthemods.add('c:protein', 'minecolonies:rice')
-    allthemods.add('c:flour_plants', 'minecolonies:rice')
-    allthemods.add('c:carbs/rice', 'minecolonies:rice')
-    allthemods.add('c:flour_plants/rice', 'minecolonies:rice')
-    allthemods.add('c:grain/rice', 'minecolonies:rice')
-    allthemods.add('c:carbs', 'minecolonies:rice')
-    allthemods.add('c:vinegar_ingredients', 'minecolonies:rice')
-    allthemods.add('c:grain', 'minecolonies:rice')
-    allthemods.add('c:protein/rice', 'minecolonies:rice')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/rice', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:tiny_bird_tempt_items', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:chicken_food', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('cookingforblockheads:ingredients', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:raven_tempt_items', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/grain', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecraft:parrot_food', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('twilightforest:squirrel_tempt_items', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:animal_foods', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:seeds', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:paper_plants/rice', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:paper_plants', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:protein', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:carbs/rice', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/rice', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain/rice', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:carbs', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vinegar_ingredients', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain', 'minecolonies:rice') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:protein/rice', 'minecolonies:rice') */
 //Corn
-    allthemods.add('c:carbs', 'minecolonies:corn')
-    allthemods.add('c:protein', 'minecolonies:corn')
-    allthemods.add('c:flour_plants', 'minecolonies:corn')
-    allthemods.add('c:grain', 'minecolonies:corn')
-    allthemods.add('c:carbs/corn', 'minecolonies:corn')
-    allthemods.add('c:crops', 'minecolonies:corn')
-    allthemods.add('c:protein/corn', 'minecolonies:corn')
-    allthemods.add('c:flour_plants/corn', 'minecolonies:corn')
-    allthemods.add('c:grain/corn', 'minecolonies:corn')
-    allthemods.add('c:crops/corn', 'minecolonies:corn')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:carbs', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:protein', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:carbs/corn', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:protein/corn', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/corn', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:grain/corn', 'minecolonies:corn') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/corn', 'minecolonies:corn') */
 //Nether Pepper
-    allthemods.add('c:vegetables', 'minecolonies:nether_pepper')
-    allthemods.add('c:crops', 'minecolonies:nether_pepper')
-    allthemods.add('c:peppers', 'minecolonies:nether_pepper')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:nether_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:nether_pepper') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:peppers', 'minecolonies:nether_pepper') */
 //Peas
-    allthemods.add('c:flour_plants/peas', 'minecolonies:peas')
-    allthemods.add('c:crops/peas', 'minecolonies:peas')
-    allthemods.add('c:salad_ingredients/peas', 'minecolonies:peas')
-    allthemods.add('c:vegetables', 'minecolonies:peas')
-    allthemods.add('c:vegetables/pea', 'minecolonies:peas')
-    allthemods.add('c:vegetables/peas', 'minecolonies:peas')
-    allthemods.add('c:salad_ingredients', 'minecolonies:peas')
-    allthemods.add('c:crops', 'minecolonies:peas')
-    allthemods.add('c:flour_plants', 'minecolonies:peas')
-    allthemods.add('c:salad_ingredients/pea', 'minecolonies:peas')
-    allthemods.add('c:crops/pea', 'minecolonies:peas')
-    allthemods.add('c:seeds/pea', 'minecolonies:peas')
-    allthemods.add('c:flour_plants/pea', 'minecolonies:peas')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/peas', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/peas', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients/peas', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/pea', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/peas', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:salad_ingredients/pea', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/pea', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:seeds/pea', 'minecolonies:peas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:flour_plants/pea', 'minecolonies:peas') */
 //Butternut Squash, to parity with Pam's Winter Squash
-    allthemods.add('c:vegetables/wintersquash', 'minecolonies:butternut_squash')
-    allthemods.add('c:crops/wintersquash', 'minecolonies:butternut_squash')
-    allthemods.add('c:crops', 'minecolonies:butternut_squash')
-    allthemods.add('c:vegetables', 'minecolonies:butternut_squash')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables/wintersquash', 'minecolonies:butternut_squash') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops/wintersquash', 'minecolonies:butternut_squash') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:crops', 'minecolonies:butternut_squash') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:vegetables', 'minecolonies:butternut_squash') */
 //Producables
 //Large Water Bottle
-    allthemods.add('c:water', 'minecolonies:large_water_bottle')
-    allthemods.add('c:water/freshwater', 'minecolonies:large_water_bottle')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:water', 'minecolonies:large_water_bottle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:water/freshwater', 'minecolonies:large_water_bottle') */
 //Large Milk Bottle
-    allthemods.add('c:milk', 'minecolonies:large_milk_bottle')
-    allthemods.add('c:milk/freshmilk', 'minecolonies:large_milk_bottle')
-    allthemods.add('c:milks', 'minecolonies:large_milk_bottle')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:milk', 'minecolonies:large_milk_bottle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:milk/freshmilk', 'minecolonies:large_milk_bottle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:milks', 'minecolonies:large_milk_bottle') */
 //Large Soy Milk Bottle
-    allthemods.add('c:milk', 'minecolonies:large_soy_milk_bottle')
-    allthemods.add('c:milk/soymilk', 'minecolonies:large_soy_milk_bottle')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:milk', 'minecolonies:large_soy_milk_bottle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:milk/soymilk', 'minecolonies:large_soy_milk_bottle') */
 //Raw Noodles
-    allthemods.add('c:pasta', 'minecolonies:raw_noodle')
-    allthemods.add('c:foods', 'minecolonies:raw_noodle')
-    allthemods.add('c:pasta/pasta', 'minecolonies:raw_noodle')
-    allthemods.add('c:foods/pasta', 'minecolonies:raw_noodle')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:pasta', 'minecolonies:raw_noodle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods', 'minecolonies:raw_noodle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:pasta/pasta', 'minecolonies:raw_noodle') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:foods/pasta', 'minecolonies:raw_noodle') */
 //Butter
-    allthemods.add('c:butter', 'minecolonies:butter')
-    allthemods.add('c:butter/butter', 'minecolonies:butter')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:butter', 'minecolonies:butter') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:butter/butter', 'minecolonies:butter') */
 //Cornmeal
-    allthemods.add('c:cornmeal', 'minecolonies:cornmeal')
-    allthemods.add('c:cornmeal/cornmeal', 'minecolonies:cornmeal')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cornmeal', 'minecolonies:cornmeal') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cornmeal/cornmeal', 'minecolonies:cornmeal') */
 //Soysauce
-    allthemods.add('c:soysauce/soysauce', 'minecolonies:soysauce')
-    allthemods.add('c:soysauce', 'minecolonies:soysauce')
-    allthemods.add('c:condiments/soysauce', 'minecolonies:soysauce')
-    allthemods.add('c:condiments', 'minecolonies:soysauce')
-    allthemods.add('cookingforblockheads:ingredients', 'minecolonies:soysauce')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:soysauce/soysauce', 'minecolonies:soysauce') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:soysauce', 'minecolonies:soysauce') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:condiments/soysauce', 'minecolonies:soysauce') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:condiments', 'minecolonies:soysauce') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('cookingforblockheads:ingredients', 'minecolonies:soysauce') */
 //Cheddar Cheese
-    allthemods.add('c:cheese', 'minecolonies:cheddar_cheese')
-    allthemods.add('c:cheese/cheese', 'minecolonies:cheddar_cheese')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cheese', 'minecolonies:cheddar_cheese') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cheese/cheese', 'minecolonies:cheddar_cheese') */
 //Feta Cheese
-    allthemods.add('c:cheese', 'minecolonies:feta_cheese')
-    allthemods.add('c:cheese/cheese', 'minecolonies:feta_cheese')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cheese', 'minecolonies:feta_cheese') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:cheese/cheese', 'minecolonies:feta_cheese') */
 //Yogurt
-    allthemods.add('c:yogurt', 'minecolonies:yogurt')
-    allthemods.add('c:yogurt/yogurt', 'minecolonies:yogurt')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:yogurt', 'minecolonies:yogurt') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:yogurt/yogurt', 'minecolonies:yogurt') */
 //Tortillas
-    allthemods.add('c:tortilla', 'minecolonies:tortillas')
-    allthemods.add('c:tortilla/tortilla', 'minecolonies:tortillas')
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:tortilla', 'minecolonies:tortillas') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('c:tortilla/tortilla', 'minecolonies:tortillas') */
 //Ore blocks
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/aluminum')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/ammolite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/antimony')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/arcane_crystal')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/azure_silver')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/bauxite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/black_diamond')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/black_quartz')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/bloodstone')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/bort')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/chaos')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/cinnabar')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/citrine')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/crimson_iron')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/fluorite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/heliodor')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/iesnium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/inferium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/iolite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/iridium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/jade')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/kyanite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/lead')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/lignite_coal')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/mithril')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/moldavite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/monazite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/nickel')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/osmium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/peridot')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/platinum')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/prosperity')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/rose_quartz')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/ruby')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/runic')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/salt')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/saltpeter')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/sapphire')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/silver')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/sulfur')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/tin')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/titanium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/tungsten')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/turquoise')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/uraninite')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/uranium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/vibranium')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/white_diamond')
-    allthemods.add('minecolonies:breakable_ore', '#c:ores/zinc')
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/aluminum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/ammolite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/antimony') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/arcane_crystal') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/azure_silver') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/bauxite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/black_diamond') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/black_quartz') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/bloodstone') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/bort') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/chaos') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/cinnabar') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/citrine') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/crimson_iron') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/fluorite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/heliodor') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/iesnium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/inferium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/iolite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/iridium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/jade') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/kyanite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/lead') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/lignite_coal') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/mithril') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/moldavite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/monazite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/nickel') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/osmium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/peridot') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/platinum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/prosperity') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/rose_quartz') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/ruby') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/runic') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/salt') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/saltpeter') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/sapphire') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/silver') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/sulfur') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/tin') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/titanium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/tungsten') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/turquoise') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/uraninite') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/uranium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/vibranium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/white_diamond') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:breakable_ore', '#c:ores/zinc') */
 //raw materials
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/aluminum')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/antimony')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/azure_silver')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/crimson_iron')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/iesnium')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/iridium')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/lead')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/nickel')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/osmium')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/platinum')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/silver')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/tin')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/titanium')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/tungsten')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/uranium')
-    allthemods.add('minecolonies:raw_ore', '#c:raw_materials/vibranium')
-    allthemods.add('minecolonies:raw_ore', 'allthemodium:raw_allthemodium')
-    allthemods.add('minecolonies:raw_ore', 'allthemodium:raw_unobtainium')
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/aluminum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/antimony') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/azure_silver') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/crimson_iron') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/iesnium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/iridium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/lead') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/nickel') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/osmium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/platinum') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/silver') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/tin') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/titanium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/tungsten') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/uranium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', '#c:raw_materials/vibranium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', 'allthemodium:raw_allthemodium') */
+    void 0; /* [cleanup] mod not installed: allthemods.add('minecolonies:raw_ore', 'allthemodium:raw_unobtainium') */
 })

@@ -28,7 +28,7 @@ ServerEvents.recipes(allthemods => {
         }
     )
 
-    allthemods.replaceInput({ mod: "railcraft"}, "railcraft:steel_shovel", "mekanismtools:steel_shovel")
+    void 0; /* [cleanup] mod not installed: allthemods.replaceInput({ mod: "railcraft"}, "railcraft:steel_shovel", "mekanismtools:stee */
 
     // Concrete from Concrete Powder using Water Buckets
     const colors = [
@@ -82,22 +82,9 @@ ServerEvents.recipes(allthemods => {
     allthemods.shaped("minecraft:crafting_table", ['XX','XX'], {X: "#minecraft:planks"}).id("minecraft:crafting_table")
 
     //soy sauce from unified tag
-    allthemods.custom({
-        type: "sushigocrafting:fermenting_barrel",
-        fluid: {
-            amount: 250,
-            id: "minecraft:water"
-        },
-        input: {
-            tag: "c:crops/soybean"
-        },
-        output: {
-            count: 1,
-            id: "sushigocrafting:soy_sauce"
-        }
-    })
+    void 0; /* [cleanup] mod not installed: allthemods.custom({ type: "sushigocrafting:fermenting_barrel", fluid: { amount: 250, id: " */
 
-    allthemods.replaceInput({output: 'crafting_on_a_stick:crafting_table'}, 'minecraft:crafting_table', '#c:player_workstations/crafting_tables')
+    void 0; /* [cleanup] mod not installed: allthemods.replaceInput({output: 'crafting_on_a_stick:crafting_table'}, 'minecraft:craftin */
 
     allthemods.shapeless(
         Item.of('minecraft:crafting_table'),
@@ -106,27 +93,10 @@ ServerEvents.recipes(allthemods => {
         ]
     )
 	// Example Firework Star recipe to help people in JEI (as it's not shown there)
-	allthemods.shapeless(
-        Item.of('minecraft:firework_star[firework_explosion={colors:[I;15790320],shape:"small_ball"}]'),
-        [
-            'minecraft:gunpowder',
-			'minecraft:white_dye'
-        ]
-    ).id("allthemods:example_firework_star")
+	void 0; /* [cleanup] mod not installed: allthemods.shapeless( Item.of('minecraft:firework_star[firework_explosion={colors:[I;15790 */
 	// Saltpeter Block Recipes
-	allthemods.shaped(
-        Item.of(`kubejs:saltpeter_block`),
-        ['CCC','CCC','CCC'],
-        {
-            C: `#c:dusts/saltpeter`
-        }
-    ).id("allthemods:saltpeter_block")
-	allthemods.shapeless(
-        Item.of('railcraft:saltpeter_dust', 9),
-        [
-            'kubejs:saltpeter_block'
-        ]
-	).id("allthemods:saltpeter_dust_from_block")
+	void 0; /* [cleanup] mod not installed: allthemods.shaped( Item.of(`kubejs:saltpeter_block`), ['CCC','CCC','CCC'], { C: `#c:dusts/ */
+	void 0; /* [cleanup] mod not installed: allthemods.shapeless( Item.of('railcraft:saltpeter_dust', 9), [ 'kubejs:saltpeter_block' ] */
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

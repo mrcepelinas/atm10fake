@@ -3,23 +3,7 @@
 
 ServerEvents.recipes(allthemods => {
   function arcfurnace(input, energy, output) {
-    allthemods.custom(
-      {
-        type: "immersiveengineering:arc_furnace",
-        additives: [],
-        energy: energy,
-        input: Ingredient.of(input).toJson(),
-        results: [
-        {
-          basePredicate: {
-            item: output.item
-          },
-          count: output.count || 1
-        }
-        ],
-        slag: output.slag != null ? Ingredient.of(output.slag).toJson() : Ingredient.of("-").toJson(),
-        time: 100
-    }).id(`allthemods:arcfurnace/${input.replace(/^.*?:/, '')}_to_${output.item.replace(/^.*?:/, '')}`)
+    void 0; /* [cleanup] mod not installed: allthemods.custom( { type: "immersiveengineering:arc_furnace", additives: [], energy: ener */
   }
 
   const ieIngots = ['electrum', 'aluminum', 'lead', 'silver', 'nickel', 'uranium', 'constantan', 'steel', 'osmium', 'platinum', 'tin', 'zinc']
@@ -53,39 +37,12 @@ ServerEvents.recipes(allthemods => {
     })
   })
 
-  allthemods.replaceInput({ id: 'immersiveengineering:crafting/toolupgrade_revolver_bayonet' }, 'immersiveengineering:sword_steel', 'mekanismtools:steel_sword')
-  allthemods.remove({id: "immersiveengineering:crafting/ingot_uranium_to_storage_uranium"})
+  void 0; /* [cleanup] mod not installed: allthemods.replaceInput({ id: 'immersiveengineering:crafting/toolupgrade_revolver_bayonet' */
+  void 0; /* [cleanup] mod not installed: allthemods.remove({id: "immersiveengineering:crafting/ingot_uranium_to_storage_uranium"}) */
 
   function cloche(crop, mod, soil) {
     if (soil === undefined){soil = 'minecraft:dirt'}
-    allthemods.custom(
-      {
-        type: "immersiveengineering:cloche",
-        input: {
-          item: `${mod}${crop.seed}`
-        },
-        render: {
-          type: "immersiveengineering:crop",
-          block: `${mod}${crop.render}`
-        },
-        results: [
-          {
-            count: crop.count || 2,
-            id: `${mod}${crop.result}`
-          },
-          {
-            chance: crop.chance || 0.25,
-            output: {
-              id: `${mod}${crop.seed}`
-            }
-          }
-        ],
-        soil: {
-          item: soil
-        },
-        time: 640
-      }
-    ).id(`allthemods:cloche/${mod.replace(":", '/')}${crop.result}`)
+    void 0; /* [cleanup] mod not installed: allthemods.custom( { type: "immersiveengineering:cloche", input: { item: `${mod}${crop.see */
   }
 
   //(Mama's) Herbs and Harvest Seeds

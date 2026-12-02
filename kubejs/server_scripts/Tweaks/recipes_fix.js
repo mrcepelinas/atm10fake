@@ -9,16 +9,15 @@ KubeJSTweaks.beforeRecipes(event => {
   event.fixCondition([
     "irons_spellbooks:patchouli_book",
     "apotheosis:book",
-    "treetap:id_menril",
-    "treetap:id_menril_tfc",
-    /^silentgear:woodcutting\//,
-    "silentgear:sapling/netherwood"
+    
+    
+    /^silentgear:woodcutting\//
   ])
 
   // Fix "item" -> "id"
   event.fixItemAtKey([/^create:crushing\/gloomslate_/, /^create:crushing\/sculk_stone_/, /^create:cutting\/.*echo_/], "results")
 
-  event.fixItemAtKey("treetap:id_menril", "result")
+  void 0; /* [cleanup] mod not installed: event.fixItemAtKey("treetap:id_menril", "result") */
 
   // Fix farmer delight tool type that was renamed on 1.21.1
   // sound changed
@@ -50,19 +49,10 @@ KubeJSTweaks.beforeRecipes(event => {
     })
 
   // Simple key renaming to match current changes
-  event.getEntry("createaddition:compat/ae2/charged_certus_quartz")
-    .forEach(entry => {
-      entry.renameKey("result", "results", true)
-      entry.renameKey("ingredient", "ingredients", true)
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry("createaddition:compat/ae2/charged_certus_quartz") .forEach(entry => { entr */
 
   // this is the way now with biome_predicates
-  event.getEntry("createaddition:compat/immersiveengineering/sphalerite")
-    .forEach(entry => {
-      entry.json().add("biome_predicates", [
-        ["minecraft:is_overworld"]
-      ])
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry("createaddition:compat/immersiveengineering/sphalerite") .forEach(entry =>  */
 
   // Scans items on result and add them back as conditions, izi fix
   event.getEntry(/^farmingforblockheads:market\//)
@@ -94,11 +84,7 @@ KubeJSTweaks.beforeRecipes(event => {
   })
 
   // Another typo, a wild `'` at the name of the item
-  event.getEntry("mekmm:compat/ars_nouveau/planting/magebloom").forEach(entry => {
-    entry.fromPath("secondary_output.id").ifPresent(result => {
-      result.first.add("id", result.second.getAsString().replace("'", ""))
-    })
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("mekmm:compat/ars_nouveau/planting/magebloom").forEach(entry => { entry.fro */
 
   // RIP Jonn, forgot `s`
   event.getEntry(/^dyenamicsandfriends:.*_hammock$/).forEach(entry => {
@@ -107,14 +93,10 @@ KubeJSTweaks.beforeRecipes(event => {
   })
 
   // RIP Jonn2, forgot another `s`
-  event.getEntry("productivetrees:crates/coffee_bean_crate").forEach(entry => {
-    entry.replaceValueAtKey("key", "tag", "c:coffee_bean", "c:coffee_beans")
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("productivetrees:crates/coffee_bean_crate").forEach(entry => { entry.replac */
 
   // RIP Jonn2, looks like it was changed to `_blocks` now
-  event.getEntry("productivetrees:time_traveller_display").forEach(entry => {
-    entry.replaceValueAtKey("key", "tag", "c:glass/colorless", "c:glass_blocks/colorless")
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("productivetrees:time_traveller_display").forEach(entry => { entry.replaceV */
 
   // Ignore warnings because silent gear ingredients
   // that contains "silentgear:material" are not ready
@@ -163,10 +145,7 @@ KubeJSTweaks.beforeRecipes(event => {
 
   event.disable("supplementaries:botany_flax")
 
-  event.getEntry(["mekmm:compat/immersiveengineering/lathe/aluminum_stick", "mekmm:compat/immersiveengineering/lathe/steel_stick"])
-    .forEach(entry => {
-      entry.renameKey("main_input", "input", false)
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry(["mekmm:compat/immersiveengineering/lathe/aluminum_stick", "mekmm:compat/im */
 
   event.getEntry(/^create:.*\/compat\/(biomeswevegone|silentgems)\//)
     .forEach(entry => {
@@ -178,23 +157,14 @@ KubeJSTweaks.beforeRecipes(event => {
       entry.replaceValueAtKey("ingredients", "fluid_tag", "c:chocolates", "c:chocolate")
     })
 
-  event.getEntry("mekmm:compat/mysticalagradditions/planting/awakened_draconium")
-    .forEach(entry => {
-      entry.fixItemAtKey("main_output")
-      let ci = entry.json().get("chemical_input")
-      if (ci.has("gas")) {
-        ci.add("chemical", ci.remove("gas"))
-      }
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry("mekmm:compat/mysticalagradditions/planting/awakened_draconium") .forEach(e */
 
   event.getEntry("botanypots:allthemodium/crop/ancient_soulberries")
     .forEach(entry => {
       entry.addConditionsFromKey("input")
     })
 
-  event.getEntry("bellsandwhistles:metro/metro_window").forEach(entry => {
-    entry.replaceValueAtKey("ingredients", "tag", "c:glass", "c:glass_blocks/colorless")
-  })
+  void 0; /* [cleanup] mod not installed: event.getEntry("bellsandwhistles:metro/metro_window").forEach(entry => { entry.replaceValu */
 
   event.getEntry("regions_unexplored:prismaglass").forEach(entry => {
     entry.replaceValueAtKey("key", "tag", "c:glass", "c:glass_blocks/colorless")
@@ -238,11 +208,11 @@ KubeJSTweaks.beforeRecipes(event => {
     })
 
   if (!Platform.isLoaded("aeronautics")) {
-    event.disable(["create_dragons_plus:crafting/fragile_fluid_tank", "create_dragons_plus:crafting/levitite_fragile_fluid_tank"])
+    void 0; /* [cleanup] mod not installed: event.disable(["create_dragons_plus:crafting/fragile_fluid_tank", "create_dragons_plus:cra */
   }
 
   event.getEntry("justenoughbreeding:breeding/iceandfire/lightning_dragon").forEach(entry => {
-    entry.replaceValueAtKey("outputs", "item", "iceandfire:dragonegg_amythest", "iceandfire:dragonegg_amethyst")
+    void 0; /* [cleanup] mod not installed: entry.replaceValueAtKey("outputs", "item", "iceandfire:dragonegg_amythest", "iceandfire:dr */
   })
 
   event.getEntry(["apotheosis:pinnacle_spawner_upgrade_rune", "apotheosis:raven_enchanting_table"]).forEach(entry => entry.ignoreWarning())
@@ -278,78 +248,16 @@ KubeJSTweaks.beforeRecipes(event => {
       }
     })
 
-  event.getEntry(["immersiveengineering:crafting/plate_calorite_hammering", "immersiveengineering:crafting/plate_desh_hammering", "immersiveengineering:crafting/plate_ostrum_hammering"])
-    .forEach(entry => {
-      entry.fixItemAtKey("result")
-      let ings = entry.json().get("ingredients")
-      ings.forEach(ing => {
-        let tag = ing.get("tag")
-        if (tag != null) {
-          if (tag.getAsString().startsWith("forge:")) {
-            let newTag = tag.getAsString().replace("forge:", "c:")
-            ing["addProperty(java.lang.String,java.lang.String)"]("tag", newTag)
-          }
-        }
-      })
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry(["immersiveengineering:crafting/plate_calorite_hammering", "immersiveengine */
 
   event.getEntry("ad_astra:astrodux").forEach(entry => {
     entry.json()["addProperty(java.lang.String,java.lang.String)"]("type", "minecraft:crafting_shaped")
-    entry.json().add("result", {
-      "type": "component",
-      "id": "patchouli:guide_book",
-      "components": {
-        "patchouli:book": "ad_astra:astrodux"
-      }
-    })
+    void 0; /* [cleanup] mod not installed: entry.json().add("result", { "type": "component", "id": "patchouli:guide_book", "component */
   })
 
-  event.getEntry(["immersiveengineering:crusher/ice_shard", "immersiveengineering:crusher/venus_sandstone"])
-    .forEach(entry => {
-      entry.fixItemAtKey("result")
-      let input = entry.json().get("input")
-      let tag = input.get("tag")
-      if (tag != null) {
-        if (tag.getAsString().startsWith("forge:")) {
-          let newTag = tag.getAsString().replace("forge:", "c:")
-          input["addProperty(java.lang.String,java.lang.String)"]("tag", newTag)
-        }
-      }
-      let secs = entry.json().get("secondaries")
-      secs.forEach(sec => {
-        let output = sec.get("output")
-        if (output != null) {
-          tag = output.get("tag")
-          if (tag != null) {
-            if (tag.getAsString().startsWith("forge:")) {
-              let newTag = tag.getAsString().replace("forge:", "c:")
-              output["addProperty(java.lang.String,java.lang.String)"]("tag", newTag)
-            }
-          }
-        }
-      })
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry(["immersiveengineering:crusher/ice_shard", "immersiveengineering:crusher/ve */
 
-  event.getEntry(["immersiveengineering:metalpress/plate_calorite", "immersiveengineering:metalpress/plate_desh", "immersiveengineering:metalpress/plate_ostrum"])
-    .forEach(entry => {
-      entry.fixItemAtKey("result")
-      let input = entry.json().get("input")
-      let tag = input.get("tag")
-      if (tag != null) {
-        if (tag.getAsString().startsWith("forge:")) {
-          let newTag = tag.getAsString().replace("forge:", "c:")
-          input["addProperty(java.lang.String,java.lang.String)"]("tag", newTag)
-        }
-      }
-      let result = entry.json().get("result")
-      tag = result.get("tag")
-      if (tag != null) {
-        if (tag.getAsString().startsWith("forge:")) {
-          let newTag = tag.getAsString().replace("forge:", "c:")
-          result["addProperty(java.lang.String,java.lang.String)"]("tag", newTag)
-        }
-      }
-    })
+  void 0; /* [cleanup] mod not installed: event.getEntry(["immersiveengineering:metalpress/plate_calorite", "immersiveengineering:me */
 
   console.log(`Fixing recipes took ${timer.stop().elapsed("milliseconds")} ms...`)
 })

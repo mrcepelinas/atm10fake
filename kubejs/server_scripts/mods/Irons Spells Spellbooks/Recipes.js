@@ -6,9 +6,9 @@ ServerEvents.recipes(allthemods => {
   let brew = allthemods.recipes.irons_spellbooks.alchemist_cauldron_brew;
   let empty = allthemods.recipes.irons_spellbooks.alchemist_cauldron_empty;
 
-  fill("1000x minecraft:water", "reliquary:emperor_chalice", "reliquary:emperor_chalice", false, "irons_spellbooks:cast.generic.lightning");
-  empty('irons_spellbooks:blood_vial', 'minecraft:glass_bottle', "250x evilcraft:blood").id('allthemods:irons_spellbooks/alchemist_cauldron/empty_blood_vial')
-  brew([], "irons_spellbooks:hogskin", "1000x evilcraft:blood", 'irons_spellbooks:bloody_vellum').id('allthemods:irons_spellbooks/alchemist_cauldron/soak_bloody_vellum')
+  void 0; /* [cleanup] mod not installed: fill("1000x minecraft:water", "reliquary:emperor_chalice", "reliquary:emperor_chalice", fa */
+  void 0; /* [cleanup] mod not installed: empty('irons_spellbooks:blood_vial', 'minecraft:glass_bottle', "250x evilcraft:blood").id( */
+  void 0; /* [cleanup] mod not installed: brew([], "irons_spellbooks:hogskin", "1000x evilcraft:blood", 'irons_spellbooks:bloody_vel */
 
   allthemods
     .custom({
