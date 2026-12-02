@@ -1,0 +1,15 @@
+{
+  "type": "kubejs:flagwars",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:the_void",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:air", "height": 1 }
+      ]
+    }
+  }
+}

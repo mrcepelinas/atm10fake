@@ -12263,6 +12263,10 @@ file = "kubejs/assets/kubejs/textures/block/blaze_powder_block.png"
 hash = "eb807dccc82e0b580746d5e1e0fa9a58f0bee2d8540e21e66b43c5150e9e9915"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/blue_flag.png"
+hash = "14810d5eef88a4b2debecc6411880aa1cc4a42e51e85604e77793bab0406ad6b"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/drive/ancient_stone_cell.png"
 hash = "1c880939b63a8d5771ee3fd92df66af643e213c95d0265b5fee9d0adfef362d4"
 
@@ -12435,12 +12439,20 @@ file = "kubejs/assets/kubejs/textures/block/magical_soil_top.png.mcmeta"
 hash = "d71b07f42895163f19d9da975ea27c535d67e7320bfa4a2692e8e139c88af1a4"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/pink_flag.png"
+hash = "e2e792ac8ae57fd6d0574a78182c9375ecf13a936e897f84225feb139d627187"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/saltpeter_block.png"
 hash = "79f4cac5f66d656afa29d329327381f4f1d996dc9dcbe43a9cfa5ffeb2f10491"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/water_essence_block.png"
 hash = "c107be4431eed2e9b250fd7eb86ada7927e8e327dca20c8205bef4a949b4a42b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/yellow_flag.png"
+hash = "520bc447016ff2d900c5b52cb0d61a30ab0a838f422269e3a9b075295c29340a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/allthemodium_beam_package.png"
@@ -13207,6 +13219,14 @@ file = "kubejs/data/irons_spellbooks/kubejs/kjs72/recipe_schema/alchemist_cauldr
 hash = "28f214e00ba6d8210450ff4894a452fc69ec79423cea98774a2d0a3ee3818597"
 
 [[files]]
+file = "kubejs/data/kubejs/dimension/flagwars.json"
+hash = "d0386dab23adfe6da74467e3dc3b46029a443e81c906a679ff713bcb9e368e4a"
+
+[[files]]
+file = "kubejs/data/kubejs/dimension_type/flagwars.json"
+hash = "73cba135f2428afa62699d7e5bd37363eea1487dee256799c0f4794fada01e9a"
+
+[[files]]
 file = "kubejs/data/mekanism/data_maps/mekanism/chemical/chemical_attribute_fuel.json"
 hash = "f43c550d2a8b08538f439203ce3c5f1332526f302f1167294dbb701d4f0ae153"
 
@@ -13457,6 +13477,10 @@ hash = "62c361fc36419f8e345bb70bb0f938c5623df73810f9c087b09a2ee8ac1f7458"
 [[files]]
 file = "kubejs/server_scripts/debug/freeze_server.js"
 hash = "f9584b9a7ecdc9c084c100cfafbf582f084a1947be4d2b97e9f1bb01074584ad"
+
+[[files]]
+file = "kubejs/server_scripts/flagwars.js"
+hash = "4b965e485f3422a7fb821f5579ee3e9c02b619e5889e1ffc4628e2565b986dec"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Actually Additions/Crusher.js"
@@ -13901,6 +13925,10 @@ hash = "bee1790130ac1e2afc828cc196fde8099c1e62825775d44632e93378230e0e3f"
 [[files]]
 file = "kubejs/startup_scripts/Mekanism/Compatibility.js"
 hash = "ea75f639c0e2e11349b506584406be6d04594f2db382a618f08ad417f4daa46b"
+
+[[files]]
+file = "kubejs/startup_scripts/flagwars.js"
+hash = "8bac400b14f1199219533300a7e89853f89321a2bfa437b82176402387426453"
 
 [[files]]
 file = "kubejs/startup_scripts/hyperbox/hyperbox.js"
