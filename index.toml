@@ -14372,7 +14372,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfiggui.pw.toml"
-hash = "16a2059524c4cbdf6ededa40a9f4fc6e3d2e1ac4b2bc08ac1ddf558f213b45de"
+hash = "d5a2ff29042444ce10c94db42d8e04a4fc4991fe24a5258e4413d2903a0190f2"
 metafile = true
 
 [[files]]
