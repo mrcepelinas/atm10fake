@@ -677,20 +677,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_27.cfe"
-hash = "c9946d6d7d3dcaf87ff34cf47bd8f8d925ee70d8d178d1b2a949a4be79b8ced5"
+file = "config/ars_nouveau/search_index/_28.cfe"
+hash = "1edc5cb48587846501b97e6016d3662b0b3d6d8194fcbc14049425707f1b84bf"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_27.cfs"
-hash = "7a4eea5d892399843e97d853f75459be85b923ea8e988ef1b96b4b72c3a09c33"
+file = "config/ars_nouveau/search_index/_28.cfs"
+hash = "f5f11fa18b55a9eaea2653e51c95d6ea5fab98d3f9091d76b2577c4e475eaea1"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_27.si"
-hash = "cf052a8f928f82a41089bacc37cad98450dffb2f8ff9e31df722155b7d935b08"
+file = "config/ars_nouveau/search_index/_28.si"
+hash = "0288019808a5d8a7e0331261808764c1e3dec02f03a9a68f5f9580353de0ce30"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_28"
-hash = "3379c9f5ef39a87810d8efc13b76f6f1df865ff321c6af479d6d1ab40bde0901"
+file = "config/ars_nouveau/search_index/segments_29"
+hash = "2d5f0c43d3948a52f9faa805f7f0abaea1cf190822ed55054218738614af4219"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -782,7 +782,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json"
-hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
+hash = "6fb6ff3e2cb4d1c47431b2e9fb48090fd985e0b43777949ec0c346cda85e532d"
 
 [[files]]
 file = "config/botanypots.json"
@@ -974,7 +974,7 @@ hash = "7d3dbac2eff234d2b3dfa7a969287f3d7fdfc6450d9287299f09f6961480cb1f"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "76e388dacbb967d77ee4e3316d23f2b9285aa6766fecdf37f9fe71d8869f87f8"
+hash = "a09f677edc02c7253998f43a181674f9df4bdcf41d5c4401ef87a2f1e4352d7c"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -14083,11 +14083,6 @@ metafile = true
 [[files]]
 file = "mods/enderio.pw.toml"
 hash = "c1613456acb364fcc023dbdf16dff022cd01742eebc906f04b8b3b45899d9522"
-metafile = true
-
-[[files]]
-file = "mods/essential.pw.toml"
-hash = "f042148b97b0d2abb3f6c9795120d8330d73378205c6b164c5c185cc0fbf08b3"
 metafile = true
 
 [[files]]
