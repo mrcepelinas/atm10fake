@@ -6888,7 +6888,7 @@ hash = "44bfb991779a3327302e943a0ac918fe0d0484540fd6e3b918087326090e7178"
 
 [[files]]
 file = "kubejs/CLEANUP-CHANGES.md"
-hash = "fb73d4105050b030d3851347efaa680d128e01a9741b0f070aa0b1266bf99ac6"
+hash = "fda35af7f6b50ccc826d5cb52ce33149d0758ab3959a6bd0bad1ce1a97627e3d"
 
 [[files]]
 file = "kubejs/README.md"
@@ -12992,7 +12992,7 @@ hash = "547c3eb00c9400da714e10c6d1d726ee5346d73aff6b09c75ea3d70ee9092c3f"
 
 [[files]]
 file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
-hash = "1dd2e3ba360318561a2b11311f60d2738f301f79a47fcdcf28a349c52093a42c"
+hash = "f4324a2a0105143b363a5a8c502655aeacaec0ead4b18588800faa26cb89ff68"
 
 [[files]]
 file = "kubejs/data/apothic_enchanting/enchantment/miners_fervor.json"
@@ -13328,11 +13328,11 @@ hash = "df743858078384a7702d068f219a87d5c017c06a6707bc276547de3805d885cc"
 
 [[files]]
 file = "kubejs/data/powah/data_maps/fluid/heat_source.json"
-hash = "1f7f7365104f9cff720865c0942a325732fd528c2cd0e3bb806dc117bcc4bfc5"
+hash = "fe25fe2e1a388f823432bbdb56a44cb980ac24cd40ea1ccb10d2a3c323b21adb"
 
 [[files]]
 file = "kubejs/data/powah/data_maps/fluid/magmator_fuel.json"
-hash = "dcc67c61af838a100e36c2cba47d7f11b4e2bbd99a38f332bb817579f0a8e4cc"
+hash = "d67665c931fa26a84a0417aefcfa53c66b19ae935817a57773139d35675ecbb9"
 
 [[files]]
 file = "kubejs/data/productivebees/forbidden_arcanus/hephaestus_forge/ritual/stellarite_bee.json"
@@ -13623,7 +13623,7 @@ file = "kubejs/server_scripts/mods/Immersive Engineering/Crusher.js"
 hash = "e17783a94abdd674b7c6c821db9e6ad1094d467a5f601a642c0560a6263ceb5a"
 
 [[files]]
-file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js"
+file = "kubejs/server_scripts/mods/Indusrial Foregoing/Dissolution Chamber.js.disabled"
 hash = "bc975d5b79d51e4e3fc6dbdaeb5edd1d1b65908e7d1f1ab93f44ca44534a6169"
 
 [[files]]
@@ -13660,7 +13660,7 @@ hash = "726a778dd41deb6ecf258bdcda50c6080a8fac971d6d1d2798a405bf88d29159"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Compatibility.js"
-hash = "11d8cc7ec18b8593972d164e2bb0481f3ec69ac17f0444a2e86e2ed5357422a1"
+hash = "28c53d7ac3d81d1960619225b55f5e683101b0762c9f1b77a3ea9df9f0bdebb4"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Mekanism/Evilcraft.js"
@@ -13756,7 +13756,7 @@ hash = "51f3d567f9c31a05af0fc42843afb2e31c7b13be03934b834083a8be3fd8d8f6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Recipes.js"
-hash = "e6379fb9d259884f19c99dc138f1477a6a32c1c8efce158f753d72680ca47414"
+hash = "e98e09b74f4a40e9d9eb0c587baba7a37613bc028dc6b5a260fc6d3e8a170a27"
 
 [[files]]
 file = "kubejs/server_scripts/mods/MysticalAgriculture/Tags.js"

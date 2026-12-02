@@ -9,7 +9,7 @@
 */
 
 ServerEvents.recipes(allthemods => {
-  global.mekStackAdditions.forEach(entry => {
+  global.mekStackAdditions.filter(e => !['crimson_iron', 'azure_silver'].includes(e.material)).forEach(entry => { // [cleanup] Silent Gear metals skipped (mod not installed)
     let material = entry.material
 
     let dust = Item.of('minecraft:air')

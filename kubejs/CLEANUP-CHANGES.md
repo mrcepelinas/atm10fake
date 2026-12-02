@@ -1,10 +1,9 @@
-# KubeJS cleanup for ATM10FAKE (v2)
+# KubeJS cleanup for ATM10FAKE (v4)
 
 Removes references to mods that are not in this pack (left over from the real ATM10 scripts).
 Every change is marked in the scripts with a `[cleanup]` comment. Disabled files keep their content as `*.js.disabled`.
 
 ## Original recipes brought back
-ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The replacement is gone, so the normal mod recipe is back:
 - buildinggadgets2:gadget_building  (mods/Building Gadgets/Recipes.js)
 - justdirethings:upgrade_orexray  (mods/JustDireThings/Recipes.js)
 - mekanism:atomic_disassembler  (mods/Mekanism/Rebalance/Gear.js)
@@ -25,7 +24,7 @@ ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The
 - mekanism:module_magnetic_attraction_unit  (mods/Mekanism/Rebalance/Units.js)
 - productivelib:upgrade_productivity_4  (mods/Productive Bees/Recipes.js)
 
-## Server script files disabled (whole file was for a mod you don't have)
+## Server script files disabled
 - mods/Actually Additions/Recipes.js  [farmingforblockheads, actuallyadditions]
 - mods/Additional Lights/Recipes.js  [additional_lights]
 - mods/AllTheTweaks/Recipes.js  [allthetweaks, allthecompressed]
@@ -54,6 +53,7 @@ ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The
 - mods/industrialforegoingsouls/recipes.js  [industrialforegoingsouls]
 - mods/mifa/recipes.js  [industrialforegoing]
 - mods/rftools/Recipes.js  [rftoolsbuilder, rftoolsbase, rftoolsutility, material #c:nuggets/allthemodium]
+- mods/Indusrial Foregoing/Dissolution Chamber.js  [industrialforegoing]
 
 ## Server script files edited
 - Tweaks/clearing_recipes.js: 1 change(s)
@@ -61,7 +61,6 @@ ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The
 - Tweaks/recipes_fix.js: 18 change(s)
 - Tweaks/tags.js: 47 change(s)
 - Unification/crops.js: 130 change(s)
-- Unification/sawing.js: 0 change(s)
 - mods/Actually Additions/Crusher.js: 10 change(s)
 - mods/Actually Additions/Fluid_Fuels.js: 2 change(s)
 - mods/AdditionalEnchantedMiner/Recipes.js: 2 change(s)
@@ -72,7 +71,6 @@ ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The
 - mods/Building Gadgets/Recipes.js: 2 change(s)
 - mods/Building Gadgets/tags.js: 1 change(s)
 - mods/Draconic Evolution/draconic_evo.js: 8 change(s)
-- mods/EnderIO/Recipes.js: 0 change(s)
 - mods/EnderIO/sagMill.js: 3 change(s)
 - mods/Entangled/Recipes.js: 4 change(s)
 - mods/Eternal Starlight/Datapacks.js: 16 change(s)
@@ -117,7 +115,13 @@ ATM had replaced these recipes with ones that need Allthemodium/Unobtainium. The
 - tooltips.js: 1 change(s)
 
 ## Also
-- MysticalAgriculture essence recipes for darkstone, entro and sky_steel removed (those essences don't exist in this pack).
-- Datapack tags: 246 entries for missing mods removed. Dungeons Arise structure tags are empty instead of failing, so those structures stay off like before, without error spam.
+- Mekanism ore processing no longer generated for Silent Gear metals (crimson_iron, azure_silver): fixes the in-game 'Broken tags in Mekanism recipes' warning.
+- MysticalAgriculture recipes using essences that don't exist here removed (darkstone, entro, sky_steel, unexplored_wood).
+- Datapack tags and data maps: 254 entries for missing mods removed.
 - Removed the Occultism ritual recipe from data/.
 - startup_scripts and config: unchanged.
+
+## Left alone on purpose (from the mods themselves, harmless)
+- Iron Furnaces' Allthemodium/Vibranium/Unobtainium upgrade recipes
+- Dungeons Arise advancements find_thornborn_towers / find_fishing_hut
+- The Bumblezone trade entries for items that don't exist
